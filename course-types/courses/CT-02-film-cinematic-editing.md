@@ -223,3 +223,12 @@ Every level must include measurable outcomes, definitions, theory, verified tool
 - Expanded the capstone README with measurable outcomes and prerequisites, nine criterion-level performance descriptors, scoring guidance and moderation. Reconciled textbook Chapter 12 to the same nine criteria and 80/100 capstone threshold.
 - Added Workbook Section 22.13 for capstone scoring/moderation and Section 26 for the assessment blueprint, score record, critical gates and remediation. The knowledge-assessment threshold (70/100 plus 21/30 Part D) is distinct from the capstone threshold (80/100).
 - These are authored assessment specifications. No learner assessment, capstone submission, NLE execution, media export or independent review was performed.
+
+
+## Academic lesson conformance and metadata audit — 2026-11-29
+
+- Re-fetched all ten CT-02 academic lesson files from `agentic/universal-editskill-architecture` and checked them against `templates/academic-lesson-template.md` and `standards/PCMDK369-PROFESSIONAL-ACADEMIC-STANDARD.md`.
+- All ten lesson files contain the required learner-facing section set: measurable outcomes, prerequisites/readiness, definitions, purpose, theory, tools/alternatives, reproducible procedure, worked example, dry run/walkthrough, guided and independent practice, troubleshooting/recovery, knowledge check, answer guidance, rubric, QC, references and version/change notes. Equivalent headings (for example, “Common errors and recovery” and “Independent practical assignment”) were counted as semantic equivalents.
+- Found and corrected a traceability mismatch in Lesson 05: its header showed revision 1.2 while its version history and this index recorded revision 1.4. The header now records revision 1.4 and review date 2026-11-23; version-history bullets are in descending order and use normal Markdown line breaks.
+- This is a structural section-presence and metadata-consistency audit, not independent academic approval or practical validation. No missing academic lesson section was identified, so no duplicate lesson or unnecessary content expansion was created in this run.
+- CT-02 remains **authored / review pending**. Independent academic/editorial/accessibility/rights/privacy/technical review, exact-version NLE execution with authorized media, and real learner/reviewer evidence remain outstanding.
