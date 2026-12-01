@@ -5,7 +5,7 @@
 - Estimated time: 4–5 hours, including practical editing and review
 - Prerequisites: CT-02 Lessons 01–04; basic timeline editing, shot selection, continuity review and frame-accurate trimming
 - Tools/environment: Any non-linear editor (NLE) that supports timeline editing, playback and frame-accurate trimming; source footage you created or are licensed to use; optional markers, waveform display and a shot-duration worksheet
-- Version/review date: 1.4 — 2026-11-23
+- Version/review date: 1.5 — 2026-12-01
 - Procedure type: Tool-independent. Menu names, shortcut keys, retiming behavior and audio-meter features vary by application and version; verify those details in the documentation for the software actually used.
 
 ## Learning outcomes
@@ -21,7 +21,9 @@ By the end of this lesson, learners can:
 7. diagnose at least five pacing or montage problems and propose a recovery tied to a specific shot, beat or inference;
 8. conduct a neutral comprehension review with at least two unbriefed viewers where feasible, and justify timing decisions using the responses and source evidence.
 
-**Minimum evidence for assessment:** a beat map with at least five beats; two identifiable timing versions; a per-shot duration log and ASL/duration-distribution calculation for both versions; at least three documented timing changes; a montage relationship map with six or more shots where montage is used; and a neutral viewer-test record. If fewer than two unbriefed viewers are available, label the limitation and use a peer review without presenting it as audience validation. A small viewer sample is formative evidence, not a statistically representative study.
+9. measure shot duration from timeline frame counts using the stated exact timebase, distinguish shot count from internal cut-event count, and explain drop-frame labels and variable-frame-rate limitations without assuming software-specific behavior.
+
+**Minimum evidence for assessment:** a beat map with at least five beats; two identifiable timing versions; a per-shot duration log and ASL/duration-distribution calculation for both versions; at least three documented timing changes; a montage relationship map with six or more shots where montage is used; and a neutral viewer-test record. For any frame-based timing calculation, also record the exact timeline timebase, frame-boundary convention, timeline frame count and internal cut-event count. If fewer than two unbriefed viewers are available, label the limitation and use a peer review without presenting it as audience validation. A small viewer sample is formative evidence, not a statistically representative study.
 
 ## Prerequisites and readiness check
 
@@ -65,6 +67,12 @@ Answer each prompt in one or two sentences before proceeding:
 | Shot duration | The elapsed time between the beginning and end of a shot in the edit | A shot lasting 72 frames at 24 fps lasts 3 seconds |
 | Cutting rate | The frequency of edits over a stated interval | 12 cuts in 30 seconds; the interval must be stated |
 | Average shot length (ASL) | Total sequence duration divided by the number of shots | A 60-second sequence with 20 shots has an ASL of 3 seconds |
+| Frame count | Number of timeline frames in a stated interval | 72 timeline frames at 24 fps represent 3 seconds |
+| Exact / rational frame rate | A frame rate expressed as a ratio of integers, p/q frames per second | 24000/1001 fps is more precise than treating 23.976 as an exact rate |
+| Frame boundary convention | The rule used to count the first and last frame of a range | A half-open interval [in, out) counts out − in frames |
+| Cut event | An edit boundary between adjacent shots inside the measured interval | Four shots joined by hard cuts have three internal cut events |
+| Drop-frame timecode | A timecode-labeling convention that skips selected frame numbers to keep labels aligned more closely with clock time | At 29.97 DF, selected labels are skipped; picture frames are not removed |
+| Variable frame rate (VFR) | Media whose frame presentation intervals are not constant | Nominal fps multiplied by frame count may not equal elapsed source time |
 | Beat | A meaningful change in action, information, intention or emotion | A character realizes the key is missing |
 | Hold | An intentional continuation of a shot or sound beyond the minimum action needed to convey information | Remaining on a listener after a painful statement |
 | Anticipation | A moment that prepares the audience for an action or reveal | A hand pauses before opening a letter |
@@ -413,6 +421,78 @@ Version B is shorter, but it is not automatically better. If the audience needs 
 
 **Expected output:** two clearly labeled versions, a timing comparison, and a short explanation of the selected version's dramatic effect.
 
+## Frame-accurate duration, timecode and cut-event accounting
+
+Use this section when a pacing comparison is measured in timeline frames. Frame arithmetic makes the measurement reproducible; it does not turn pacing into a numerical quality score. Keep the sequence timebase, boundary convention and count method visible in the evidence.
+
+### 1. Count timeline frames using the exact timebase
+
+For constant-frame-rate (CFR) media or a CFR sequence, express the exact rate as F = p/q frames per second, where p and q are integers. If a timeline interval contains N frames:
+
+Duration in seconds = N / F = Nq / p.
+
+Keep the rational rate exact until the final display value is rounded. For example, 240 frames at 24/1 fps last 10 seconds. The same 240 frames at 24000/1001 fps last 10.01 seconds. A displayed value such as 23.98 is a rounded label, not an exact replacement for 24000/1001.
+
+Choose and record one frame-boundary convention:
+
+- **Half-open interval [in, out):** the in-frame is included and the out-frame is the first frame after the interval. Frame count = out − in.
+- **Inclusive first/last labels:** both labeled frames are included. Frame count = last − first + 1.
+
+Do not mix these conventions. Editing applications may display source and sequence boundaries differently; verify the actual behavior in the chosen application and version before documenting a software-specific operation. This lesson does not assume a particular NLE's in/out display convention.
+
+Measure the final edit on the **sequence timeline timebase**. Source-frame counts may not equal timeline-frame counts after retiming, speed changes, frame-rate conversion, frame blending or optical-flow processing. For variable-frame-rate (VFR) source media, nominal frame rate multiplied by frame count may not accurately represent elapsed source time. Use verified presentation timestamps or a documented conform to a constant-rate timeline, and record the application/version used for that conform. Do not silently substitute a nominal rate.
+
+### 2. Distinguish shots from cut events
+
+For a simple sequence of N shots joined only by hard cuts, there are N − 1 internal cut events when the measurement begins at the first shot and ends at the last shot. A four-shot sequence therefore contains four shots and three internal cuts.
+
+- ASL = total measured sequence duration ÷ number of shots.
+- Cutting rate = internal cut events ÷ measured interval in minutes.
+- If the interval is measured in seconds: cutting rate = cut events ÷ interval seconds × 60.
+
+Count only edit boundaries inside the stated measurement interval. If the sequence includes dissolves, overlays, split screens or compound compositions, state how each event is counted. A dissolve overlaps two source images; do not add both source-visible durations and then treat that sum as the sequence runtime. Keep timeline occupancy, shot count and cut-event count as separate fields.
+
+### 3. Understand timecode labels
+
+Drop-frame (DF) timecode changes frame **labels**, not the number of recorded or displayed picture frames. In the common 29.97 DF convention, selected labels are skipped at minute boundaries (except each tenth minute) so the timecode count stays closer to clock time. Non-drop-frame (NDF) timecode does not skip those labels. Neither convention changes the underlying 30000/1001 frame cadence.
+
+Do not calculate elapsed duration by simply subtracting displayed DF label strings across a drop boundary. Use the actual frame count and exact frame rate, or a verified timecode conversion for the chosen system. Confirm whether a project is DF or NDF before recording timecode-based evidence. The label convention is not a creative pacing choice and must not be confused with removing frames.
+
+### 4. Worked frame-count example — four hard-cut shots
+
+**Input (simulated):** a CFR timeline at 24/1 fps contains four consecutive shots. Each range uses the half-open [in, out) convention.
+
+| Shot | Timeline range | Frame count | Duration |
+|---|---:|---:|---:|
+| A | [0, 72) | 72 | 3.00 s |
+| B | [72, 120) | 48 | 2.00 s |
+| C | [120, 216) | 96 | 4.00 s |
+| D | [216, 336) | 120 | 5.00 s |
+| **Total** | **[0, 336)** | **336** | **14.00 s** |
+
+- Shot count = 4.
+- Internal hard-cut events = 4 − 1 = 3.
+- ASL = 336 frames ÷ 4 shots = 84 frames per shot = 3.5 seconds.
+- Cutting rate = 3 cut events ÷ 14 seconds × 60 = approximately 12.86 cuts per minute.
+
+The cut count is three, not four. The first shot begins the interval and the last shot ends it; neither boundary is an internal cut.
+
+**Fractional-rate check:** 240 frames at 24000/1001 fps last 240 × 1001 / 24000 = 10.01 seconds. Do not replace the exact rate with a rounded 23.976 during the calculation.
+
+### 5. Annotated measurement dry run
+
+1. Record the sequence frame rate as an exact rational rate where available; separately record whether source clips are CFR or VFR.
+2. Define the measured sequence start and end.
+3. State whether the out boundary is exclusive or whether both labeled endpoint frames are included.
+4. Calculate or verify the timeline frame count using that convention.
+5. Count the shots in the interval.
+6. Count the internal edit events separately; for a simple hard-cut sequence, check whether the count is shots minus one.
+7. Calculate runtime, ASL and cutting rate. Preserve unrounded values for the calculation and round only for presentation.
+8. Record transitions, overlays, split screens, retiming and conform operations that affect interpretation.
+9. Cross-check the result against the sequence display or a second independent calculation. If the application's timecode mode or boundary behavior is uncertain, mark the value unverified rather than guessing.
+
+**Expected evidence:** a timing record that another learner can reproduce from the stated frame ranges, exact timebase, boundary convention and shot/cut counts.
+
 ## Worked example — A commuter discovers an envelope is missing
 
 **Brief/input (fictional training data):** Build a 45-second continuous-time scene in which a commuter on a station platform realizes an envelope is missing, searches briefly, notices the departing train and decides to turn back. The intended audience change is from routine travel to a clear decision under time pressure. All source IDs, source ranges and durations below are simulated; they are not footage measurements.
@@ -536,7 +616,7 @@ The examples are simulated. Replace them with source IDs and evidence from the l
 
 ## Guided practice
 
-Complete these exercises in order. They are designed for approximately 65–80 minutes in total. Use authorized footage where available; otherwise work from the explicitly simulated timing data and mark every result as paper-only. The matching evidence fields are in [Workbook Section 8 — Pacing Comparison and Timing Evidence](../CT-02-STUDENT-NOTES-WORKBOOK.md#8-pacing-comparison) and [Section 19 — Montage, Crosscutting and Rhythm Map](../CT-02-STUDENT-NOTES-WORKBOOK.md#19-montage-crosscutting-and-rhythm-map).
+Complete these exercises in order. They are designed for approximately 80–95 minutes in total. Use authorized footage where available; otherwise work from the explicitly simulated timing data and mark every result as paper-only. The matching evidence fields are in [Workbook Section 8 — Pacing Comparison and Timing Evidence](../CT-02-STUDENT-NOTES-WORKBOOK.md#8-pacing-comparison) and [Section 19 — Montage, Crosscutting and Rhythm Map](../CT-02-STUDENT-NOTES-WORKBOOK.md#19-montage-crosscutting-and-rhythm-map).
 
 ### Exercise A — Beat first, duration second (20–25 minutes)
 
@@ -586,6 +666,19 @@ Use the following **simulated** 18-second, six-shot timing patterns:
 
 **Success criteria:** all six shots have a documented function; all five adjacencies have a stated relationship; unsupported chronology or causality is removed, qualified or explicitly disclosed.
 
+### Exercise D — Frame count, shot count and cut-event check (10–15 minutes)
+
+**Input (simulated):** four hard-cut shots occupy 336 timeline frames at 24/1 fps. Their half-open frame ranges are [0, 72), [72, 120), [120, 216) and [216, 336).
+
+1. Calculate each shot duration in seconds and the full sequence runtime.
+2. Calculate ASL in frames and seconds.
+3. Count the shots and the internal cut events separately.
+4. Calculate cutting rate in cuts per minute.
+5. Calculate the duration of 240 frames at 24000/1001 fps without rounding the rate first.
+6. Explain why a VFR source or a retimed shot needs a separate source/timeline timing note.
+
+**Success criteria:** the learner records the exact timebase, uses one boundary convention consistently, obtains 14 seconds total, 3.5 seconds ASL, three internal cuts and approximately 12.86 cuts per minute, and explains why 240 frames at 24000/1001 fps equal 10.01 seconds.
+
 ### Guided review checkpoint
 
 Exchange the paper edit or sequence with a peer. Ask only: “What changed?”, “Which moment was clearest?”, and “Where did you feel rushed, delayed or confused?” Record the uncoached response before discussing the intention. If no peer review occurs, write **not conducted**; do not substitute an invented response.
@@ -607,6 +700,8 @@ Exchange the paper edit or sequence with a peer. Ask only: “What changed?”, 
 10. A project file or equivalent editable timeline, plus a review export if the environment supports export.
 11. A neutral viewer-comprehension record from at least two unbriefed viewers where feasible; include the exact prompt, uncoached responses and the limitation if fewer viewers are available.
 12. A montage inference audit identifying the relationship and source evidence for each important adjacent pair, plus any chronology or causality uncertainty.
+
+**Frame-accounting evidence:** where frame-based timing is used, submit the exact timeline timebase, source-versus-sequence rate note, start/end frame range, boundary convention, frame count, shot count, internal cut-event count and calculations. Mark VFR/conform/retime behavior unverified unless checked in the actual application/version.
 
 **Constraints:**
 - Preserve original source media.
@@ -631,6 +726,9 @@ Exchange the paper edit or sequence with a peer. Ask only: “What changed?”, 
 | Shorter version loses meaning | Timing changes remove needed processing time | Ask what the viewer missed and where | Restore time around the relevant information or simplify the shot sequence |
 | Longer version feels padded | Holds continue after the performance or information has ended | Identify what changes during each extra moment | Trim the inactive portion or find a more informative reaction |
 | Fast action becomes visually exhausting | Constant high cutting rate and no contrast | Review shot-size, movement and duration patterns | Introduce readable geography, pauses and variation |
+| Cut count is reported as the shot count | The first/last sequence boundaries are counted as internal edits | Compare the shot list with the actual internal edit boundaries | For a simple hard-cut sequence, count N shots and N − 1 internal cuts; state the interval and any transition convention |
+| Fractional frame-rate calculation is slightly inconsistent | A rounded display rate is used as an exact rate | Compare the calculation with the project's rational timebase | Use the exact p/q rate through the calculation and round only the displayed result |
+| VFR or retimed source duration does not match nominal-fps arithmetic | Source frame count is treated as evenly spaced timeline frames | Inspect source timing metadata and the documented conform/retime path | Use verified presentation timestamps or measured CFR timeline frames; record the app/version and limitation |
 
 ## Knowledge check
 
@@ -648,6 +746,10 @@ Exchange the paper edit or sequence with a peer. Ask only: “What changed?”, 
 12. Why must a learner record the shot-count convention and sequence boundary when calculating ASL?
 13. Describe a neutral viewer-comprehension test for two pacing versions. What limitation must be disclosed?
 14. Why can an authentic montage still create a misleading impression?
+15. A simple four-shot hard-cut sequence occupies 336 frames at 24/1 fps. Calculate runtime, ASL and internal cut-event count. What is the cutting rate?
+16. How long do 240 frames last at 24000/1001 fps? Why should the rate not be rounded before calculation?
+17. What does drop-frame timecode drop, and what does it leave unchanged?
+18. Why is nominal frame rate multiplied by source frame count not a safe duration measurement for VFR or retimed media?
 
 ## Answer key / instructor guidance
 
@@ -666,6 +768,11 @@ Exchange the paper edit or sequence with a peer. Ask only: “What changed?”, 
 13. Show each version without explanation, ask neutral questions about the objective, key change and unclear/rushed moments, and record uncoached responses. Disclose the number and type of viewers; a small convenience sample is formative, not statistically representative.
 14. Shot order can imply simultaneity, cause, motive or a factual relationship that the source does not prove. Review the viewer inference and the source evidence for each adjacency.
  
+15. Runtime = 336 ÷ 24 = 14 seconds. ASL = 336 ÷ 4 = 84 frames, or 3.5 seconds. Four hard-cut shots have three internal cuts. Cutting rate = 3 ÷ 14 × 60 ≈ 12.86 cuts per minute.
+16. 240 × 1001 ÷ 24000 = 10.01 seconds. The exact rational rate avoids small accumulated timing errors caused by substituting a rounded display value.
+17. Drop-frame timecode skips selected frame-number labels to keep the label count closer to clock time; it does not remove picture frames or change the actual frame cadence.
+18. VFR presentation intervals are not constant, and retiming/conforming changes the relationship between source frames and timeline frames. Use verified timestamps or measured timeline frames and document the conversion path.
+
 **Instructor note:** Accept alternative answers when learners connect timing choices to a specific dramatic objective and can explain their evidence. Do not grade a learner solely on matching the sample durations.
 
 ## Assessment rubric
@@ -678,7 +785,7 @@ Exchange the paper edit or sequence with a peer. Ask only: “What changed?”, 
 | Montage structure and shot relationships | 15 | Sequence develops a clear idea with purposeful image selection and order |
 | Sound and musical judgment | 10 | Dialogue, ambience, effects and music are used intentionally and lawfully |
 | Clarity, continuity and factual integrity | 10 | Audience can follow action; no unsupported chronology or causation is implied |
-| Documentation and reproducibility | 10 | Shot log, ASL, duration distribution, versions and editable project are supplied |
+| Documentation and reproducibility | 10 | Shot log, ASL, duration distribution, exact timebase, boundary convention, frame/cut counts where applicable, versions and editable project are supplied |
 | Reflection and professional practice | 5 | Limitations, rights, review evidence and next improvements are stated |
 | **Total** | **100** | |
 
@@ -690,7 +797,9 @@ Exchange the paper edit or sequence with a peer. Ask only: “What changed?”, 
 - [ ] Dramatic beats are identified before detailed timing adjustments.
 - [ ] Pacing, rhythm, tempo and cutting rate are used accurately.
 - [ ] Shot durations, ASL, shortest/longest values and duration distribution are calculated consistently and not treated as quality scores.
-- [ ] Sequence boundaries, frame rate/timebase and shot-count convention are recorded.
+- [ ] Sequence boundaries, exact frame rate/timebase and shot-count convention are recorded.
+- [ ] Frame-based durations use a stated inclusive or half-open boundary convention; frame count, shot count and internal cut-event count are not conflated.
+- [ ] Drop-frame labels, VFR source timing, conform and retiming are handled or explicitly marked unverified.
 - [ ] Duration variation and meaningful performance holds are reviewed against dramatic beats.
 - [ ] Two versions are compared with at least three timing changes documented.
 - [ ] Viewer-comprehension prompts are neutral and responses are recorded without coaching, or the lack of audience evidence is disclosed.
@@ -722,12 +831,13 @@ Exchange the paper edit or sequence with a peer. Ask only: “What changed?”, 
 
 ## Version and change notes
 
-- **Lesson version:** 1.4
-- **Review date:** 2026-11-23
+- **Lesson version:** 1.5
+- **Review date:** 2026-12-01
 - **Software scope:** Tool-independent. No unverified menu names, shortcuts, proprietary features or version-specific claims are included.
-- **Frame/time calculations:** Examples use seconds and frame-rate-independent durations unless a frame-rate example is explicitly stated.
+- **Frame/time calculations:** Use the exact rational timeline rate for frame-count arithmetic; distinguish source frames from timeline frames, inclusive from half-open boundaries, shot count from internal cut-event count, DF labels from actual frames, and CFR from VFR. Application-specific timecode and conform behavior remains version-dependent.
 - **Known limitation:** Sample durations and source records are illustrative teaching data, not prescriptions for all scenes or genres.
 - **Next course sequence:** CT-02 Lesson 06 — Multicamera Editing and Synchronization; Lesson 07 — Assembly, Rough Cut, Fine Cut and Picture Lock; Lesson 08 — Finishing, Delivery and Quality Control; Lesson 09 — AI-Assisted Editing and Editorial Automation; Lesson 10 — Professional Practice, Client Review and Archive.
+- **1.5 — 2026-12-01:** Added frame-accurate timing instruction covering exact rational frame rates, half-open versus inclusive frame boundaries, timeline versus source frames, shot count versus internal cut-event count, drop-frame label behavior, VFR/retiming limitations, a worked frame-count calculation, a guided exercise, answer guidance and QC evidence. The examples are simulated and tool-independent; no NLE timecode display or conform behavior is asserted.
 - **1.4 — 2026-11-23:** Added a complete, source-traceable fictional worked example with eight shot functions, selected source ranges, beat decisions, a 45-second duration calculation, ASL and expected output. The example is explicitly simulated and does not claim footage playback or viewer validation.
 - **1.3 — 2026-11-23:** Added an explicit prerequisite/readiness check and three scaffolded guided exercises covering beat-to-duration decisions, same-ASL/different-distribution comparison and six-shot montage inference auditing. Added peer-review limits and links to existing workbook evidence records. Procedures remain tool-independent; timing patterns are simulated unless replaced with authorized measured footage. No NLE, viewer study or export was executed.
 - **1.2 — 2026-11-20:** Added explicit evidence thresholds for beat mapping and version comparison; a reproducible timing-measurement protocol; a same-ASL/different-distribution worked example; a beat-to-duration decision trace; a neutral viewer-comprehension protocol with sample limitations; a montage adjacency/inference audit; four additional answer-guided knowledge checks; and expanded QC. Linked the expanded Workbook Section 8 pacing evidence record.
