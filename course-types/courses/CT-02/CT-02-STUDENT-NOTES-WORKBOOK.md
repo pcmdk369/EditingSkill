@@ -134,6 +134,27 @@ ASL = total sequence duration ÷ number of shots. ASL is descriptive, not a qual
 
 **Worked calculation — simulated:** An 18-second version with six shots has an ASL of 3 seconds. A second 18-second version with shot durations of 1, 1, 2, 4, 4 and 6 seconds also has an ASL of 3 seconds. The averages match, but the timing patterns do not. Explain what the distribution does to anticipation, comprehension and release.
 
+
+### 5.3.1 Frame counts, timebase and cut-event conventions
+
+When timing is measured in frames, record the exact sequence timebase and the boundary convention. For a constant-frame-rate timeline with exact rate F = p/q frames per second, N timeline frames last Nq/p seconds. For example, 240 frames at 24000/1001 fps last 10.01 seconds; do not use a rounded display rate as the exact divisor.
+
+A half-open interval [in, out) includes the in-frame and excludes the out-frame, so its frame count is out − in. If both first and last frame labels are included, the count is last − first + 1. State which convention is used and verify the selected application's actual display behavior before writing software-specific instructions.
+
+Keep three quantities separate:
+
+- **Shot count:** the number of shots in the measured sequence.
+- **Internal cut-event count:** the number of edit boundaries inside the measured interval. In a simple N-shot hard-cut sequence, this is N − 1.
+- **Sequence duration:** the elapsed timeline interval, counted once even when a dissolve overlaps two source images.
+
+For a simple four-shot example at 24/1 fps, use half-open ranges [0,72), [72,120), [120,216) and [216,336). The shot durations are 72, 48, 96 and 120 frames. The sequence contains 336 frames = 14 seconds; ASL = 336 ÷ 4 = 84 frames = 3.5 seconds; internal hard cuts = 3; cutting rate = 3 ÷ 14 × 60 ≈ 12.86 cuts per minute. The values are simulated.
+
+Drop-frame timecode skips selected frame-number labels; it does not remove picture frames or change the underlying cadence. In the common 29.97 DF convention, selected labels are skipped at minute boundaries except every tenth minute. Do not subtract displayed DF label strings across a drop boundary as if they were simple frame counts.
+
+For VFR sources, retimed shots or frame-rate-converted media, nominal source fps multiplied by frame count may not equal elapsed source time or final timeline duration. Use verified presentation timestamps or a documented conform to the sequence timebase. Record the source rate, timeline rate, retiming/conform operation and application/version where known. If not verified, label the measurement unverified.
+
+**Learner record:** record exact timeline rate, source rate if different, start/end frame range, boundary convention, timeline frame count, shot count, internal cut-event count, runtime, ASL, cutting rate and any transition/VFR/retime limitation.
+
 ### 8.4 Controlled version comparison
 
 | Change ID | Shot / beat | Baseline duration | Test duration | Variable changed | Intended effect | Other factors held constant? | Decision / reason |
