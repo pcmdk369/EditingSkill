@@ -430,6 +430,86 @@ Do not use a reaction shot to imply an event or response that the source chronol
 
 
 
+
+### 9.12 Rational frame-time and audio-sample conversion worksheet
+
+Use this worksheet when sources have different frame rates or when an audio waveform/sample position is used as a synchronization reference. Do not compare raw frame counts from different timebases.
+
+**Rate and conversion record**
+
+| Source ID | Media type | Exact frame rate N/D or actual sample rate | Metadata/production evidence | Constant or variable rate? | Verified origin |
+|---|---|---|---|---|---|
+| | Video | | | CFR / VFR / unknown | |
+| | Video | | | CFR / VFR / unknown | |
+| | Audio | Sample rate: | | Audio clock / conversion history / unknown | |
+
+**Calculation rules**
+
+- For a verified CFR rate F = N/D fps: frame duration = D/N seconds.
+- For K frame intervals: elapsed duration = K × D/N seconds.
+- For audio sample index S and sample rate R: elapsed duration = S/R seconds.
+- Nominal audio samples per video-frame interval = R × D/N.
+- Relative offset = event time in Source B − event time in Source A.
+- Average drift rate = offset change in seconds ÷ elapsed interval in seconds.
+- Approximate ppm = average drift rate × 1,000,000.
+
+**48 kHz reference table**
+
+| Video rate | Exact rate | Frame duration | Nominal samples/frame |
+|---|---:|---:|---:|
+| 24 fps | 24/1 | 41.6667 ms | 2,000 |
+| 25 fps | 25/1 | 40.0000 ms | 1,920 |
+| 23.976 rounded display | 24000/1001 | 41.7083 ms | 2,002 |
+| 29.97 rounded display | 30000/1001 | 33.3667 ms | 1,601.6 |
+
+The 1,601.6 value is a nominal interval average, not a fractional stored sample. Use cumulative timestamps/sample positions; do not round each frame interval independently. For VFR media, use verified presentation timestamps or document a tested conform process.
+
+**Learner calculation**
+
+| Item | Learner result |
+|---|---|
+| Source A exact rate | |
+| Source B exact rate | |
+| Audio sample rate | |
+| Selected event and verified source origins | |
+| Source A event time in seconds | |
+| Source B event time in seconds | |
+| Relative offset and sign | |
+| Offset expressed in milliseconds | |
+| Audio-sample equivalent, if justified | |
+| Elapsed interval between checkpoints | |
+| Offset change | |
+| Approximate drift rate / ppm | |
+| Assumptions and unresolved metadata | |
+
+**Worked reference:** Two frame intervals at 24000/1001 fps equal 0.0834167 seconds or 4,004 samples at 48 kHz. Two frame intervals at 25 fps equal 0.080 seconds or 3,840 samples. This is a unit-conversion example, not evidence of a real source offset.
+
+### 9.13 Measurement uncertainty and residual log
+
+| Event ID | Checkpoint / elapsed seconds | Source pair | Measurement method | Resolution / uncertainty | Observed offset (seconds) | Endpoint-trend prediction | Residual | Confidence / next check |
+|---|---:|---|---|---|---:|---:|---:|---|
+| | Start | | | | | | | |
+| | Middle | | | | | | | |
+| | End | | | | | | | |
+| | Additional / boundary | | | | | | | |
+
+**Interpretation**
+- A frame-only picture measurement cannot resolve a sub-frame offset.
+- A waveform display's sample-level resolution does not remove ambiguity from microphone perspective, reflections or event selection.
+- Use the same physical event definition and offset sign convention at every checkpoint.
+- With four or more checkpoints, compare intermediate observations with an endpoint trend; inspect residual steps for restarts, splices or incorrect event matches.
+- If the observed change is below the method's reliable resolution, mark it inconclusive and do not apply a correction.
+- Record separate measurement sets for each continuous segment when a source stops, restarts or is split.
+
+**Evidence-integrity gate**
+- [ ] Exact timebase/sample-rate evidence is recorded or explicitly marked unknown.
+- [ ] Frame counts from different rates were converted to elapsed seconds.
+- [ ] The reference event and source origins are identifiable.
+- [ ] Measurement resolution and uncertainty are stated.
+- [ ] Simulated, paper-only, executed and not-tested results are distinguished.
+- [ ] No hardware clock diagnosis or correction rate is inferred from an average ppm figure alone.
+- [ ] Any correction is separately versioned and retested at start, middle, end and relevant boundaries.
+
 ## 10. Edit version log
 
 | Version | Date | Editor | Changes made | Reason/source of note | Approval/status |
