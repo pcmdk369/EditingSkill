@@ -6,7 +6,7 @@
 - **Prerequisites:** Lessons 01–05; basic timeline editing, audio fundamentals, frame-rate terminology and media-management practice
 - **Required environment:** Any non-linear editor (NLE) that can align and edit multiple sources, or a manual multi-track timeline; a media-information utility is useful but not mandatory
 - **Software policy:** The procedures below are tool-independent. Application menu names, multicamera features and supported synchronization metadata vary by product, edition and version. Record the exact application, version and operating system used in the practical submission.
-- **Lesson revision:** 2.0 — expanded academic lesson, 2026-11-17
+- **Lesson revision:** 2.1 — technical precision expansion, 2026-12-02
 
 ---
 
@@ -24,6 +24,7 @@ By the end of this lesson, the learner will be able to:
 8. Select camera angles according to dramatic beats, performance, screen direction, eyelines and sound continuity.
 9. Produce a short multicamera edit with an unambiguous master-audio strategy and a recoverable source structure.
 10. Submit a synchronization report, editorial rationale, quality-control record and versioned project handoff.
+11. Convert frame-based and audio-sample-based measurements to elapsed seconds using exact timebases, and report measurement uncertainty without overstating precision.
 
 **Evidence standard:** A learner must provide a source inventory, sync map, start/middle/end verification, an editable synchronized structure, a review export and a written explanation of any limitations or corrections. A claim that sources are synchronized is not sufficient without evidence.
 
@@ -145,6 +146,82 @@ Video frame rate and audio sample rate are different quantities. A video recordi
 Do not change a clip's frame-rate interpretation simply because its displayed metadata differs from the project setting. A reinterpretation may alter duration and motion. Likewise, do not resample audio as a blind synchronization fix. Determine whether the problem is metadata interpretation, a true clock difference, a fixed offset or a recording interruption.
 
 Drop-frame timecode is a numbering convention used with certain fractional frame-rate systems; it does not drop picture frames. Non-drop-frame timecode counts labels differently. Confusing the two can create apparent timecode discrepancies. Use the actual media frame-rate/timecode metadata and the production's documented convention.
+
+### 4.1 Exact rational frame-rate arithmetic
+
+A frame rate should be represented as an exact rational value when the source metadata or production record provides one. Write the rate as F = N/D frames per second, where N and D are integers.
+
+- One frame duration in seconds = D/N.
+- Duration of K frames = K × D/N seconds.
+- Milliseconds per frame = 1,000 × D/N.
+
+Common examples are:
+
+| Rate notation | Exact rate | One-frame duration | Two-frame duration |
+|---|---:|---:|---:|
+| 24 fps | 24/1 | 41.6667 ms | 83.3333 ms |
+| 25 fps | 25/1 | 40.0000 ms | 80.0000 ms |
+| 23.976 (rounded display) | 24000/1001 | 41.7083 ms | 83.4167 ms |
+| 29.97 (rounded display) | 30000/1001 | 33.3667 ms | 66.7333 ms |
+
+The decimal labels 23.976 and 29.97 are rounded display conventions. The exact rates 24000/1001 and 30000/1001 are not mathematically identical to those rounded decimals. Record the exact timebase when it is available; do not infer it solely from a rounded interface label.
+
+For constant-frame-rate (CFR) media, convert a source frame index to elapsed time using its verified timebase and a known origin. If the media is variable-frame-rate (VFR), frame count multiplied by one nominal frame duration is not a reliable elapsed-time conversion; use verified presentation timestamps or a documented conform process.
+
+### 4.2 Mapping video frames to audio samples
+
+Video frames and audio samples use different time units. To compare them, convert both to seconds.
+
+For an audio sample rate R samples per second:
+
+- One audio sample interval = 1/R seconds.
+- Elapsed audio time at sample index S = S/R seconds, relative to the verified audio origin.
+- Nominal samples per video-frame interval = R × D/N.
+
+At 48,000 samples per second:
+
+| Video timebase | Nominal audio samples per frame interval |
+|---|---:|
+| 24/1 fps | 2,000 |
+| 25/1 fps | 1,920 |
+| 24000/1001 fps | 2,002 |
+| 30000/1001 fps | 1,601.6 |
+
+The 1,601.6 result does not mean that a file contains a fraction of a sample. It means that successive video-frame boundaries do not all land on an integer audio-sample index. A timestamp-based mapping distributes integer sample boundaries across the timeline; intervals can span 1,601 or 1,602 samples. Do not round every frame independently to 1,602 samples, because the rounding error would accumulate.
+
+**Worked conversion:** At 24000/1001 fps, two frame intervals equal:
+
+- 2 × 1001/24000 = 0.0834167 seconds;
+- at 48 kHz, 0.0834167 × 48,000 = 4,004 audio samples.
+
+At 25 fps, two frame intervals equal 0.080 seconds or 3,840 samples at 48 kHz. Therefore, “two frames” is not a universal duration. Convert each source using its own verified timebase before comparing event times.
+
+A file's sample-rate label is not proof of the physical capture clock or of the conversion history. Distinguish metadata interpretation from actual resampling. A blind metadata retag, sample-rate conversion or speed change is not a synchronization diagnosis.
+
+### 4.3 Measurement uncertainty and residual checks
+
+A measured offset is an observation with a method-specific resolution, not an exact truth by default. Record:
+
+- the physical event being compared and its event ID;
+- the reference source and the offset sign convention;
+- whether the measurement came from frame inspection, waveform/sample position, timecode, timestamps or a manual estimate;
+- the timebase used for each source;
+- the smallest unit the method can reliably distinguish;
+- ambiguity caused by motion, occlusion, rolling shutter, microphone perspective, reflections, automatic gain or an unclear transient;
+- confidence or an uncertainty range when the method supports one.
+
+A frame-only picture comparison cannot resolve a sub-frame difference. A waveform display may expose sample-level positions, but that display resolution does not remove ambiguity caused by different microphone positions, room reflections or automatic gain. Do not claim microsecond-level synchronization merely because the audio file has a high sample rate.
+
+Use at least three shared-event checks on each continuous recording segment. For long recordings or suspected drift, add intermediate checks and checks immediately before and after a stop, restart or file boundary. Use the same physical event definition at every checkpoint.
+
+For four or more checkpoints, an approximate linear trend can be estimated from the first and last offsets. Compare the intermediate observations with that trend:
+
+- small residuals within the stated measurement uncertainty may be consistent with gradual drift;
+- a sudden residual step may indicate a discontinuity, source splice, restart or incorrect event match;
+- irregular residuals may indicate measurement ambiguity or non-linear behavior;
+- changes smaller than the method's reliable resolution should be classified as inconclusive rather than corrected.
+
+The average ppm calculation describes the measured interval; it does not prove a device-clock defect or authorize a universal speed correction. Confirm the diagnosis with another independent event and inspect media interpretation and recording history before changing the source.
 
 ### 5. Audio strategy and channel management
 
@@ -333,6 +410,12 @@ The editor should not simply move Recorder D by two frames at the start. That wo
 
 After correction, the editor repeats all three checks and records the new results. The external dialogue mix becomes the designated master audio. Camera audio is retained only as reference unless a specific sound is needed. The first angle pass follows dramatic beats; the second pass refines reaction shots and listening moments.
 
+### Fractional-rate cross-check — simulated calculation
+
+Assume a source is recorded at 24000/1001 fps and the external recorder uses 48 kHz audio. Two source-frame intervals represent 83.4167 ms, which corresponds to 4,004 audio samples at 48 kHz. If another camera is recorded at 25 fps, two of its frame intervals represent 80 ms or 3,840 samples. The frame counts are both “two,” but their elapsed durations differ by approximately 3.4167 ms.
+
+This comparison is a unit-conversion exercise, not evidence that either source is out of sync. A real offset must be measured from the same physical event relative to verified source origins. Convert each source timestamp to seconds, state the measurement method and uncertainty, and only then calculate the relative offset.
+
 ### Editorial decision example
 
 Speaker 1 says, “I thought you had left.” Speaker 2 does not answer immediately. Camera B shows Speaker 1 waiting; Camera C shows Speaker 2 looking away before responding. The editor may hold on Speaker 2's reaction because the pause changes the meaning of the answer. A cut to Camera C should be checked for matching eyeline and for the correct audio source. A technically synchronized angle is not automatically the best dramatic choice.
@@ -369,6 +452,8 @@ Speaker 1 says, “I thought you had left.” Speaker 2 does not answer immediat
 
 **Dry-run acceptance:** The learner can explain why the sync result is or is not trusted. No angle-editing speed is assessed at this stage.
 
+**Precision extension:** If the sources use different frame rates, convert each event position to elapsed seconds before comparing it. Record the resolution of the chosen method. If the observed change is smaller than that resolution or the event is ambiguous, report “inconclusive” and identify the next independent reference check instead of inventing a correction.
+
 ## Guided practice — Two angles and external dialogue
 
 **Brief:** Build a 60–90 second dialogue scene using two camera angles and one external dialogue recording.
@@ -384,6 +469,18 @@ Speaker 1 says, “I thought you had left.” Speaker 2 does not answer immediat
 7. Preserve the established axis and eyelines.
 8. Review the audio for doubling, channel swaps and unwanted camera microphone bleed.
 9. Export a review copy and complete the workbook's multicamera sync record.
+
+### Guided calculation extension — rational rates and measurement limits
+
+Use the exact rates 24000/1001 fps and 25/1 fps with a 48 kHz audio reference.
+
+1. Calculate the duration of two frame intervals at each video rate.
+2. Convert both durations to audio-sample equivalents.
+3. Explain why equal frame counts cannot be subtracted across these timebases.
+4. State what additional source-origin and common-event evidence is needed before declaring a real offset.
+5. Describe how you would record uncertainty if the picture event can only be located to a whole frame.
+
+**Expected calculations:** Two frames at 24000/1001 fps are approximately 83.4167 ms or 4,004 samples at 48 kHz. Two frames at 25 fps are 80 ms or 3,840 samples. The difference between these durations does not itself prove a synchronization error; the same physical event and verified origins must be compared.
 
 ### Submission
 
@@ -454,6 +551,11 @@ Answer without looking at the guidance first.
 10. Give three editorial reasons to choose a reaction angle.
 11. What evidence should accompany a claim that a multicamera sequence is synchronized?
 12. Why must an editor re-check synchronization after a conform or correction?
+13. Why must frame counts from 24000/1001 fps and 25 fps sources be converted before comparison?
+14. At 48 kHz, how many audio samples correspond to two frame intervals at 24000/1001 fps?
+15. What does 1,601.6 nominal samples per frame at 30000/1001 fps mean in a digital timeline?
+16. Why is a frame-only measurement not proof of sub-frame synchronization?
+17. What can intermediate residuals reveal when an average drift rate is calculated?
 
 ## Answer key / instructor guidance
 
@@ -469,6 +571,11 @@ Answer without looking at the guidance first.
 10. To reveal a change in understanding, show listening behavior, emphasize a reaction, or shift the audience's point of view.
 11. Source inventory, chosen sync method, sync map, measurements at multiple points, correction notes and verified playback.
 12. A correction can alter duration, timing, mapping or audio interpretation; the result must be checked again rather than assumed correct.
+13. Frame counts represent different durations at different timebases. Convert each event position to elapsed seconds using its own verified rational rate before calculating a relative offset.
+14. Two frame intervals at 24000/1001 fps equal approximately 0.0834167 seconds. At 48 kHz this equals 4,004 samples.
+15. The fractional nominal sample count does not create fractional stored samples. Video frame boundaries map to integer sample positions using cumulative timestamps; successive intervals can contain 1,601 or 1,602 samples. Do not round each frame independently.
+16. A frame-only observation is quantized by the frame interval and may also be affected by event ambiguity. It cannot support a more precise claim than the method can distinguish.
+17. Intermediate residuals can expose a sudden discontinuity, non-linear behavior or an incorrect event match that an endpoint average hides. They must be interpreted against the stated measurement uncertainty.
 
 ## Assessment rubric — 100 points
 
@@ -477,7 +584,7 @@ Answer without looking at the guidance first.
 | Source inventory and media preservation | Correct identities, metadata, safe handling and clear organization | 10 |
 | Sync-method selection | Appropriate reference chosen and limitations explained | 10 |
 | Initial synchronization | Sources aligned to a valid shared event | 15 |
-| Multi-point verification | Start/middle/end measurements recorded and interpreted correctly | 15 |
+| Multi-point verification | Start/middle/end measurements use stated timebases, consistent offset signs, appropriate precision/uncertainty and correct interpretation | 15 |
 | Drift diagnosis and correction | Cause investigated; correction is justified, non-destructive and re-verified | 15 |
 | Multicamera organization | Clear angle labels, source grouping, audio mapping and recoverability | 10 |
 | Editorial angle selection | Decisions support dramatic beats, performance and point of view | 10 |
@@ -485,7 +592,7 @@ Answer without looking at the guidance first.
 | Handoff and evidence | Project, review export, sync report and limitations documented | 10 |
 | **Total** | | **100** |
 
-**Pass threshold:** 75/100 and no critical failure in source preservation, unexplained synchronization error, or unambiguous master-audio mapping.
+**Pass threshold:** 75/100 and no critical failure in source preservation, unexplained synchronization error, or ambiguous master-audio mapping.
 
 A learner who cannot establish reliable synchronization should receive feedback and repeat the technical portion. Do not award full synchronization credit for an attractive edit whose sync has not been verified.
 
@@ -504,6 +611,11 @@ A learner who cannot establish reliable synchronization should receive feedback 
 - [ ] Start, midpoint and end are checked.
 - [ ] Fixed offset and drift are not confused.
 - [ ] Any correction is documented and re-verified.
+- [ ] Exact rational frame rates are recorded where available; rounded display labels are not treated as exact rates.
+- [ ] Frame counts from different timebases are converted to elapsed seconds before comparison.
+- [ ] Audio sample-rate assumptions and sample/time conversions are documented.
+- [ ] Measurement method, resolution and uncertainty/confidence are recorded.
+- [ ] Intermediate checks are reviewed for residual steps or discontinuities when drift is suspected.
 - [ ] Unresolved discrepancies are disclosed.
 
 ### Audio
@@ -541,6 +653,7 @@ External product documentation is supplementary. Do not copy a software workflow
 
 ## Version and change notes
 
+- **2.1 — 2026-12-02:** Added exact rational frame-rate and audio-sample conversion, explicit mixed-timebase comparison, measurement uncertainty, intermediate residual checks, a fractional-rate worked calculation, guided calculation extension, answer guidance, troubleshooting/QC precision gates and aligned workbook/textbook evidence.
 - **2.0 — 2026-11-17:** Expanded definitions, timecode and genlock distinctions, synchronization methods, offset/drift measurement, frame/audio timing principles, audio strategy, reproducible procedure, worked example, dry run, guided and independent practice, troubleshooting, answer guidance, rubric, QC and references.
 - **Software coverage:** Tool-independent. No NLE was executed or tested during this lesson revision.
 - **Known limitations:** A written lesson cannot prove synchronization of any actual media. Learner evidence must come from the supplied or independently authorized source recordings.
