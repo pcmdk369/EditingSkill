@@ -40,7 +40,7 @@ Use the shared lesson template: definition, purpose, prerequisites, terminology,
 - [CT-02 Film & Cinematic Editing — Academic Textbook](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md)
 - [CT-02 Student Notes & Practical Workbook](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md)
 - [Workbook Section 9 — Multicamera Sync Record](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#9-multicamera-sync-record)
-- [Workbook Section 9.12 — Rational Frame-Time and Audio-Sample Conversion](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#912-rational-frame-time-and-audio-sample-conversion)
+- [Workbook Section 9.12 — Rational Frame-Time and Audio-Sample Conversion](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#912-rational-frame-time-and-audio-sample-conversion-worksheet)
 - [Workbook Section 9.13 — Measurement Uncertainty and Residual Log](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#913-measurement-uncertainty-and-residual-log)
 - [Workbook Section 8 — Pacing Comparison and Timing Evidence](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#8-pacing-comparison)
 - [Workbook Section 19 — Montage, Crosscutting and Rhythm Map](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#19-montage-crosscutting-and-rhythm-map)
