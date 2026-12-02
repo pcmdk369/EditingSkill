@@ -1242,7 +1242,7 @@ Before an angle change, check eyelines, screen direction, action continuity, aud
 **Chapter 7 QC:** [ ] Originals inventoried and protected. [ ] Timebase and source assumptions documented. [ ] Sync reference identified. [ ] Start/middle/end verified. [ ] Restarts and discontinuities checked. [ ] Audio routing inspected. [ ] Camera labels consistent. [ ] Editorial changes preserve performance and geography. [ ] Handoff evidence saved.
 
 
-## ### 7.14 Quantitative offset and drift evidence
+### 7.14 Quantitative offset and drift evidence
 
 A synchronization report becomes reproducible when it states how an offset was measured, which source is the reference, what sign convention is used and how the result was converted to time.
 
@@ -1294,7 +1294,43 @@ The learner's evidence should connect each technical claim to a source:
 
 A paper worksheet can demonstrate analysis and calculation but cannot prove that a multicamera source was created, media played in sync, an export was rendered or a project was reopened. Mark every item as executed, simulated, paper-only, not tested or not applicable. Do not convert an expected result into an actual result.
 
-Chapter 8 — From Assembly to Rough Cut and Fine Cut
+### 7.16 Rational frame-rate and audio-sample conversion
+
+A frame count is not a duration until its timebase is known. Represent a constant frame rate as F = N/D frames per second. One frame interval is D/N seconds, and K frame intervals occupy K × D/N seconds.
+
+For 48 kHz audio, the nominal sample count per frame interval is 48,000 × D/N:
+
+| Video timebase | Frame interval | 48 kHz samples per frame interval |
+|---|---:|---:|
+| 24/1 fps | 41.6667 ms | 2,000 |
+| 25/1 fps | 40.0000 ms | 1,920 |
+| 24000/1001 fps | 41.7083 ms | 2,002 |
+| 30000/1001 fps | 33.3667 ms | 1,601.6 |
+
+At 30000/1001 fps, the fractional nominal sample count does not create fractional audio samples. Video frame boundaries map to integer sample positions using cumulative timestamps; successive intervals may span 1,601 or 1,602 samples. Do not round each interval independently. For VFR media, use verified presentation timestamps rather than multiplying a frame count by one nominal interval.
+
+**Worked conversion:** Two frames at 24000/1001 fps equal 0.0834167 seconds and 4,004 samples at 48 kHz. Two frames at 25 fps equal 0.080 seconds and 3,840 samples. Equal frame counts across these rates do not represent equal durations. Convert each source event to elapsed seconds from a verified origin before calculating a relative offset.
+
+For an audio sample index S and verified sample rate R, elapsed time relative to the audio origin is S/R seconds. A sample-rate label alone does not prove the recording clock or conversion history. Do not use blind metadata retagging, resampling or speed changes as synchronization fixes.
+
+### 7.17 Measurement uncertainty and residual analysis
+
+A synchronization measurement must state its reference source, event identity, sign convention, timebase, method, resolution and uncertainty. A frame-only visual comparison cannot resolve a sub-frame difference. A waveform may show sample-level positions, but microphone perspective, room reflections, automatic gain and ambiguous transients can still limit the accuracy of the event match.
+
+For each continuous segment, use at least three shared events and add intermediate checks for long recordings or suspected drift. Record every offset using one sign convention. If four or more checkpoints are available, estimate an endpoint trend and compare intermediate observations with the predicted trend:
+
+- residuals within the documented measurement uncertainty may be consistent with gradual drift;
+- a sudden residual step may indicate a restart, splice, dropped section or incorrect event match;
+- irregular residuals may indicate ambiguity or non-linear behavior;
+- changes below the reliable resolution should be marked inconclusive, not corrected.
+
+An average ppm figure describes the observed interval; it does not prove a hardware clock fault or establish a universal correction value. Verify another independent event, inspect source metadata and recording history, and repeat start/middle/end checks after any authorized correction.
+
+### 7.18 Lesson 06 and workbook evidence alignment
+
+Use [Lesson 06 — Multicamera Editing and Synchronization](lessons/lesson-06-multicamera-editing-and-synchronization.md) and [Workbook Section 9 — Multicamera Sync Record](CT-02-STUDENT-NOTES-WORKBOOK.md#9-multicamera-sync-record). Sections 9.12–9.13 record exact rational rates, sample conversions, measurement method, uncertainty and residual checks. Keep simulated calculations separate from executed media evidence. A paper calculation does not prove that a source was synchronized or played back correctly.
+
+## Chapter 8 — From Assembly to Rough Cut and Fine Cut
 
 ### 8.1 Editorial stages
 
@@ -2395,6 +2431,11 @@ Expanded Chapter 3 to align with CT-02 Lesson 03 revision 2.0. Added beat-led co
 
 ### 2026-11-22 — Chapter 4 and Lesson 04 expansion
 Expanded Chapter 4 with action-state/event-anchor analysis, match-on-action boundaries, overlap/handles, continuity matrices, performance and factual integrity, sound continuity, intentional discontinuity, a reproducible review procedure and a fictional paper example. Lesson 04 was expanded in place to revision 2.0 and linked to Workbook Section 24. All example timecodes and observations are simulated; no editing application, footage, audio mix, render or export was executed. Tool-independent procedures only; independent review and exact-version lab validation remain pending.
+
+### 2026-12-02 — Chapter 7 multicamera timing precision
+- Added exact rational frame-rate and 48 kHz audio-sample conversion tables, VFR timestamp caution, measurement uncertainty and intermediate residual checks to Chapter 7.
+- Corrected the existing Chapter 7/8 Markdown heading hierarchy: 7.14 is a third-level section and Chapter 8 is a second-level chapter heading.
+- Numeric conversions are mathematical teaching examples. No source media or NLE was used to measure synchronization.
 
 ### 2026-11-28 — Chapter 12 assessment alignment
 - Reconciled the Chapter 12 capstone rubric with the canonical capstone README: nine criteria, matching point weights and an 80/100 threshold. The earlier working chapter table used a different weighting and 70/100 threshold; that draft is superseded for marking consistency. The prior state remains available in Git history.
