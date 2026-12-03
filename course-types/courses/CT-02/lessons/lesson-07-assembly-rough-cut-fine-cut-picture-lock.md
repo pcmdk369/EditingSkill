@@ -5,7 +5,7 @@
 - Estimated time: 6–8 hours, excluding a 3–5 minute capstone edit
 - Prerequisites: Lessons 01–06; approved brief or script; organized, rights-cleared footage; basic NLE timeline literacy
 - Tools/environment: Any non-linear editor (NLE), media player, written brief, footage log and version/change log. Record application, version, operating system and project frame rate.
-- Version/review date: 2.0 — 2026-11-17
+- Version/review date: 2.1 — 2026-12-03
 - Procedure status: Tool-independent. Interface names and application-specific features are version-dependent and are not prescribed here.
 
 ## Learning outcomes
@@ -19,6 +19,7 @@ By the end of this lesson, learners can:
 5. Create traceable versions and a feedback disposition log in which every note has a recorded status.
 6. Prepare a picture-lock package identifying the exact approved sequence, runtime, frame rate, approver, approval date, exceptions and downstream dependencies.
 7. Assess the impact of a post-lock change and issue a controlled change request before altering the approved picture.
+8. Produce a stage-gate dossier with version/timebase identity, actionable review notes, authorized decisions and downstream impact/retest evidence.
 
 **Evidence standard:** Demonstrate competence through editable project/sequence evidence, version records, a written review log, a lock record (or explicitly unapproved proposed lock), and a short rationale explaining major decisions.
 
@@ -494,3 +495,152 @@ External application references are supplementary. They do not imply that any na
 - Tool-independent by design. No application-specific UI steps, export settings, software execution or media rendering are claimed.
 - Production terminology and stage boundaries can vary. Follow the project's written editorial policy and authorized decision owner.
 - **Next review:** verify references and accessibility, test the lesson with a learner, and align the practical lab with the exact software/version selected by the course team.
+
+
+## Stage-gate precision: evidence, time basis and decision authority
+
+The five editorial phases above are useful only when the team can identify what changed, what evidence supports the next phase, and who may authorize the transition. A stage name in a filename is not proof that its exit conditions have been met.
+
+### Stage-gate matrix
+
+| Gate | Minimum evidence to present | Decision question | Permitted status |
+|---|---|---|---|
+| Intake → Assembly | Approved brief/revision; asset and rights inventory; project timebase; missing-media list | Is the material sufficiently identified and authorized to begin editorial assembly? | Ready / Conditional / Hold |
+| Assembly → Rough cut | Beat/scene coverage map; complete story-order pass; source IDs and unresolved gaps | Can a viewer follow the intended event sequence, and are major omissions visible? | Ready / Conditional / Hold |
+| Rough cut → Fine cut | Review copy ID; structural review notes; note-disposition log; runtime and open-risk list | Are the large story, order and duration decisions sufficiently stable for detailed refinement? | Ready / Conditional / Hold |
+| Fine cut → Lock review | Fine-cut version ID; continuity/performance/audio review; unresolved defect list; dependency assessment | Are remaining changes limited to approved exceptions, and is the exact version reviewable? | Submit for approval / Revise / Hold |
+| Lock approval → Turnover | Exact sequence/project ID; timing basis; runtime; approver and dated evidence; exceptions; downstream dependency list | Has the authorized decision owner approved this exact picture state for the named downstream purpose? | Approved lock / Conditional lock / Proposed only / Rejected |
+
+A conditional gate must list each condition, its owner, due date and effect on downstream work. “Ready” is an editorial recommendation, not client approval. Only the named authority can approve the lock.
+
+### Version identity and timing basis
+
+A version record must identify more than a filename. Record at least:
+
+- project and sequence IDs;
+- unique version ID and parent version;
+- sequence frame-rate rational (for example, 24000/1001 rather than only “23.98”);
+- timecode convention and start-timecode basis where relevant;
+- sequence duration as an integer frame count and the convention used for the end boundary;
+- audio sample rate and channel layout when these are part of the handoff;
+- creation date, editor and change summary;
+- review/approval status and evidence reference.
+
+**Duration convention:** For a constant-frame-rate sequence with frame rate (F) frames per second and (N) displayed frames, elapsed duration is (N/F). A frame range represented as half-open ([in,out)) contains (out-in) frames. If a system records inclusive endpoints, the count is (out-in+1). Never combine these conventions silently. At fractional rates, retain the exact rational rate for calculation; a rounded display label is not a timebase.
+
+Timecode is a labeling system, not a substitute for frame-count evidence. Drop-frame timecode changes frame-number labels to keep clock labels aligned more closely with elapsed time at supported rates; it does not remove picture frames or alter the underlying media rate. Confirm the project's actual convention before comparing notes from different systems.
+
+### Actionable review-note schema
+
+A useful note allows another editor to locate, understand, decide and retest the requested change. Record:
+
+| Field | Required content |
+|---|---|
+| Note ID | Stable unique identifier |
+| Reviewed version | Exact sequence/version ID; reject ambiguous review copies |
+| Location | Timecode plus timebase/convention, or a stable shot/beat ID |
+| Observation | What is actually seen/heard; separate observation from interpretation |
+| Requirement or intent | Brief clause, story objective or reviewer preference |
+| Requested outcome | Observable change, not only “make stronger” |
+| Classification | Defect / brief requirement / creative preference / unclear / conflicting / scope change |
+| Authority | Person authorized to decide; record escalation if unknown |
+| Disposition | Accept / reject with rationale / defer / clarify / duplicate |
+| Implementation | New version and change summary |
+| Retest | Adjacent-cut, sequence-wide and downstream checks; result/evidence |
+
+A note is not an instruction merely because it was submitted. Preserve the original wording, record the editor's interpretation separately, and obtain clarification when the intended outcome is uncertain.
+
+### Change-impact propagation after picture lock
+
+For every approved post-lock picture change, create a dependency assessment before editing. A one-frame trim can affect several downstream artifacts even if the visual change appears minor.
+
+| Dependency | Typical impact to inspect | Retest evidence |
+|---|---|---|
+| Dialogue/music/effects | Sync, overlaps, cue start/end, fades and handles | Updated turnover reference and audio review |
+| VFX/compositing | Shot duration, handles, source range, tracking/roto boundaries | Shot/version manifest and conform comparison |
+| Titles/credits | In/out timing, readability, safe duration and animation | Updated title timing list and playback |
+| Captions/subtitles | Cue timing, reading duration, segmentation and speaker attribution | Re-timed sidecar/stream and target-player check |
+| Color/conform | Shot identity, source range, handles, grades and reframes | Conform report and reference comparison |
+| Music/cue sheet | Cue duration, edit points, rights metadata and reporting | Revised cue sheet and approval |
+| Deliverables | Runtime, slate/leader, naming, variants and acceptance spec | New export candidate and artifact-level QC |
+| Archive/project | Sequence identity, dependencies, relink and restore references | Updated manifest and separate-copy reopen/restore evidence |
+
+Do not assume every department is affected; assess each dependency and record “not affected” with a reason. Conversely, do not omit a department merely because its work is not visible in the picture monitor.
+
+### Worked change-control example — simulated one-frame trim
+
+**Input:** An approved sequence is 25 fps. A reviewer requests that the final reaction end one frame earlier. The locked version contains 4,500 frames under a half-open duration convention.
+
+1. Record the request against the exact locked version and identify the final reaction boundary.
+2. One frame at 25 fps is (1/25 = 0.04) seconds. The proposed sequence duration becomes 4,499 frames, or 179.96 seconds, if exactly one frame is removed from the end and no other timing changes.
+3. The editor does not overwrite the locked version. The authorized decision owner approves or rejects the change.
+4. If approved, create a new version with the locked version as parent and record the old/new frame boundary.
+5. Check whether the final audio tail, music cue, end title, caption cue, VFX handle and delivery runtime depend on the changed boundary.
+6. Recheck the final cut and adjacent transition at normal speed, inspect the changed boundary, and update only the affected downstream records.
+7. Issue a new review/turnover reference. The previous lock remains preserved as the prior approved state; the new version is not “locked” until the required approval is recorded.
+
+**Expected result:** an auditable proposal and, if authorized, a new candidate with documented dependency checks. The arithmetic is simulated teaching data, not a measurement from a real sequence.
+
+### Annotated decision trace
+
+| Event | Evidence available | Decision | Record created |
+|---|---|---|---|
+| Rough-cut review receives “shorten the ending” | Note lacks version and exact location | Do not edit yet; request clarification | Unclear-note entry |
+| Reviewer identifies v004 and final reaction boundary | Exact version and stable location supplied | Classify as creative preference unless tied to a brief requirement | Actionable note |
+| Director approves a one-frame trim | Approval authority and scope confirmed | Preserve v004; create v005 candidate | Change request and parent-version link |
+| Downstream review finds subtitle and music tail affected | Dependency map and cue records | Update affected timing and recheck final playback | Impact/retest log |
+| New candidate is reviewed | Corrected reference, unresolved issues and QC evidence | Approve or hold the new version | Dated lock decision |
+
+### Guided Exercise D — Gate and impact audit
+
+Use the 90-second fictional scene in the dry run.
+
+1. Write one exit-evidence row for each of the five stage gates.
+2. Create three review notes: one objective defect, one creative preference and one unclear note.
+3. Give each note a unique ID, version, location, requested outcome and disposition.
+4. Simulate a two-frame trim at 24 fps. Calculate the elapsed-time change using the exact rate.
+5. Complete a dependency matrix for sound, VFX, titles, captions, color, delivery and archive.
+6. Mark every check as **Executed**, **Paper-only**, **Simulated**, **Not Run** or **Not Verified**.
+
+**Success criteria:** all five gates have explicit evidence; the authorized lock decision is distinguished from an editor recommendation; the two-frame calculation is correct; every dependency has a reasoned disposition; no simulated approval is represented as real.
+
+### Independent extension — Editorial governance dossier
+
+For the 3–5 minute portfolio scene, submit a stage-gate dossier containing the gate matrix, version manifest, eight actionable review notes, a note-disposition log, one post-lock change request and a dependency/retest matrix. Include a short rationale explaining which decisions belong to the editor and which require an authorized stakeholder.
+
+**Assessment evidence:** award credit for traceability and decision quality, not for claiming that a lock or downstream operation occurred. If no authorized reviewer is available, label the lock “Proposed — approval not obtained.”
+
+### Additional knowledge checks
+
+13. Why is “rough cut approved” insufficient as a picture-lock record?
+14. What is the frame count of a half-open range from frame 1,000 to frame 1,250?
+15. At 25 fps, what elapsed duration does a two-frame trim represent?
+16. Why must a review note identify the exact version and time basis?
+17. Name four downstream dependencies that may require inspection after a one-frame trim.
+18. Who may authorize a picture lock, and what should the editor record when that person is unavailable?
+
+**Answer guidance**
+
+13. Rough-cut approval may authorize another editorial stage but does not identify the exact final picture version, lock authority, timing basis, exceptions or downstream turnover state.
+14. (1,250-1,000=250) frames. Do not add one for a half-open range.
+15. (2/25=0.08) seconds.
+16. Otherwise the note may refer to a different cut or be interpreted against a different timebase, producing an incorrect edit.
+17. Any four of sound/music, VFX, titles/credits, captions/subtitles, color/conform, cue sheets, delivery/runtime and archive/project references.
+18. The production's named authorized decision owner. If unavailable, record “Proposed lock — approval not obtained”; do not infer approval from silence.
+
+### Additional QC checks
+
+- [ ] Every stage transition has its own evidence and explicit status.
+- [ ] Version IDs identify parent, sequence, rational frame rate and duration convention.
+- [ ] Timecode notes identify the relevant timebase/convention.
+- [ ] Review notes separate observation, interpretation and requested outcome.
+- [ ] Decision authority and note disposition are recorded.
+- [ ] Post-lock changes preserve the prior approved version.
+- [ ] Affected and unaffected downstream dependencies are both recorded with reasons.
+- [ ] Rechecks are linked to the new version and actual evidence.
+- [ ] Simulated calculations and paper-only decisions are not reported as executed tests.
+
+## Version and change notes — revision 2.1
+
+- **2.1 — 2026-12-03:** Added explicit editorial stage-gate evidence, version/timebase identity, actionable review-note schema, post-lock dependency propagation, a frame-count worked change-control example, guided and independent governance practice, answer-guided knowledge checks and additional QC. Existing lesson material and its original 100-point rubric were retained.
+- All added examples are simulated. Procedures remain tool-independent. No NLE, project, media, timecode display, review platform, render or export was executed.
