@@ -2143,3 +2143,114 @@ Preserve earlier attempts and scores. A revised practical artifact must have a n
 - Assessor / date:
 
 **Integrity rule:** Do not invent a score, approval, screenshot, source timecode, export property, playback result, portability test, learner submission or reviewer identity. A planned check is not an executed check.
+
+
+## 27. Editorial Stage-Gate, Version and Change-Control Evidence
+
+Use this record with CT-02 Lesson 07. It is designed to make assembly-to-lock decisions traceable. Do not mark an approval, review, playback or downstream retest as complete unless the named action occurred and evidence is available.
+
+### 27.1 Stage-gate record
+
+| Gate | Evidence presented | Open conditions / risk | Decision owner | Status (Ready / Conditional / Hold) | Date / evidence reference |
+|---|---|---|---|---|---|
+| Intake → Assembly | | | | | |
+| Assembly → Rough cut | | | | | |
+| Rough cut → Fine cut | | | | | |
+| Fine cut → Lock review | | | | | |
+| Lock approval → Turnover | | | | | |
+
+A conditional status requires condition, owner and due date. An editor's recommendation is not stakeholder approval.
+
+### 27.2 Version and timing manifest
+
+| Field | Record |
+|---|---|
+| Project / sequence ID | |
+| Version ID / parent version | |
+| Frame-rate rational (numerator/denominator) | |
+| Timecode convention / start basis | |
+| Sequence frame count | |
+| Duration boundary convention (half-open / inclusive) | |
+| Runtime calculated from frame count | |
+| Audio sample rate / channel layout | |
+| Created date / editor | |
+| Change summary | |
+| Review / lock state | |
+| Approval authority / evidence reference | |
+
+**Calculation check:** for constant frame rate (F) and (N) displayed frames, duration is (N/F). Half-open source or timeline range ([in,out)) contains (out-in) frames. Record the convention used by the project; do not infer it from a displayed timecode alone.
+
+### 27.3 Review-note disposition log
+
+| Note ID | Reviewed version | Timecode/timebase or beat ID | Observation | Requirement / intent | Requested outcome | Classification | Authority | Disposition / rationale | Implemented version / retest |
+|---|---|---|---|---|---|---|---|---|---|
+| N01 | | | | | | | | | |
+| N02 | | | | | | | | | |
+| N03 | | | | | | | | | |
+| N04 | | | | | | | | | |
+| N05 | | | | | | | | | |
+
+Classification: Objective defect / Brief requirement / Creative preference / Unclear / Conflicting / Scope change.
+
+Disposition: Accept / Reject with rationale / Defer / Clarify / Duplicate.
+
+### 27.4 Post-lock change request
+
+| Field | Record |
+|---|---|
+| Change request ID | |
+| Locked version ID | |
+| Requester / date | |
+| Exact location and time basis | |
+| Current state | |
+| Proposed state | |
+| Reason / brief clause / creative intent | |
+| Authorized decision owner / decision / date | |
+| New candidate version / parent | |
+| Rollback reference | |
+
+### 27.5 Downstream dependency and retest matrix
+
+| Department / artifact | Affected? (Yes / No / Unknown) | Reason | Required change | Retest method | New evidence / owner / status |
+|---|---|---|---|---|---|
+| Dialogue / production sound | | | | | |
+| Music / cue sheet | | | | | |
+| Sound effects / mix | | | | | |
+| VFX / compositing | | | | | |
+| Titles / credits / graphics | | | | | |
+| Captions / subtitles | | | | | |
+| Color / conform | | | | | |
+| Delivery variants / runtime | | | | | |
+| Project / archive / manifest | | | | | |
+
+Record a reason for “No” as well as “Yes”. “Unknown” is a hold condition until assessed.
+
+### 27.6 Worked arithmetic check (simulated)
+
+A 25 fps sequence contains 4,500 frames using a half-open duration convention. A proposed two-frame trim changes the duration by (2/25=0.08) seconds. If both frames are removed from the sequence end and no other timing changes, the candidate contains 4,498 frames. This does not establish that the new cut is approved or that downstream artifacts remain correct.
+
+### 27.7 Evidence-status vocabulary
+
+- **Executed:** operation performed on identified source/project/version with evidence.
+- **Paper-only:** reasoning completed without the media/software operation.
+- **Simulated:** fictional instructional values.
+- **Not Run:** check not performed.
+- **Not Verified:** claimed operation lacks adequate evidence.
+- **Not Applicable:** explain why the check does not apply.
+
+### 27.8 Submission and QC checklist
+
+- [ ] Five stage gates have evidence, owner and status.
+- [ ] Version manifest includes parent, rational frame rate and duration convention.
+- [ ] At least five review notes are complete and classified.
+- [ ] Unclear/conflicting notes are escalated.
+- [ ] Prior approved version remains preserved.
+- [ ] Post-lock change request identifies authorization and rollback.
+- [ ] All downstream dependencies have an explicit disposition.
+- [ ] Retests refer to the new candidate version.
+- [ ] Simulated/paper-only work is not represented as executed.
+- [ ] Proposed lock is not represented as approved.
+
+Learner / reviewer / date:  
+Evidence location:  
+Unresolved issue / next action:
