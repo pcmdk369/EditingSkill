@@ -259,3 +259,11 @@ Every level must include measurable outcomes, definitions, theory, verified tool
 - Rechecked all ten lesson files against the current academic lesson template and professional academic standard, including lesson metadata and the required learner-facing instructional sections. All ten lessons have expanded treatment; no incomplete lesson section was identified.
 - Lesson 05 remains revision 1.4. Lessons 06–10 already cover multicamera editing, assembly through picture lock, finishing and QC, AI-assisted editing/automation, and professional practice/client review/archive. No duplicate lesson was created.
 - This is a structural and metadata check, not independent subject-matter approval or practical software validation. Independent review, exact-version execution with authorized media, and learner evidence remain outstanding.
+
+
+### Lesson 07 editorial stage-gate and change-control update — 2026-12-03
+
+- Reviewed Lesson 07 against the academic lesson template and mandatory professional academic standard. The existing lesson already had the full instructional sequence; no duplicate lesson was created.
+- Advanced Lesson 07 to revision 2.1 with a stage-gate evidence matrix, version/timebase manifest, actionable review-note schema, post-lock dependency propagation, a simulated one-frame change-control example, guided/independent governance practice, answer-guided knowledge checks and additional QC.
+- Added textbook Chapter 8 subsection 8.10 and Workbook Section 27. The workbook now has 27 numbered sections.
+- All added calculations and examples are simulated; procedures remain tool-independent. No NLE, project, media, review platform, render, export or learner assessment was executed. CT-02 remains authored / review pending.
