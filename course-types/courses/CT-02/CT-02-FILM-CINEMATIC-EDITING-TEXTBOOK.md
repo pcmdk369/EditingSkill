@@ -2440,3 +2440,20 @@ Expanded Chapter 4 with action-state/event-anchor analysis, match-on-action boun
 ### 2026-11-28 — Chapter 12 assessment alignment
 - Reconciled the Chapter 12 capstone rubric with the canonical capstone README: nine criteria, matching point weights and an 80/100 threshold. The earlier working chapter table used a different weighting and 70/100 threshold; that draft is superseded for marking consistency. The prior state remains available in Git history.
 - Added evidence-based scoring, paper-only limits, reviewer moderation and separate knowledge-assessment/capstone threshold guidance. No learner submission, media edit, export or independent review is claimed.
+
+
+### 8.10 Editorial stage gates, version identity and post-lock change propagation
+
+A stage label is not evidence that a cut is ready to advance. For each transition—intake to assembly, assembly to rough cut, rough cut to fine cut, fine cut to lock review, and lock approval to turnover—record the evidence presented, unresolved conditions, decision owner and resulting status. Use **Ready**, **Conditional** or **Hold** for editorial readiness; reserve **Approved lock** for the exact version approved by the authorized decision owner. If approval is absent, record **Proposed lock — approval not obtained**.
+
+A version manifest should identify project and sequence IDs, unique version and parent, exact rational frame rate, timecode convention, sequence frame count, duration-boundary convention, runtime, audio layout, creation date, editor, change summary and approval state. At constant frame rate (F), a sequence containing (N) displayed frames has elapsed duration (N/F). A half-open range ([in,out)) contains (out-in) frames; an inclusive range contains (out-in+1). Do not mix these conventions. Timecode labels are not frame counts, and drop-frame labeling does not remove picture frames.
+
+A review note should preserve the reviewed version, location/time basis, observed condition, requirement or creative intent, requested outcome, classification, decision authority, disposition, implementation version and retest evidence. Separate observation from interpretation. A vague note is a request for clarification, not an automatic edit instruction.
+
+After a post-lock change, assess sound/music, VFX, titles/credits, captions/subtitles, color/conform, cue sheets, deliverables and archive dependencies. Record both affected and unaffected items with reasons. Preserve the prior approved version, create a new candidate with a parent-version link, and repeat the checks affected by the change.
+
+**Simulated example:** at 25 fps, removing two frames changes elapsed duration by (2/25=0.08) seconds. That calculation alone does not prove that the change is safe. The editor must assess the final audio tail, title/caption timing, VFX handles, runtime requirement and archive reference, then obtain approval for the new exact version.
+
+**Evidence exercise:** create five stage-gate rows, three classified review notes, a version manifest and a post-lock impact matrix. Mark every item Executed, Paper-only, Simulated, Not Run or Not Verified. Never record a planned check as a pass.
+
+This section is tool-independent. Interchange behavior, sequence locking, version comparison and review-platform timecode conventions vary by application and release; verify against the exact installed version before relying on them.
