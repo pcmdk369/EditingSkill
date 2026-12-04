@@ -269,3 +269,12 @@ Every level must include measurable outcomes, definitions, theory, verified tool
 - All added calculations and examples are simulated; procedures remain tool-independent. No NLE, project, media, review platform, render, export or learner assessment was executed. CT-02 remains authored / review pending.
 
 - Direct resources: [Lesson 07 — Assembly, Rough Cut, Fine Cut and Picture Lock](CT-02/lessons/lesson-07-assembly-rough-cut-fine-cut-picture-lock.md); [Textbook Chapter 8.10](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#810-editorial-stage-gates-version-identity-and-post-lock-change-propagation); [Workbook Section 27](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#27-editorial-stage-gate-version-and-change-control-evidence); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
+
+## Lesson 08 finishing and delivery evidence update — 2026-12-04
+
+- Advanced [Lesson 08 — Finishing, Delivery and Quality Control](CT-02/lessons/lesson-08-finishing-delivery-and-quality-control.md) to revision 2.1 with a requirement/process/artifact evidence map, color transform versus metadata distinction, audio channel-map and loudness provenance, caption/video version pairing, risk-based automated checks plus full-runtime human review, a simulated end-to-end finishing dry run, answer-guided checks and release acceptance checklist.
+- Added textbook Chapter 10 sections 10.22–10.27 and Workbook Section 28. Existing 100-point lesson rubric and 80/100 threshold remain unchanged.
+- Procedures remain tool-independent. No NLE, encoder, color-managed display, audio meter, caption validator, checksum tool, transfer service, render, full playback or restore operation was executed. Examples are simulated/paper-only.
+- CT-02 remains authored / review pending; independent academic, accessibility, rights/privacy and exact-version technical validation remain outstanding.
+
+Direct resources: [Lesson 08](CT-02/lessons/lesson-08-finishing-delivery-and-quality-control.md); [Textbook Chapter 10.22–10.27](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1022-separate-requirement-process-and-artifact-evidence); [Workbook Section 28](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#28-finishing-evidence-coloraudio-caption-verification-and-release-qc); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
