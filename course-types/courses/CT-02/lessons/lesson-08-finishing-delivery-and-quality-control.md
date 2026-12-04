@@ -6,7 +6,7 @@
 - **Prerequisites:** Lessons 01–07; an approved picture-lock version; basic understanding of frame rate, image dimensions, audio channels and project media management
 - **Tools/environment:** Any NLE capable of producing the approved deliverables; an independent media inspector/player; optional audio loudness meter, caption validator and checksum utility
 - **Software policy:** Tool-independent. Record the exact application, version, operating system, export preset and any external inspection utility used. Menu names and codec availability vary by product, edition, platform and version.
-- **Lesson revision:** 2.0 — expanded academic lesson, 2026-11-17
+- **Lesson revision:** 2.1 — finishing evidence and independent artifact-verification expansion, 2026-12-04
 
 ---
 
@@ -445,6 +445,225 @@ For the CT-02 narrative-scene capstone, Lesson 08 evidence is part of the final 
 - [ ] Project portability and archive restore status are recorded.
 - [ ] Retention and deletion responsibilities are documented.
 
+
+## 10.15 Finishing evidence: distinguish specification, process and artifact
+
+A finishing record has three different evidence layers. Keep them separate:
+
+1. **Requirement evidence** — the approved brief, delivery specification revision, client clarification or platform document that states what is required.
+2. **Process evidence** — the project/sequence identity, conform notes, export configuration record, application and utility versions, operator, date and controlled change history.
+3. **Artifact evidence** — observations made on the actual rendered file: measured metadata, decode/playback result, picture/audio/caption findings, file size and (when required) checksum.
+
+A screenshot of an export dialog is process evidence, not proof that the resulting file has the intended properties. A metadata report is artifact evidence for the properties it actually reports, but it does not prove that the whole file was watched or that a creative requirement was met. A checksum proves identity against another digest; it does not prove that the source file was correct.
+
+Use an evidence map:
+
+| Requirement ID | Requirement source/revision | Process record | Artifact test | Result | Reviewer / date |
+|---|---|---|---|---|---|
+| V-01 raster and aspect | | | independent metadata + picture review | | |
+| V-02 cadence | | | stream metadata + motion review | | |
+| A-01 channel layout | | | stream inspection + channel audition | | |
+| C-01 caption language/timing | | | file validation + full playback | | |
+| D-01 naming/package | | | manifest comparison | | |
+
+A blank cell is not a pass. Use Pass, Fail, Not Run, Not Applicable (with reason) or Blocked. “Looks fine” is not a reproducible result.
+
+## 10.16 Color pipeline and metadata: do not confuse labels with transforms
+
+Color finishing is a managed signal path, not a filename or metadata-label exercise. Distinguish:
+
+- **Source encoding/interpretation:** how the camera or source file represents image values.
+- **Working space:** the space in which grading or compositing operations occur.
+- **Display transform:** how working values are mapped for a particular viewing/display target.
+- **Output encoding:** the color characteristics expected in the delivered file.
+- **Metadata signaling:** tags that describe primaries, transfer characteristics, matrix and range to downstream systems.
+
+Changing a metadata tag does not transform pixel values. Applying a transform twice can produce an incorrect image even when the file reports the expected tags. Conversely, correct-looking values with missing or contradictory tags can be interpreted differently by another player.
+
+**Reproducible review procedure**
+
+1. Record the source camera/asset identity and any supplied color-management notes.
+2. Record the project working-space and display/output transform decisions, including who approved them.
+3. Identify whether source media is already display-referred or requires a transform; do not infer this from a filename alone.
+4. Record the target delivery color specification from its authoritative brief. If absent, mark it unresolved.
+5. Inspect the exported file's color metadata independently.
+6. Compare representative shots on a known, appropriately configured viewing path. Record display limitations; an uncalibrated screen cannot establish color-critical compliance.
+7. Check for clipped highlights/shadows, unexpected saturation shifts, legal/range issues where relevant, banding and transform duplication.
+8. If metadata and image appearance disagree, hold delivery. Diagnose the signal path before changing tags or applying another transform.
+
+**Worked decision:** A file reports the expected transfer tag but appears washed out in one player. This observation alone does not identify the cause. Compare the same file in a second known playback path, inspect the actual stream tags, confirm the intended output transform and check whether the first player interprets the tags correctly. Do not re-grade or retag until the mismatch is isolated.
+
+## 10.17 Audio channel mapping and loudness evidence
+
+A channel count is not a channel map. A two-channel stream might be stereo left/right, dual mono, or two unrelated feeds. A multi-channel stream requires an explicit channel-order convention and a documented mapping to the recipient's layout.
+
+Create a source-to-delivery routing table before export:
+
+| Source bus/track | Intended programme role | Destination channel/track | Test signal or content used | Verified by |
+|---|---|---|---|---|
+| Dialogue mix | Main dialogue | | | |
+| Music/effects | Programme mix | | | |
+| Optional stem | Dialogue/music/effects split | | | |
+
+Do not insert tones into a final programme merely to test routing unless the delivery specification requests them. Use a controlled test sequence or approved test asset.
+
+**Verification sequence**
+
+1. Read the required channel layout and order from the delivery specification.
+2. Compare the NLE bus/output routing with the approved routing table.
+3. Inspect the rendered file's stream count and channel layout using an independent tool.
+4. Audition channels discretely where the playback path permits; confirm that no channel is silent, duplicated, swapped or unexpectedly summed.
+5. Listen to the full programme for dialogue intelligibility, clicks, abrupt edits, distortion, unwanted silence and synchronization changes.
+6. Measure integrated loudness, loudness range or true peak only when the brief specifies the measurement method and target. Record the meter/tool version and measurement scope.
+7. Preserve the measurement report with the exact file/version identifier.
+
+Loudness measurement is method-dependent. A numeric result without the measurement standard, channel treatment, gating mode, file identity and target source is incomplete evidence. Do not invent a universal target when the recipient has not supplied one.
+
+## 10.18 Caption timing and frame-rate changes
+
+Captions are timed media. A caption file that matched an earlier cut may become inaccurate after a trim, retime, frame-rate conversion, insert or change to dialogue. The sidecar file and the video must be treated as a versioned pair.
+
+For each caption deliverable, record language, format, encoding, timing basis, associated video version, final cue end and reviewer. Inspect:
+
+- cue order and valid time syntax;
+- start/end ordering and prohibited overlaps for the target format;
+- text accuracy, speaker identification and meaningful sound information;
+- line length, segmentation, reading speed and safe placement;
+- synchronization at the opening, middle, end and every changed passage;
+- language/filename association and whether captions are sidecar, embedded or burned in.
+
+Do not assume that multiplying every cue time by one ratio correctly handles every edit. A constant-rate conversion may require a documented mapping; editorial trims and inserted sections require local cue movement and re-review. Variable-frame-rate media may use presentation timestamps that do not correspond to a simple integer frame count. Use the final approved timeline and target format's timebase, and document any conversion tool/version.
+
+**Dry-run example (simulated):** A review cut ends at 00:02:00.000 and its last subtitle ends at 00:01:58.500. The approved final cut is shortened by 3 seconds near the middle. It is not safe to subtract three seconds from every later cue blindly: cues before the trim remain unchanged, cues after it may shift, and cues intersecting the removed interval may need editorial reconstruction. Map affected cues to the final cut, then watch the complete programme with captions enabled.
+
+## 10.19 Risk-based QC and full-file playback protocol
+
+Risk-based testing prioritizes likely and consequential failures; it does not replace required full-file review. A short sample can detect some metadata or opening problems but cannot establish that the entire programme is defect-free.
+
+Use two passes:
+
+**Pass A — automated/measurement checks**
+- file exists and has plausible size;
+- container and expected streams are present;
+- raster, frame rate, duration and audio layout match the specification;
+- decode/probe completes without reported error;
+- caption file parses under the target format;
+- checksum is recorded where required.
+
+**Pass B — human full-runtime review**
+- watch the complete file at normal speed;
+- check opening, every transition, titles, credits and final frame;
+- listen to the entire soundtrack;
+- inspect captions while viewing;
+- revisit known high-risk sections frame-by-frame or with appropriate tools;
+- record exact version and time references for every defect.
+
+Risk register:
+
+| Failure mode | Impact | Detection | Release rule |
+|---|---|---|---|
+| Wrong version or unauthorized content | Critical | approval/change log comparison | Block |
+| Corrupt or incomplete master | Critical | independent decode + full playback | Block |
+| Missing programme audio/channel | Critical or major per brief | stream inspection + audition | Block until resolved |
+| Caption language/timing error | Major or critical per accessibility brief | validator + full caption review | Block if required deliverable fails |
+| Color interpretation mismatch | Major | metadata + controlled viewing comparison | Hold for diagnosis |
+| Minor naming inconsistency | Minor unless contractually critical | manifest comparison | Correct before handoff |
+| Checksum mismatch after transfer | Critical integrity failure | recalculate at source/destination | Block acceptance; retransmit/investigate |
+
+Severity is defined by the project's acceptance policy. Do not downgrade a rights, privacy, accessibility or corruption failure merely to meet a deadline.
+
+## 10.20 Annotated finishing dry run — simulated deliverable
+
+**Brief:** A fictional 90-second scene requires one high-quality master, one review copy and one English sidecar caption file. The brief supplies raster, frame rate, audio layout, codec and caption format; it does not state a loudness target.
+
+1. Create three separate matrix rows. Record the exact source document/revision for each specified property.
+2. Mark loudness target and measurement method “Not supplied — clarification required”; do not choose a familiar broadcast or web value.
+3. Freeze the approved picture-lock version and create a turnover manifest.
+4. Conform source media and graphics against the manifest. Record any missing dependency as a hold.
+5. Prepare the master and review export settings separately; watermark/security requirements belong to the review-copy row only if authorized.
+6. Export to staging. Record application/version and all material overrides.
+7. Inspect each actual file independently. Compare metadata with its own matrix row.
+8. Watch and listen to both complete exports. Check opening, transition points, dialogue, final credits and ending.
+9. Validate the sidecar caption structure and watch the entire master with captions enabled.
+10. Record defects. A wrong channel map is a release blocker; an absent loudness target is an unresolved specification, not a measured failure or a pass.
+11. Obtain clarification, correct only the affected output, assign a new version and repeat relevant regression tests.
+12. Build the manifest, calculate checksums if required, transfer to the authorized destination and compare destination checksums.
+13. Record recipient acceptance separately from transfer success.
+
+This is a paper dry run with fictional requirements. It is not an executed export, measured file or client acceptance.
+
+## 10.21 Guided practice, independent assignment and recovery
+
+**Guided practice — specification-to-evidence trace:** Choose a rights-cleared or self-created test sequence. Write one requirement for picture, one for audio, one for captions and one for packaging. For each, identify the requirement source, process record and artifact test. Leave one requirement intentionally unresolved and write a precise clarification request. Success requires that no unknown is silently converted into a guessed value.
+
+**Guided practice — channel and caption audit:** Using a test file or a paper-only simulation, map every required channel and identify at least four caption checkpoints (opening, post-edit-change region, middle and final cue). Record whether each check is executed or simulated. Explain why channel count alone and a caption parser alone are insufficient.
+
+**Independent assignment:** Produce a finishing evidence dossier for a 2–4 minute original scene. Include a versioned delivery matrix, color/audio/caption decision records, automated-check plan or reports, full-file playback log, defect/retest history, manifest and recipient-acceptance state. If no authorized media or software is available, submit a paper-only dossier and mark all execution fields Not Run; do not fabricate reports.
+
+**Troubleshooting extension**
+
+| Symptom | Diagnosis to perform before correction | Safe response |
+|---|---|---|
+| Correct tags, wrong appearance | Compare transform chain and independent playback paths | Hold; isolate interpretation versus pixel transform |
+| Correct channel count, wrong sound | Inspect channel order and route each source bus | Correct mapping in a new export version |
+| Captions drift only after edit point | Compare final cut and cue mapping around changed region | Retiming/reconstruction against final cut, then full review |
+| Metadata passes but playback fails | Test decode and inspect file completeness | Re-export or retransmit; do not waive decode failure |
+| Source and destination checksums differ | Confirm exact filenames and hash algorithm | Re-transfer verified source; investigate repeat mismatch |
+
+## 10.22 Knowledge check and answer guidance
+
+1. Why are requirement, process and artifact evidence separate?  
+   **Guidance:** They prove different things: what was required, what operation/settings were used, and what the actual file contains or does.
+
+2. Does correct color metadata prove correct pixel transformation?  
+   **Guidance:** No. Tags describe interpretation; they do not prove that the image values were transformed correctly.
+
+3. Why is channel count insufficient for audio compliance?  
+   **Guidance:** It does not establish channel order, role, content, duplication or silence.
+
+4. Why must a loudness report identify its method and file version?  
+   **Guidance:** Results depend on measurement method/scope and must be tied to the exact artifact.
+
+5. Why can a simple global caption offset fail after an editorial trim?  
+   **Guidance:** Only cues after or intersecting the changed interval may need local adjustment; earlier cues may remain correct.
+
+6. What does full-file playback add to automated probing?  
+   **Guidance:** Human review detects contextual, perceptual and content defects that metadata/decode checks cannot establish.
+
+7. Does a matching checksum mean the file is acceptable?  
+   **Guidance:** It means the compared bytes match; it does not prove that the file is the correct or compliant master.
+
+8. What is the correct state when a required specification field is missing?  
+   **Guidance:** Unresolved/Blocked pending clarification, not guessed, Pass or Not Applicable.
+
+## 10.23 Assessment rubric supplement and acceptance checklist
+
+Use the existing 100-point Lesson 08 rubric unchanged. The following evidence-quality checks clarify what assessors should look for within the existing criteria; they do not add points or change the 80/100 pass threshold.
+
+| Existing criterion supported | Evidence quality expected |
+|---|---|
+| Specification matrix and traceability | Every requirement has a source/revision; unknowns are explicit |
+| Export settings and version record | Settings, app/version and overrides identify the exact output attempt |
+| Independent metadata and playback QC | Metadata report and full-runtime human review refer to the same file |
+| Audio, caption and accessibility | Channel map, measurement method and caption/video version are traceable |
+| Delivery manifest and archive | Manifest, transfer status and checksum/restore scope are not conflated |
+
+**Release QC**
+- [ ] No required specification is guessed or silently defaulted.
+- [ ] Color metadata and image transform are assessed separately.
+- [ ] Audio channel order/content is verified, not inferred from channel count.
+- [ ] Loudness target and measurement method come from the approved brief.
+- [ ] Captions match the final cut and target timebase.
+- [ ] Automated checks and full-runtime human review are both recorded.
+- [ ] Every critical/major defect has a disposition and retest evidence.
+- [ ] Checksums are tied to exact files and algorithm; they are not presented as quality tests.
+- [ ] Recipient acceptance is recorded separately from successful transfer.
+- [ ] Paper-only/simulated/Not Run evidence is never described as executed.
+
+## 10.24 Version and tool limitations
+
+Revision 2.1 adds evidence-layer separation, color-pipeline reasoning, channel mapping, caption/version timing, risk-based QC and a reproducible finishing dry run. All procedures remain tool-independent. No NLE, encoder, color-managed display, audio meter, caption validator, checksum utility, transfer service or archive restore was executed for this revision. Menu names, codec support, metadata behavior and measurement implementations remain application/version/platform-dependent and must be verified against current official documentation before writing product-specific instructions.
+
 ## Accessibility, rights, privacy and professional practice
 
 - Captions must be accurate, synchronized, readable and appropriate to the intended language and audience. Do not treat auto-generated captions as approved without human review.
@@ -458,7 +677,8 @@ For the CT-02 narrative-scene capstone, Lesson 08 evidence is part of the final 
 
 ## Version notes and limitations
 
-- Revision 2.0 is a tool-independent academic expansion dated 2026-11-17.
+- Revision 2.1 (2026-12-04) adds requirement/process/artifact evidence separation, color-pipeline and metadata reasoning, channel-map verification, caption timing after edit changes, risk-based/full-runtime QC and a detailed finishing dry run.
+- Revision 2.0 (2026-11-17) established the tool-independent academic lesson and finishing workflow.
 - No specific NLE, encoder, operating system, loudness meter, caption validator or transfer service was executed for this lesson.
 - Codec availability, export controls, color-management behavior, metadata writing and caption support vary by application version and platform. Verify the exact installed version and current official documentation before writing menu-specific steps.
 - Delivery specifications, loudness targets, legal duties and retention rules vary by recipient, contract and jurisdiction. This lesson teaches a verification workflow and is not legal advice or a universal delivery specification.
