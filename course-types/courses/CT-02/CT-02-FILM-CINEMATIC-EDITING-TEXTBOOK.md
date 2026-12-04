@@ -1884,6 +1884,31 @@ The lab's actual-result columns are intentionally completed by the learner. A pa
 - [ ] Simulated and paper-only work is labeled honestly.
 
 
+
+### 10.22 Separate requirement, process and artifact evidence
+
+A finishing dossier should show three independent layers: the authoritative requirement and its revision; the process record (project/version, application and export configuration); and tests performed on the actual rendered artifact. A preset screenshot cannot prove the output file. A metadata report cannot prove full playback. A checksum proves byte identity against another digest, not media quality. Map each requirement to a process record and a specific artifact test, with result, reviewer and date.
+
+### 10.23 Color transforms and metadata signaling
+
+Distinguish source interpretation, working space, display transform, output encoding and metadata signaling. Metadata tags describe how downstream systems should interpret image values; changing a tag does not transform pixel values. A second transform can be as incorrect as a missing transform. When tags and appearance disagree, hold delivery and isolate the signal path using an independent playback path and documented color decisions. Do not infer color compliance from an uncalibrated display.
+
+### 10.24 Audio channel maps and measurement provenance
+
+A stream's channel count does not establish channel order or programme role. Record source bus, intended role and destination channel. Verify the rendered stream independently and audition channels separately where possible. Loudness and true-peak results must identify the measurement method, scope, tool/version, exact file and target source. A number without these details is not reproducible acceptance evidence.
+
+### 10.25 Caption timing after editorial changes
+
+Treat the caption file and video as a versioned pair. A trim can affect only cues after or intersecting the changed interval; a global offset can therefore damage cues that were already correct. Map changed regions against the final cut and target timebase, validate file structure, then watch the complete programme with captions enabled. VFR and frame-rate conversion require explicit timestamp/timebase handling rather than assumptions based on a nominal frame count.
+
+### 10.26 Risk-based QC and full-runtime review
+
+Automated probing can check metadata, stream presence and decode behavior; it cannot replace a full human review of picture, sound, meaning, captions and credits. Use automated checks for measurable properties and full-runtime playback for contextual/perceptual defects. Severity follows the project's acceptance rules. Critical rights, corruption, unauthorized-content or required-accessibility failures block release. A checksum is an integrity comparison, not a creative or technical QC pass.
+
+### 10.27 Chapter 10 worked finishing evidence trace
+
+For a fictional 90-second scene requiring a master, review copy and sidecar captions, create separate specification rows. If loudness target/method is absent, mark it unresolved and request clarification. Conform the approved picture lock, export to staging, inspect each actual file, perform full playback, validate captions against the final cut, record defects and retests, then manifest and transfer the approved versions. Recipient acceptance is a separate record from transfer success. This example is a paper simulation, not an executed export.
+
 ## Chapter 11 — AI-Assisted Film Editing and Automation
 
 ### 11.1 Appropriate AI uses
