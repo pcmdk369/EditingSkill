@@ -2254,3 +2254,98 @@ A 25 fps sequence contains 4,500 frames using a half-open duration convention. A
 Learner / reviewer / date:  
 Evidence location:  
 Unresolved issue / next action:
+
+
+## 28. Finishing Evidence, Color/Audio/Caption Verification and Release QC
+
+Use this worksheet with **CT-02 Lesson 08 revision 2.1**. Record actual evidence only when the operation was performed. Use Simulated, Paper-only, Not Run, Not Verified or Not Applicable with a reason where appropriate.
+
+### 28.1 Requirement-to-evidence trace
+
+| Requirement ID | Brief/specification and revision | Process record | Actual artifact test | Result | Reviewer/date |
+|---|---|---|---|---|---|
+| Picture raster/cadence | | | | | |
+| Color output/metadata | | | | | |
+| Audio layout/loudness | | | | | |
+| Caption format/timing | | | | | |
+| Runtime/naming/package | | | | | |
+
+### 28.2 Color pipeline decision record
+
+| Item | Source/decision | Evidence or uncertainty |
+|---|---|---|
+| Source interpretation | | |
+| Working space | | |
+| Display transform | | |
+| Output transform/encoding | | |
+| Required metadata tags | | |
+| Viewing/display limitation | | |
+| Approver and version | | |
+
+### 28.3 Audio channel routing and measurement record
+
+| Source bus/track | Programme role | Destination channel | Independent inspection/audition | Result |
+|---|---|---|---|---|
+| Dialogue | | | | |
+| Music/effects | | | | |
+| Additional stem | | | | |
+
+| Measurement | Method/standard | Tool/version | File/version | Target source | Result |
+|---|---|---|---|---|---|
+| Integrated loudness | | | | | |
+| True peak | | | | | |
+| Other required metric | | | | | |
+
+Do not enter a guessed target. Mark missing specification as unresolved.
+
+### 28.4 Caption/video version pairing
+
+| Caption file/language | Format/encoding | Video version | Timing basis | Changed region checked | Full caption playback | Reviewer |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+### 28.5 Automated and human QC log
+
+| Test ID | Automated or human | File/version | Scope/time range | Expected result | Observed result | Pass/fail/not run | Evidence |
+|---|---|---|---|---|---|---|---|
+| Metadata | | | | | | | |
+| Decode | | | | | | | |
+| Full picture playback | | | | | | | |
+| Full audio playback | | | | | | | |
+| Caption validation/playback | | | | | | | |
+| End/credits check | | | | | | | |
+
+### 28.6 Defect and retest record
+
+| Defect ID | Severity | File/version/time reference | Observed vs expected | Correction/version | Regression checks | Retest result / approver |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+| | | | | | | |
+| | | | | | | |
+
+### 28.7 Transfer and acceptance distinction
+
+| File/version | Source checksum/algorithm | Destination checksum/algorithm | Match? | Transfer status | Recipient acceptance reference |
+|---|---|---|---|---|---|
+| | | | | | |
+
+A checksum match does not equal recipient acceptance. A successful transfer does not prove that the file meets the brief.
+
+### 28.8 Release decision
+
+- [ ] All required fields have authoritative sources.
+- [ ] Unknown specification values have been clarified or formally accepted as exceptions.
+- [ ] Color transform and metadata have been reviewed separately.
+- [ ] Audio routing and required measurements are traceable.
+- [ ] Captions match the final video version and timing basis.
+- [ ] Automated checks and full-runtime human review are recorded.
+- [ ] Critical/major defects are closed or formally dispositioned under the acceptance policy.
+- [ ] Manifest and transfer records match the actual package.
+- [ ] Recipient acceptance is recorded separately.
+- [ ] Simulated, paper-only and Not Run work is not claimed as executed.
+
+**Decision:** Pass / Fail / Blocked / Conditional exception  
+**Authorized decision owner:**  
+**Version and date:**  
+**Outstanding action / owner:**
+
