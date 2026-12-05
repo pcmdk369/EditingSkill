@@ -6,7 +6,7 @@
 - Prerequisites: Lessons 01–08; ability to identify source media, timecode, editorial beats, continuity risks and delivery requirements
 - Tools/environment: Optional transcription, media search, scene analysis, caption drafting, NLE scripting or workflow automation tools. A manual workflow is always an acceptable alternative.
 - Software policy: Tool-independent. Record provider, product, model/tool version, date, settings and data-handling terms for any system used. No product availability, interface behavior or vendor privacy promise is assumed.
-- Version/review date: 2.0 — 2026-11-17
+- Version/review date: 2.1 — 2026-12-05
 
 ## Learning outcomes
 
@@ -433,6 +433,105 @@ Design an AI-assisted workflow for a 3–5 minute scene or interview. You may im
 - [ ] Retention and deletion follow project authorization.
 - [ ] Simulation and actual execution are clearly distinguished.
 
+
+## Evaluation design: representative tests, critical errors and safe automation
+
+A demonstration is not an evaluation. Define the intended task conditions and failure gates before reviewing outputs.
+
+### Representative test-set and holdout design
+
+1. Define the intended media population and use: interview transcription, multilingual dialogue, shot-boundary proposals, semantic footage search or a deterministic file operation.
+2. Stratify by task-relevant conditions such as clean/noisy audio, overlapping speakers, language switching, short/long utterances, proper names, numbers and recording quality. Do not substitute demographic labels for measured task conditions.
+3. Select examples using a recorded rule. Preserve a separate holdout set that is not used to tune prompts, settings or thresholds.
+4. Create a reference annotation with source ranges, annotator, version and adjudication notes. Preserve uncertainty where the source itself is ambiguous.
+5. Record coverage gaps and exclusions. A large duration of easy material is not necessarily representative.
+
+### Metrics and critical-error analysis
+
+For transcription, word error rate is WER = (S + D + I) / N, where S is substitutions, D deletions, I insertions and N reference words. State tokenization, punctuation and normalization rules before comparing outputs. Report aggregate WER separately from critical errors such as changed negation, names, numbers, speaker attribution, omitted speech and context loss.
+
+For boundary proposals, define a matching tolerance first. Report precision = TP/(TP+FP) and recall = TP/(TP+FN), then inspect false-positive and false-negative examples. For semantic search, use known relevant and irrelevant source ranges and verify every selected result in context. Similarity is not proof of relevance.
+
+A fluent output or high aggregate score does not override a predeclared critical-error gate.
+
+### Worked example — simulated transcript pilot
+
+A 100-word reference is compared with a draft containing 4 substitutions, 3 deletions and 1 insertion. WER = (4+3+1)/100 = 8%. One substitution changes a consequential “not” into an affirmative statement. The pilot fails its critical semantic-error gate despite the 8% aggregate WER.
+
+Recovery: reject the affected quote, listen to the original audio across the complete question and answer, correct the transcript in a separate human-reviewed version, preserve raw output, record the error and reviewer, and test the holdout set. Do not silently overwrite raw output.
+
+### Annotated evaluation dry run
+
+| Stage | Evidence | Decision | Record |
+|---|---|---|---|
+| Task and risk | Defined input, purpose, permitted use and harm | Approve, manual-only or prohibit | Task specification and risk decision |
+| Test design | Stratified sample and verified reference | Is coverage adequate? | Selection and reference versions |
+| Tool run | Raw output and frozen settings | Is output traceable? | Provider/model/version/date/settings |
+| Measurement | Metric plus critical-error log | Are all gates met? | Counts, examples and uncertainty |
+| Holdout | Untuned examples | Does result generalize? | Separate holdout report |
+| Human review | Original media and full context | Accept, correct or reject | Reviewer and disposition |
+| Release decision | QC and fallback | Limit scope or stop | Authorized approval |
+
+### Guided practice
+
+Use a permissioned 60–120 second clip, or clearly labeled simulated data. Mark 5–10 critical words/facts before examining the draft. Classify substitutions, deletions, insertions, timing errors, speaker errors and uncertain spans. Calculate WER after agreeing tokenization. Explain why the score does or does not satisfy the critical gates.
+
+Success criteria: calculations are reproducible; critical errors are visible separately; selected quotes have source-range evidence; uncertainty is not converted into guessed certainty.
+
+### Independent assignment
+
+Write a two-page evaluation protocol for one editorial AI task. Include intended and prohibited uses, asset/consent scope, test-set strata, reference method, holdout, metrics, critical gates, human review, stop condition, fallback and provenance. Submit a pilot report using authorized material or simulated data. Confidential media must not be uploaded merely to complete this assignment.
+
+### Automation fixture, dry run, idempotency and rollback
+
+Before a script, macro or batch operation touches a live project:
+
+1. Create a disposable fixture with known files and an expected manifest.
+2. Define invariants: originals unchanged, source-to-output mapping preserved, no destination collision, no silent overwrite and expected metadata retained.
+3. Run a dry run that reports proposed actions without writing. Compare it with the manifest.
+4. Execute only on a copy and preserve logs, output manifest and errors.
+5. Repeat the operation. Check whether the second run is idempotent or follows a documented expected behavior without duplicate outputs.
+6. Simulate interruption and verify safe recovery or restoration.
+7. Compare file identities with a named checksum method where useful. A checksum match verifies compared bytes, not editorial correctness.
+8. Require human authorization before any limited production run; preserve backup and manual fallback.
+
+Expected evidence: fixture manifest, dry-run log, first/second-run results, collision test, recovery result, tool/version and authorization. Mark unperformed checks Not Run.
+
+### Troubleshooting
+
+| Symptom | Likely cause | Diagnosis | Recovery |
+|---|---|---|---|
+| Low WER but wrong meaning | Critical error diluted by average | Inspect negation, names, numbers and context | Fail affected item and apply critical gate |
+| Results vary between runs | Model/configuration/input changed | Compare provider, model, prompt, settings and source | Freeze configuration; retest holdout |
+| Reference annotators disagree | Ambiguous source or undefined convention | Review source and annotation rules | Adjudicate or mark uncertain |
+| Search returns similar but wrong footage | Similarity lacks context | Inspect original range and neighboring action | Add negative examples and source verification |
+| Batch run creates duplicates | No idempotency/collision test | Compare dry-run and repeated-run logs | Stop, restore copy and correct fixture tests |
+| Human review is a rubber stamp | No meaningful source inspection | Check evidence of original review | Require named reviewer and critical-field checks |
+
+### Additional knowledge check and answer guidance
+
+15. Why keep holdout examples separate from prompt development?  
+Answer: to estimate performance on examples not used to tune the workflow; repeated tuning contaminates the holdout.
+
+16. Can an 8% WER transcript pass if it reverses a consequential negation?  
+Answer: no, when meaning-critical errors are a defined gate. Aggregate accuracy cannot override it.
+
+17. What do precision and recall measure for boundary proposals?  
+Answer: precision is the fraction of proposed boundaries that match reference boundaries; recall is the fraction of reference boundaries found. Inspect FP and FN cases.
+
+18. Why preserve uncertain speech as uncertain?  
+Answer: guessing converts missing evidence into fabricated certainty and may change meaning or attribution.
+
+19. What does idempotency testing reveal?  
+Answer: whether repeating an operation creates duplicates or unexpectedly changes already-correct outputs.
+
+20. Does a checksum prove a transcript is true?  
+Answer: no. It supports byte-identity comparison only.
+
+### Additional assessment evidence
+
+Without changing the existing 100-point weighting, assess test-set design and holdout separation; task-specific metrics and critical-error analysis; meaningful human approval and stop conditions; fixture, dry-run, collision, idempotency and rollback evidence; and honest Simulated, Paper-only, Not Run and Not Verified labels.
+
 ## Further study and references
 
 ### Primary course resources
@@ -452,6 +551,9 @@ Design an AI-assisted workflow for a 3–5 minute scene or interview. You may im
 External frameworks support risk and provenance concepts. They do not replace the project's contracts, privacy policy, rights review or human editorial approval.
 
 ## Version and change notes
+
+- **2.1 — 2026-12-05:** Added representative evaluation-set/holdout design, WER and boundary-metric interpretation, critical semantic-error gates, simulated transcript calculation, annotated evaluation trace, guided/independent practice, troubleshooting, six answer-guided checks and fixture-based dry-run/idempotency/rollback requirements. Existing rubric weighting is unchanged.
+
 
 - **2.0 — 2026-11-17:** Expanded the working draft into a full academic lesson with measurable outcomes, prerequisites, terminology, suitability theory, risk assessment, tool alternatives, six-phase procedure, worked transcript example, annotated dry run, four guided exercises, independent workflow assignment, troubleshooting, 14 answer-guided knowledge checks, 100-point rubric, QC gates and authoritative references.
 - Tool-independent by design. No AI provider, model, NLE feature, upload, transcript, media render or automated edit was executed for this lesson.
