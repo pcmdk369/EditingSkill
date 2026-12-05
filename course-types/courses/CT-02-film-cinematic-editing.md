@@ -278,3 +278,13 @@ Every level must include measurable outcomes, definitions, theory, verified tool
 - CT-02 remains authored / review pending; independent academic, accessibility, rights/privacy and exact-version technical validation remain outstanding.
 
 Direct resources: [Lesson 08](CT-02/lessons/lesson-08-finishing-delivery-and-quality-control.md); [Textbook Chapter 10.22–10.27](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1022-separate-requirement-process-and-artifact-evidence); [Workbook Section 28](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#28-finishing-evidence-coloraudiocaption-verification-and-release-qc); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
+
+
+## Lesson 09 AI evaluation and automation validation update — 2026-12-05
+
+- Advanced [Lesson 09 — AI-Assisted Editing and Editorial Automation](CT-02/lessons/lesson-09-ai-assisted-editing-and-editorial-automation.md) to revision 2.1 with representative test-set/holdout design, WER and boundary-metric interpretation, critical semantic-error gates, simulated transcript evaluation, human review, fixture-based automation testing, idempotency and rollback.
+- Added textbook Chapter 11.22 and Workbook Section 29. Existing lesson rubric weighting and manual alternatives are preserved.
+- Procedures are tool-independent. Examples are simulated. No AI provider/model, transcription service, NLE, script, batch automation, source media or learner assessment was executed.
+- CT-02 remains authored / review pending; independent academic, privacy/rights, accessibility and exact-version practical validation remain outstanding.
+
+Direct resources: [Lesson 09](CT-02/lessons/lesson-09-ai-assisted-editing-and-editorial-automation.md); [Textbook Chapter 11.22](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1122-evaluation-sets-critical-errors-and-automation-fixture-tests); [Workbook Section 29](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#29-ai-evaluation-set-critical-error-and-automation-test-record); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
