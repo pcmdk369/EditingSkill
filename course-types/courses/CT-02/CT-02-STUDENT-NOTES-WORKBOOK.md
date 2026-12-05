@@ -2349,3 +2349,81 @@ A checksum match does not equal recipient acceptance. A successful transfer does
 **Version and date:**  
 **Outstanding action / owner:**
 
+
+## 29. AI Evaluation Set, Critical-Error and Automation Test Record
+
+Use with CT-02 Lesson 09 revision 2.1. Record actual results only after tests occur. Label simulated and paper-only exercises. Do not upload confidential or unapproved media.
+
+### 29.1 Task and authorization
+
+| Field | Record |
+|---|---|
+| Task / intended use / prohibited use | |
+| Asset owner / permission / consent scope | |
+| Provider / model / application / version | |
+| Processing destination / retention / reuse terms checked | |
+| Decision: approved / controlled / manual-only / prohibited | |
+| Human decision owner / date / stop condition / fallback | |
+
+### 29.2 Test-set and reference design
+
+| Sample ID | Task-relevant stratum | Source ID/range | Permission | Reference/annotator version | Holdout? | Exclusion/uncertainty |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+| | | | | | | |
+| | | | | | | |
+
+Record selection method, coverage gaps, tokenization convention and adjudication. Keep holdout examples out of prompt/settings tuning.
+
+### 29.3 Transcript error and metric log
+
+| Sample | Reference words N | Substitutions S | Deletions D | Insertions I | WER | Critical errors | Timing/speaker issues | Decision |
+|---|---:|---:|---:|---:|---:|---|---|---|
+| | | | | | | | | |
+
+WER = (S + D + I) / N. Record normalization rules. Critical-error checklist: changed negation; wrong name/number/date; wrong speaker; omitted/invented speech; quote context loss; uncertainty presented as certainty; translation changes meaning.
+
+### 29.4 Boundary/search evaluation
+
+| Test ID | Reference item/range | Predicted result | Match tolerance | TP/FP/FN | Precision | Recall | Context verified? | Decision |
+|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | |
+
+Define matching before scoring. Inspect false positives and false negatives; similarity alone is not correctness.
+
+### 29.5 Automation fixture and rollback
+
+| Test | Expected invariant | Method/tool version | Result | Evidence | Status |
+|---|---|---|---|---|---|
+| Source preservation | Originals unchanged | | | | |
+| Dry run | No writes; proposed actions complete | | | | |
+| Collision detection | No overwrite/ambiguous destination | | | | |
+| First fixture run | Outputs match manifest | | | | |
+| Second run | Idempotent or expected behavior documented | | | | |
+| Interruption/recovery | Safe resume or restore | | | | |
+| Output identity | Manifest/checksum comparison | | | | |
+| Human authorization | Limited run explicitly approved | | | | |
+
+### 29.6 Human review and provenance
+
+| Output/source range | Critical fields checked | Original source reviewed? | Correction/disposition | Reviewer | Approval/version |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+
+Keep raw output separate from corrected output. Provenance documents declared transformations; it does not prove truth or completeness.
+
+### 29.7 Final decision
+
+- [ ] Test-set strata, exclusions and holdout are documented.
+- [ ] Metric conventions and critical-error gates are explicit.
+- [ ] Human reviewer inspected the original source.
+- [ ] Provider/model/version and data terms are recorded.
+- [ ] Fixture dry run, collision, repeat-run and rollback checks are recorded.
+- [ ] Manual fallback exists.
+- [ ] Synthetic alteration has separate rights/consent/disclosure approval.
+- [ ] Simulated, Paper-only, Not Run and Not Verified are not represented as Pass.
+
+Decision: Accept for defined scope / Restrict / Retest / Manual-only / Reject  
+Authorized owner/date:  
+Unresolved risk/next action:
