@@ -2220,6 +2220,19 @@ A paper simulation can demonstrate evaluation design, but it cannot be submitted
 - Use the current official documentation and terms for the selected provider, model and editing application. Record access date, plan/edition, model identifier and relevant configuration when available.
 - **Version note — 2026-11-19:** expanded the existing working Chapter 11 with an end-to-end evaluation workflow, representative test design, task-specific metrics, structured outputs, prompt boundaries, untrusted-input handling, failure escalation, a simulated interview pilot, guided/independent assignments, knowledge guidance, rubric and QC. This remains tool-independent. No provider, NLE, transcript service, media upload or automation was executed for this update.
 
+
+### 11.22 Evaluation sets, critical errors and automation fixture tests
+
+A representative evaluation set reflects the intended media conditions, not merely a large duration. Stratify examples by task-relevant conditions such as clean/noisy audio, overlapping speakers, language switching, names, numbers and recording quality. Keep holdout examples separate from prompt or settings development. Create a verified reference with source ranges and preserve uncertainty where the source is ambiguous.
+
+For transcription, WER = (S+D+I)/N, where S, D and I are substitutions, deletions and insertions and N is the reference word count. State tokenization and normalization rules. Report meaning-critical errors separately: changed negation, name, number, speaker or quote context can invalidate output even when aggregate WER is low. For boundary detection, define a matching tolerance and report precision TP/(TP+FP) and recall TP/(TP+FN), inspecting false positives and false negatives. Metrics do not establish story understanding.
+
+**Simulated example:** a 100-word reference has 4 substitutions, 3 deletions and 1 insertion. WER is 8%. One substitution reverses a consequential negation, so the critical-error gate fails. Reject the affected quote and verify the complete context against original audio.
+
+For automation, use a disposable fixture with a known manifest. Require a dry-run plan, collision detection, source preservation, repeat-run/idempotency behavior, interruption recovery, logs and rollback. A checksum supports byte-identity comparison; it does not establish semantic accuracy or media quality. Require human authorization before any production run.
+
+All examples are tool-independent and simulated. No AI model, transcription provider, NLE, script, batch process or media asset was executed for this section.
+
 ## Chapter 12 — Capstone: Edit a 3–5 Minute Narrative Scene
 
 ### Brief
