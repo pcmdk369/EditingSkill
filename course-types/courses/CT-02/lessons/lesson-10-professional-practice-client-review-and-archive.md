@@ -21,6 +21,7 @@ By the end of this lesson, learners can:
 7. Apply rights, consent, privacy, confidentiality, accessibility and retention requirements to client delivery and archive.
 8. Design an archive and recovery plan that identifies ownership, storage locations, access, retention, migration and restore testing.
 9. Communicate limitations, risks, schedule changes and handoff responsibilities professionally.
+10. Design least-privilege review access, respond through an authorized incident route, and define evidence-based archive/restore acceptance without overstating what a test proves.
 
 **Evidence standard:** Submit a scope/approval matrix, review-copy record, feedback log, revision history, rights/credits checklist, portable project manifest, transfer verification, archive record and restore-test evidence. Simulations must be labeled as such.
 
