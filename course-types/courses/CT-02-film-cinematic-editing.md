@@ -100,7 +100,7 @@ Lessons 01–10 have authored lesson files. Lessons 01–10 have expanded academ
 - [CT-02 Narrative Scene Capstone](CT-02/capstone/README.md)
 
 ## Course status
-**Authored — textbook (13 chapters), student workbook (26 sections), ten expanded academic lessons, four practical labs, one knowledge assessment and one narrative-scene capstone brief.** Labs 01–04 have professional-lab revision 2.0 (2026-11-26, 2026-11-27, 2026-11-24 and 2026-11-25 respectively). All four labs remain unexecuted. CT-02 is content-authored at the planned lesson sequence level, but is not yet independently reviewed, technically validated or complete. Exact-version software execution, real practice-media/project validation, independent academic/editorial/accessibility/rights/privacy review, assessment review and learner capstone evidence remain outstanding. The knowledge assessment uses a 70/100 threshold plus a 21/30 practical-evidence minimum; the capstone uses a separate 80/100 threshold and mandatory gates.
+**Authored — textbook (13 chapters), student workbook (30 sections), ten expanded academic lessons, four practical labs, one knowledge assessment and one narrative-scene capstone brief.** Labs 01–04 have professional-lab revision 2.0 (2026-11-26, 2026-11-27, 2026-11-24 and 2026-11-25 respectively). All four labs remain unexecuted. CT-02 is content-authored at the planned lesson sequence level, but is not yet independently reviewed, technically validated or complete. Exact-version software execution, real practice-media/project validation, independent academic/editorial/accessibility/rights/privacy review, assessment review and learner capstone evidence remain outstanding. The knowledge assessment uses a 70/100 threshold plus a 21/30 practical-evidence minimum; the capstone uses a separate 80/100 threshold and mandatory gates.
 
 
 ## Practical lab development record — 2026-11-24
@@ -288,3 +288,13 @@ Direct resources: [Lesson 08](CT-02/lessons/lesson-08-finishing-delivery-and-qua
 - CT-02 remains authored / review pending; independent academic, privacy/rights, accessibility and exact-version practical validation remain outstanding.
 
 Direct resources: [Lesson 09](CT-02/lessons/lesson-09-ai-assisted-editing-and-editorial-automation.md); [Textbook Chapter 11.22](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1122-evaluation-sets-critical-errors-and-automation-fixture-tests); [Workbook Section 29](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#29-ai-evaluation-set-critical-error-and-automation-test-record); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
+
+
+## Lesson 10 professional access and archive update — 2026-12-06
+
+- Advanced [Lesson 10 — Professional Practice, Client Review and Archive](CT-02/lessons/lesson-10-professional-practice-client-review-and-archive.md) to revision 2.1 with asset classification, role-based least-privilege review access, distribution/incident response, archive-manifest schema and isolated restore-test acceptance. Existing lesson rubric weighting is unchanged.
+- Added textbook Chapter 13.10 and [Workbook Section 30 — Professional Review Access, Incident and Archive Acceptance Record](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#30-professional-review-access-incident-and-archive-acceptance-record).
+- Procedures are tool-independent. No review platform, access log, incident response, checksum utility, storage service, project restore or learner assessment was executed. Simulated examples are not incident evidence.
+- CT-02 remains authored / review pending; independent academic, accessibility, rights/privacy and exact-version practical validation remain outstanding.
+
+Direct resources: [Lesson 10](CT-02/lessons/lesson-10-professional-practice-client-review-and-archive.md); [Textbook Chapter 13.10](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1310-review-access-incident-containment-and-archive-acceptance); [Workbook Section 30](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#30-professional-review-access-incident-and-archive-acceptance-record); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
