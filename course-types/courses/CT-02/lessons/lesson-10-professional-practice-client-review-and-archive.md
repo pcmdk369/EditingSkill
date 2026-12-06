@@ -6,7 +6,7 @@
 - Prerequisites: Lessons 01–09; completed or simulated capstone edit; understanding of picture lock, finishing, rights, consent and version control
 - Tools/environment: Project storage, review system, media player, file manifest, checksum utility where available, written brief and retention policy
 - Software policy: Tool-independent. Record exact application, operating system, storage system and utility versions when used. Review platform and archive feature behavior is version-dependent.
-- Version/review date: 2.0 — 2026-11-17
+- Version/review date: 2.1 — 2026-12-06
 
 ## Learning outcomes
 
@@ -519,8 +519,220 @@ Prepare a complete professional handoff for a 3–5 minute scene or a clearly la
 
 This lesson does not prescribe legal retention periods, universal backup counts or jurisdiction-specific obligations. Confirm the applicable contract, client policy and qualified advice.
 
+
+## Advanced professional control — review access, incident response and archive acceptance
+
+This module extends the existing client-review and archive workflow with three controls that must be evidenced separately: who can access a review asset, how an exposure or integrity incident is contained, and what makes an archive package acceptable for handoff. It does not prescribe a universal legal or security policy. Follow the client agreement, organizational security policy and applicable qualified guidance.
+
+### 1. Data classification before distribution
+
+Classify each project asset before choosing a review or transfer route. Use the most restrictive applicable classification; an asset may inherit restrictions from identifiable people, unreleased content, confidential claims, location information, music or third-party material.
+
+| Working class | Example | Minimum handling decision |
+|---|---|---|
+| Public-approved | Final asset explicitly cleared for public release | Publish only through the approved release channel |
+| Project-internal | Non-sensitive working cut and production notes | Restrict to named project participants |
+| Confidential | Unreleased campaign, client footage, contract material | Approved storage/review service; named access; controlled expiry |
+| Restricted/sensitive | Personal, protected, legally restricted or security-sensitive material | Do not distribute until the authorized owner confirms an approved handling route |
+
+A label is a handling aid, not a legal classification. If the owner, permission scope or permitted processing destination is unknown, stop distribution and request clarification. Never put credentials, private review URLs, personal data or confidential source media into a public repository, public issue, or unapproved automation log.
+
+### 2. Least-privilege review access
+
+Give each recipient only the access needed for their role and review period. Distinguish viewing, commenting, downloading, editing, approval and administration; a platform's feature names and actual behavior vary by release and account configuration.
+
+| Role (illustrative) | View | Comment | Download source | Approve | Manage access |
+|---|---:|---:|---:|---:|---:|
+| Client decision owner | Yes | Yes | Only if required | Defined scope | No by default |
+| Creative reviewer | Yes | Yes | No by default | Creative input only unless delegated | No |
+| Legal/factual reviewer | Relevant version | Restricted to assigned review | No by default | Assigned claims only | No |
+| Editor | Yes | Yes | Authorized working assets | No client sign-off by default | Only if delegated |
+| Platform/security administrator | Only as operationally necessary | No creative authority | No by default | No | Yes |
+
+This matrix is an example, not a default permission prescription. Record the actual named role, access purpose, permission, grantor, start/end time, review version and revocation evidence. Use a separate approval record: access to a file does not grant authority to approve its content.
+
+### 3. Review-distribution and incident procedure
+
+Before sending a review copy:
+
+1. Confirm the exact export/project version and its classification.
+2. Confirm every recipient and the reason each needs access.
+3. Select an organization-approved transfer/review route; verify its current settings rather than assuming a link is private.
+4. Set the narrowest available permissions and expiry consistent with the review.
+5. Send access instructions through the approved channel; do not put passwords in the same message as a protected link.
+6. Test as an authorized recipient without using another person's account or bypassing controls.
+7. Record the version, recipient roles, permission state, expiry/revocation plan and distribution timestamp.
+8. At review close, revoke temporary access where required and record the result.
+
+If a link is sent to the wrong recipient, access is broader than intended, a device/storage location is lost, or a file appears altered:
+
+1. Stop further distribution and editing of the affected copy.
+2. Preserve the minimum evidence needed to investigate; do not publicly repost the exposed material.
+3. Notify the designated project/security/privacy owner through the approved incident route promptly.
+4. Revoke or restrict affected access where authorized; do not destroy evidence or make unsupported claims about who accessed a file.
+5. Identify affected versions, recipients, assets and downstream copies from the distribution log.
+6. Follow the owner's incident, notification, retention and recovery instructions.
+7. Reissue only after the owner authorizes a corrected distribution.
+8. Record containment, decisions, unresolved uncertainty and closure authority.
+
+The editor should not independently decide whether a legally reportable breach occurred. Escalate; do not make legal conclusions from this lesson.
+
+### 4. Archive manifest: identity, dependencies and custody
+
+A useful manifest must let a future custodian identify the package and understand its limits. Record at least:
+
+| Field | Purpose |
+|---|---|
+| Project/archive ID and package version | Stable package identity |
+| Package creation date and responsible role | Provenance of packaging |
+| Approved master/version and approval reference | Links deliverable to authority |
+| Relative path and filename | Locates each item without relying on a personal drive path |
+| Asset role/type and size | Distinguishes project, source, proxy, export, caption, graphic and documentation |
+| File checksum algorithm and digest (if used) | Supports byte-identity comparison |
+| Rights/license/consent reference and restrictions | Prevents unauthorized reuse |
+| External dependency and exact version | Identifies fonts, plugins, LUTs, codecs or applications that may be unavailable |
+| Storage location class and access owner | Identifies controlled custody without exposing secrets |
+| Retention/review/deletion date and authority | Makes lifecycle decisions explicit |
+| Restore-test ID, date, environment and result | Connects package to actual recovery evidence |
+| Known exclusions and limitations | Prevents false completeness claims |
+
+Use relative paths and stable asset IDs. Do not place passwords, access tokens, private URLs or unnecessary personal information in the manifest. A checksum detects a byte-level mismatch against a known digest; it does not prove the file is authorized, decodable, complete, safe, or creatively correct. A manifest that lists a plugin does not grant a license to transfer it.
+
+### 5. Restore test: acceptance protocol
+
+A restore test is a controlled attempt to reconstruct a usable project from the archived package, not simply a check that a folder exists.
+
+1. Select a package version and verify that the test is authorized.
+2. Restore into a separate destination; do not overwrite the archive or active working project.
+3. Compare expected and restored file inventories; check sizes and digests where recorded.
+4. Identify missing, extra, renamed or unreadable assets.
+5. Open the project using a recorded environment. Record application/platform/version and any unavailable dependency.
+6. Check the designated sequence, media links, audio routing, graphics, captions and a representative section of playback where practical.
+7. Compare the restored approved export against its recorded identity/specification; do not infer content equivalence from filename alone.
+8. Record each failure, its impact, repair owner and retest result.
+9. Classify the outcome: **Pass**, **Conditional**, **Fail** or **Not Run**. A conditional result must name the limitation and owner; it is not a pass.
+10. Obtain the archive owner's acceptance or record that acceptance is pending.
+
+A successful restore of one project does not prove every file in a large archive is recoverable. State the test sample and coverage honestly.
+
+### 6. Worked example — misdirected review link
+
+**Simulated situation:** A confidential rough cut intended for three named reviewers is accidentally shared with a broader distribution group. The editor notices before receiving feedback.
+
+**Decision trace:**
+
+- Stop sending reminders and pause the review round.
+- Preserve the distribution record and exact review version ID.
+- Notify the designated project owner/security contact using the approved incident channel.
+- Restrict or revoke the link only within the editor's delegated authority; record the action and time.
+- Ask the owner to determine investigation, recipient notification and retention steps.
+- Reissue only after authorization, using a new review record and the narrowest permitted access.
+- Mark the original review copy as withdrawn; do not delete the master or silently overwrite it.
+- Record that actual access by unintended recipients is unknown unless reliable evidence establishes otherwise.
+
+**Expected result:** containment and escalation are evidenced, uncertainty is preserved, and the editor does not claim that no one viewed the asset merely because no comment was received. This scenario is fictional; no platform or incident response was executed.
+
+### 7. Guided practice
+
+**Exercise E — Access and distribution plan (35 minutes)**
+
+Using fictional roles and a simulated confidential scene, create an access matrix for a decision owner, creative reviewer, factual reviewer and editor. For each role specify purpose, view/comment/download/approve/admin permissions, grantor, expiry and revocation evidence.
+
+Success criteria: no role receives approval authority merely because it can view or comment; all unknown permission behavior is marked for platform verification.
+
+**Exercise F — Incident tabletop (30 minutes)**
+
+Walk through the misdirected-link scenario above. Produce a timeline with detection, containment, escalation, owner decision, reissue and closure. Separate facts, assumptions and unknowns.
+
+Success criteria: no invented access evidence, no unauthorized public disclosure, no unsupported legal conclusion and no destructive action that removes required evidence.
+
+**Exercise G — Archive acceptance (45 minutes)**
+
+Create a simulated manifest for a short scene package with a project file, two media files, one audio file, one caption file, one approved export and a dependency note. Define a restore test and acceptance criteria. If no actual restore is performed, mark every execution field **Not Run / Paper-only**.
+
+Success criteria: each asset has an ID/path/role; restrictions and exclusions are recorded; checksum purpose and limitations are stated; restore coverage is explicit.
+
+### 8. Independent assignment — controlled client handoff and recovery dossier
+
+Extend the existing independent handoff portfolio with:
+
+1. Asset classification and handling rationale.
+2. Role-based access matrix and distribution log.
+3. Review-link expiry/revocation record or a paper-only plan.
+4. Incident tabletop record with fact/assumption/unknown separation.
+5. Archive manifest with dependency, rights and retention fields.
+6. Restore-test protocol and actual result, or a clear **Not Run** declaration.
+7. One-page custodian handoff explaining how to locate the approved master, project, manifest, rights restrictions and recovery instructions.
+
+Use authorized assets or simulated IDs. Do not create a real public link or distribute confidential material for this exercise.
+
+### 9. Troubleshooting and recovery additions
+
+| Symptom | Likely cause | Diagnosis | Safe recovery |
+|---|---|---|---|
+| Reviewer can download source unexpectedly | Permission broader than intended or misunderstood | Verify current platform permission behavior and access record | Restrict/revoke under delegated authority; notify owner |
+| Link is forwarded outside the team | Link-based access lacks recipient binding or controls | Review approved audit/access evidence; do not guess who opened it | Contain, escalate and follow incident policy |
+| Reviewer comments but cannot approve | Role boundary is unclear | Check approval matrix | Route sign-off to decision owner |
+| Archive checksum matches but project fails to open | Missing dependency or incompatible environment | Inspect dependency manifest and recorded environment | Restore required authorized dependency or document limitation |
+| Restore test changes active files | Test destination was not isolated | Compare paths and package identity | Stop; preserve evidence; restore from untouched archive copy under owner direction |
+| Retention date passes with legal/client hold unresolved | Conflicting lifecycle instructions | Escalate to authorized owner | Do not delete until written direction is received |
+| Manifest contains private credentials | Sensitive data included unnecessarily | Restrict access and follow incident procedure | Replace with a safe reference; preserve incident evidence as directed |
+
+### 10. Knowledge check and answer guidance
+
+1. Why is a data-classification step required before issuing a review copy?
+2. Why are viewing, commenting, downloading and approval separate permissions?
+3. What evidence should be retained after a misdirected link is discovered?
+4. Why must an editor avoid claiming that no one accessed a link without reliable evidence?
+5. Name six useful archive-manifest fields.
+6. What does a checksum establish, and what does it not establish?
+7. Why must a restore test use a separate destination?
+8. What is the difference between Pass, Conditional, Fail and Not Run?
+9. Who determines incident notification and legal obligations?
+10. Why is a plugin entry in a manifest not proof of a transferable license?
+
+**Answer guidance**
+
+1. Asset sensitivity, permission and recipient scope determine the safe distribution route.
+2. A person may need to review without being entitled to obtain source media, alter it, administer access or approve the deliverable.
+3. Exact asset/version, intended and actual recipient scope if known, detection time, actions, owner notification and unresolved uncertainty.
+4. Absence of comments is not proof of absence of access; state only what the evidence supports.
+5. Package ID/version, relative path, asset role, size, digest, rights reference, dependency/version, owner/location, retention, restore-test ID and exclusions are examples.
+6. A digest supports byte comparison against a known value; it does not establish authorization, semantic correctness, decodability or completeness.
+7. Isolation prevents the test from altering the only archive or active project and makes the test reproducible.
+8. Pass means defined criteria were met; Conditional names an accepted limitation and owner; Fail means criteria were not met; Not Run means no execution evidence exists.
+9. The designated organization/client owner with qualified security/privacy/legal support, not the editor acting alone.
+10. License terms may prohibit transfer or require a separate entitlement; listing a dependency is documentation, not permission.
+
+### 11. Additional assessment evidence and QC
+
+Add the following evidence to the existing 100-point rubric without changing its weighting:
+
+- **Scope/communication:** role-to-permission boundaries are explicit and approval is not inferred from access.
+- **Rights/privacy/accessibility:** classification, authorized distribution, data minimization and incident escalation are documented.
+- **Portability/handoff:** manifest identifies dependencies, exclusions, restrictions and custodian.
+- **Archive/recovery:** restore test is isolated, versioned and accurately classified; a paper-only plan is not scored as executed restore evidence.
+
+Additional QC:
+- [ ] Asset classification and recipient purpose are recorded.
+- [ ] Access rights are separated from approval authority.
+- [ ] Distribution version, recipients, permissions and expiry are recorded.
+- [ ] Incident route and owner are known before distribution.
+- [ ] No secrets or unnecessary personal data appear in the manifest.
+- [ ] Archive contents, dependencies, rights and exclusions are explicit.
+- [ ] Restore test uses a separate destination and records environment/coverage.
+- [ ] Conditional and Not Run states are not reported as Pass.
+- [ ] Retention/deletion is authorized by the designated owner.
+
+### 12. Version notes and limitations
+
+- **2.1 — 2026-12-06:** Added role-based review-access controls, data classification, distribution incident response, archive-manifest schema, restore-test acceptance protocol, a simulated misdirected-link walkthrough, three practice exercises, troubleshooting, answer-guided questions and aligned QC/assessment evidence. Existing lesson rubric weights and source material are unchanged.
+- Tool-independent. No review platform, access-control feature, security log, checksum utility, storage service, project restore or incident response was executed. Verify exact platform behavior, audit availability and permissions in the installed version/account before use.
+- This educational procedure does not determine legal breach status, notification deadlines, retention periods or contract obligations. Follow the authorized policy and qualified advice.
+
 ## Version and change notes
 
+- **2.1 — 2026-12-06:** Added role-based review access, data classification, incident containment/escalation, archive-manifest fields, isolated restore-test acceptance, a simulated misdirected-link walkthrough, three practice exercises, troubleshooting, answer guidance and aligned assessment/QC evidence. Existing rubric weighting is unchanged.
 - **2.0 — 2026-11-17:** Expanded the working draft into a full learner-facing professional-practice lesson. Added measurable outcomes, prerequisites, definitions, scope/approval theory, feedback classification, change control, portability, backup/archive distinctions, six-phase reproducible workflow, worked client-review scenario, annotated five-note dry run, four guided exercises, independent handoff portfolio, troubleshooting, 16 answer-guided knowledge checks, 100-point rubric, QC checklists and authoritative references.
 - Tool-independent by design. No client review platform, NLE, cloud storage, checksum utility, archive system or restore operation was executed for this lesson.
 - Legal, contractual and retention obligations vary. This material is educational and does not constitute legal advice.
