@@ -2495,3 +2495,21 @@ After a post-lock change, assess sound/music, VFX, titles/credits, captions/subt
 **Evidence exercise:** create five stage-gate rows, three classified review notes, a version manifest and a post-lock impact matrix. Mark every item Executed, Paper-only, Simulated, Not Run or Not Verified. Never record a planned check as a pass.
 
 This section is tool-independent. Interchange behavior, sequence locking, version comparison and review-platform timecode conventions vary by application and release; verify against the exact installed version before relying on them.
+
+
+
+### 13.10 Review access, incident containment and archive acceptance
+
+Review access must be designed separately from approval authority. A person may need permission to view or comment without being authorized to download source media, edit a project, administer access or approve the final deliverable. Record role, purpose, permission, grantor, version, start/end time and revocation evidence. Verify the actual review-platform behavior and account configuration; do not assume that a link is private or recipient-bound.
+
+Classify assets before distribution. Public-approved, project-internal, confidential and restricted/sensitive are useful operational labels, but the client or organization's policy is authoritative. If permission, owner or processing destination is unknown, pause distribution. Do not put credentials, private links or unnecessary personal information into manifests or public logs.
+
+If a review asset is misdirected or access is broader than intended, stop further distribution, preserve necessary evidence, notify the designated owner through the approved incident route, restrict access within delegated authority, identify affected versions and follow the owner's investigation/notification/retention instructions. Do not claim that nobody accessed the asset without reliable evidence, and do not make independent legal conclusions about reportability.
+
+An archive manifest should identify package ID/version, creation date and responsible role, approved master, relative paths, asset roles, sizes, checksum algorithm/digest where used, rights restrictions, external dependencies and versions, storage owner/location class, retention/deletion authority, restore-test ID and known exclusions. A checksum supports byte-identity comparison; it does not prove authorization, decodability, completeness or creative correctness. A dependency entry does not grant a license to transfer that dependency.
+
+A restore test uses a separate destination so it cannot overwrite the archive or active working project. Compare expected and restored inventories, inspect missing or unreadable assets, record the environment, open the project where practical, inspect the designated sequence and record coverage and limitations. Use explicit outcomes: Pass, Conditional, Fail or Not Run. A conditional result names the limitation and owner; Not Run is not a pass. State which subset was tested rather than implying that a sample proves the whole archive recoverable.
+
+**Simulated example:** a confidential review link is sent to a broader group than intended. The editor pauses distribution, preserves the version/distribution record, alerts the designated owner, restricts access within delegated authority and records that actual viewing is unknown. A replacement review copy is issued only after authorization. No platform access log or incident response is implied by this fictional scenario.
+
+**Practice:** create a role/permission matrix, an incident timeline separating facts from assumptions, a manifest for a small simulated package and an isolated restore-test protocol. Label all unexecuted work Paper-only / Not Run. This section is tool-independent; review-platform audit logs, access controls, checksum utilities and archive features must be verified for the exact product/version and account.
