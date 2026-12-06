@@ -2427,3 +2427,68 @@ Keep raw output separate from corrected output. Provenance documents declared tr
 Decision: Accept for defined scope / Restrict / Retest / Manual-only / Reject  
 Authorized owner/date:  
 Unresolved risk/next action:
+
+
+
+## 30. Professional Review Access, Incident and Archive Acceptance Record
+
+Use with CT-02 Lesson 10 revision 2.1. Use fictional identities and simulated assets unless authorized practice media is available. Never place passwords, private links, access tokens or unnecessary personal data in this record.
+
+### 30.1 Asset classification and distribution authorization
+
+| Asset ID/version | Owner | Classification | Intended purpose | Permission/consent scope | Approved destination | Decision owner | Status |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+### 30.2 Role-based access matrix
+
+| Role/person reference | Purpose | View | Comment | Download source | Edit | Approve scope | Administer access | Grantor | Start/end | Revocation evidence |
+|---|---|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | | | |
+
+Record actual platform, account configuration and version. Access to view/comment does not imply approval authority.
+
+### 30.3 Review distribution log
+
+| Distribution ID | Asset/version/status | Recipient role(s) | Destination | Permission/expiry | Sent by/date | Test method/result | Revoked/date |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+### 30.4 Incident tabletop / event record
+
+| Time | Fact observed | Assumption or unknown | Asset/version affected | Containment action | Authorized owner notified | Owner decision | Evidence reference |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+Do not infer that a link was or was not opened without reliable evidence. Record notification and legal/security determinations only when supplied by the authorized owner.
+
+### 30.5 Archive manifest
+
+| Package ID/version | Relative path | Asset ID/role | Size | Checksum algorithm/digest | Rights restriction | Dependency/version | Exclusion/limitation |
+|---|---|---|---:|---|---|---|---|
+| | | | | | | | |
+
+### 30.6 Custody, retention and restore test
+
+| Archive owner | Storage location class | Authorized access | Retention/review date | Deletion authority | Restore-test ID/date | Separate destination | Environment/version | Coverage | Result |
+|---|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | | |
+
+Result: Pass / Conditional / Fail / Not Run. A checksum does not prove decodability, rights or completeness. State the tested sample and missing dependencies.
+
+### 30.7 Handoff acceptance
+
+- [ ] Approved master/version is unambiguous.
+- [ ] Review access is separate from approval authority.
+- [ ] Distribution recipient and permission records are complete.
+- [ ] Incident escalation owner and route are identified.
+- [ ] Manifest records relative paths, roles, restrictions and dependencies.
+- [ ] Credentials and unnecessary personal data are excluded.
+- [ ] Restore test is isolated and its scope/result accurately labeled.
+- [ ] Retention and deletion decisions have an authorized owner.
+- [ ] Paper-only, Simulated, Not Run and Not Verified are not represented as executed passes.
+
+Decision: Accept / Conditional / Reject / Awaiting owner  
+Authorized decision owner/date:  
+Outstanding action and owner:  
+Evidence references:
