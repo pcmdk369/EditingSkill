@@ -68,7 +68,7 @@ The textbook and workbook are the primary learner resources. External references
 2. [Lesson 02 — Scene Geography, Axis of Action and Eyelines](CT-02/lessons/lesson-02-scene-geography-and-axis.md)
 3. [Lesson 03 — Shot Coverage, Performance and Editorial Choice](CT-02/lessons/lesson-03-coverage-and-performance.md)
 4. [Lesson 04 — Continuity Editing and Match on Action](CT-02/lessons/lesson-04-continuity-and-match-on-action.md)
-5. [Lesson 05 — Cinematic Pacing, Rhythm and Montage](CT-02/lessons/lesson-05-pacing-rhythm-and-montage.md)
+5. [Lesson 05 — Cinematic Pacing, Rhythm and Montage](CT-02/lessons/lesson-05-pacing-rhythm-and-montage.md) — revision 1.6; sound-led pacing and temporal-integrity module added 2026-12-07
 6. [Lesson 06 — Multicamera Editing and Synchronization](CT-02/lessons/lesson-06-multicamera-editing-and-synchronization.md)
 7. [Lesson 07 — Assembly, Rough Cut, Fine Cut and Picture Lock](CT-02/lessons/lesson-07-assembly-rough-cut-fine-cut-picture-lock.md)
 8. [Lesson 08 — Finishing, Delivery and Quality Control](CT-02/lessons/lesson-08-finishing-delivery-and-quality-control.md)
@@ -298,3 +298,11 @@ Direct resources: [Lesson 09](CT-02/lessons/lesson-09-ai-assisted-editing-and-ed
 - CT-02 remains authored / review pending; independent academic, accessibility, rights/privacy and exact-version practical validation remain outstanding.
 
 Direct resources: [Lesson 10](CT-02/lessons/lesson-10-professional-practice-client-review-and-archive.md); [Textbook Chapter 13.10](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1310-review-access-incident-containment-and-archive-acceptance); [Workbook Section 30](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#30-professional-review-access-incident-and-archive-acceptance-record); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
+
+
+## 2026-12-07 Lesson 05 sound-led pacing and temporal-integrity review
+
+- Advanced Lesson 05 to revision 1.6 with sound-led pacing, sound bridge/pre-lap/post-lap/counterpoint distinctions, cue provenance, temporal inference, one-variable A/B comparisons, neutral comprehension prompts, a worked fictional scene, annotated dry run, guided and independent practice, troubleshooting, answer guidance and rubric/QC evidence alignment.
+- Added textbook Chapter 6.14 and Workbook Section 19.7. Existing core lesson content, scoring weights and the workbook's 30 top-level sections were preserved.
+- Examples are simulated and tool-independent. No NLE/DAW, audio routing, mix, playback, viewer study or export was executed. Exact audio-track behavior remains application/version-dependent.
+- CT-02 remains authored / review pending; this focused authoring pass is not independent academic or technical approval.
