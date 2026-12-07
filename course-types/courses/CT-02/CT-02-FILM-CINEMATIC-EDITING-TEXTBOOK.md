@@ -1097,6 +1097,35 @@ These repository resources are the primary course references. No application-spe
 
 ---
 
+
+
+### 6.14 Sound-led pacing, pre-lap and counterpoint
+
+Pacing is shaped by sound as well as picture duration. A sound bridge continues across a picture edit; an audio pre-lap introduces sound from a later scene before its image; an audio post-lap lets the previous scene's sound continue after the image changes. These choices can preserve continuity, prepare a transition or alter the viewer's knowledge of time and place.
+
+**Sound-image counterpoint** is a deliberate contrast between what the image and sound communicate. It may create irony, tension, subjective perspective or critical distance. It is not a license to misrepresent a factual event. Every cue should be classified by origin: synchronous production sound, wild recording, library asset, reconstruction or unknown. If the origin or timing is unknown, record that uncertainty rather than implying that a cue was recorded at the pictured event.
+
+A reliable sound-led pacing pass:
+
+1. State the dramatic question and what the audience must know at the beginning, turning point and end.
+2. Inventory dialogue, ambience, effects and music with source ID, origin, rights status and timing context.
+3. Review picture without music and identify story or performance gaps.
+4. Add natural sound and record intended perspective, entry and exit.
+5. Test one bridge or pre-lap and write the inference it is intended to create.
+6. Use counterpoint only with an explicit dramatic purpose and a truthful source description.
+7. Audit whether a cue implies simultaneity, reaction, location or causation not established by the source.
+8. Compare versions while changing one principal variable at a time.
+9. Ask neutral comprehension questions before explaining the edit's intent.
+10. Record sample size, viewing conditions, uncertainty and the final editorial rationale.
+
+**Worked example — unanswered call (fictional):** A character waits in a quiet kitchen. In one version, an off-screen telephone rings before the character reacts. In a second, the edit shows the telephone first. In a third, a later voicemail tone pre-laps the next scene. The first version preserves discovery with the character; the second gives the audience spatial information first; the third changes temporal presentation and must not be mistaken for synchronous sound. The correct choice depends on intended audience knowledge and source evidence.
+
+**Controlled comparison:** If Version A uses a 3-second hold with a ring beginning after 1 second, Version B uses a 4-second hold with the same ring timing, and Version C retains the 3-second hold but pre-laps the ring by 0.5 seconds, A/B primarily tests hold duration and A/C primarily tests sound entry. These values are simulated, not universal prescriptions. Do not compare B and C as a clean single-variable test.
+
+**Integrity check:** Ellipsis may compress time, but must not remove a necessary decision, causal step, safety action or context that changes the meaning. When chronology is unknown, label it unknown; do not let a sound bridge or crosscut imply proof of simultaneity.
+
+**Further practice:** Complete Workbook Section 19.7 and Lesson 05's advanced sound-led pacing dossier. All procedures are tool-independent. Track routing, audio automation, pre-lap implementation and loudness measurement vary by application/version and require verification against the exact software documentation before a software-specific walkthrough is published.
+
 ## Chapter 7 — Multicamera Synchronization and Scene Management
 
 ### 7.1 Multicamera editing
