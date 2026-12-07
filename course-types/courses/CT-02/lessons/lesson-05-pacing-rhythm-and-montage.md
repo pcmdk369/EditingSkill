@@ -5,7 +5,7 @@
 - Estimated time: 4–5 hours, including practical editing and review
 - Prerequisites: CT-02 Lessons 01–04; basic timeline editing, shot selection, continuity review and frame-accurate trimming
 - Tools/environment: Any non-linear editor (NLE) that supports timeline editing, playback and frame-accurate trimming; source footage you created or are licensed to use; optional markers, waveform display and a shot-duration worksheet
-- Version/review date: 1.5 — 2026-12-01
+- Version/review date: 1.6 — 2026-12-07
 - Procedure type: Tool-independent. Menu names, shortcut keys, retiming behavior and audio-meter features vary by application and version; verify those details in the documentation for the software actually used.
 
 ## Learning outcomes
@@ -710,6 +710,169 @@ Exchange the paper edit or sequence with a peer. Ask only: “What changed?”, 
 - Do not imply unsupported chronology or causation.
 - Label AI-generated or materially altered assets and document human review if used.
 
+
+
+## Advanced module — Sound-led pacing, temporal structure and controlled editorial experiments
+
+### Learning outcomes extension
+
+By the end of this module, learners can:
+
+10. distinguish a sound bridge, sound perspective change, audio pre-lap, audio post-lap and deliberate sound-image counterpoint, and identify the audience inference each may create;
+11. design a controlled A/B pacing comparison that changes one principal editorial variable at a time and records neutral comprehension evidence;
+12. audit an edit for temporal claims, including ellipsis, overlap, simultaneity and implied causality, and document where source evidence is incomplete.
+
+### Prerequisites
+
+Complete the readiness check and core procedures above. Learners should already be able to identify a dramatic beat, distinguish source chronology from presentation order, measure a sequence with a stated timebase and explain an adjacent-shot relationship. This module extends the existing montage and timing exercises; it does not replace them.
+
+### Definitions for this module
+
+| Term | Definition | Editorial use |
+|---|---|---|
+| Sound bridge | Sound that continues across a picture edit and links two shots or scenes | Can create continuity or a conceptual link |
+| Audio pre-lap | Sound from a later scene begins before its picture appears | Can prepare the viewer for a new place, event or idea |
+| Audio post-lap | Sound from the preceding scene continues after the picture has changed | Can preserve a memory, consequence or acoustic continuity |
+| Sound-image counterpoint | Sound and image provide deliberately contrasting rather than duplicative information | Can create irony, tension, ambiguity or critical distance |
+| Ellipsis | Omission of an interval or action that the viewer is expected to infer | Compresses story time while preserving intelligibility |
+| Overlap | Repetition or extension of an action/sound interval across an edit | Can clarify action or alter perceived duration; must not imply a false event |
+| Controlled editorial comparison | A comparison where one defined variable changes while other relevant conditions are held as stable as practical | Helps identify which change may have affected comprehension or feeling |
+
+### Theory — why sound changes perceived pace
+
+Pacing is not only the rate of picture cuts. A continuous room tone can make two locations feel connected; a hard change in ambience can make a cut feel abrupt even when the images match. A pre-lap may move attention toward the next event before the viewer sees it. A sustained sound over a montage can make several images feel like one process, while silence can expose a hesitation that music would otherwise cover.
+
+Counterpoint is not random mismatch. The editor must be able to state what the contrast contributes and whether it is ethically and factually appropriate. In factual work, a sound recorded elsewhere or at another time must not be presented as synchronous production sound unless the reconstruction is clearly disclosed and permitted by the editorial brief.
+
+Temporal compression also has a cost. An ellipsis can remove repetitive action, but if it removes a necessary decision, cause or safety step, the viewer may infer that an outcome happened without the required process. Preserve the information necessary to understand what changed, not every movement.
+
+### Tools, requirements and alternatives
+
+- **Required:** authorized picture and sound source records, a sequence/beat map, a timing log and a written statement of the intended viewer inference.
+- **Optional:** separate dialogue, effects and ambience tracks; waveform display; markers; version comparison; headphones or calibrated monitoring appropriate to the work.
+- **Tool-independent alternative:** paper timeline with sound-in/sound-out notes and a playback-free inference audit. Label this as a paper exercise.
+- **Version note:** track routing, pre-lap implementation, audio automation, loudness meters and export behavior are application- and version-dependent. Verify against the exact NLE/DAW documentation before publishing UI steps. No software-specific sequence is prescribed here.
+
+### Reproducible procedure — design a sound-led pacing pass
+
+1. Write the scene's dramatic question and the audience's required knowledge at the beginning, turning point and end.
+2. Create a source log for every production sound, ambience, effect and music cue. Record source ID, origin, date/context where known, rights and whether it is synchronous, wild, library, reconstructed or unknown.
+3. Build a picture-only pass and record where the action or emotional change is unclear. Do not add music to conceal an unresolved story problem.
+4. Build a natural-sound pass. Mark each sound's intended start, end, perspective and relationship to the picture.
+5. Identify one candidate bridge or pre-lap. Write the exact inference it should create, such as anticipation of a new location, before placing it.
+6. Create a counterpoint version only where the contrast has a defensible story purpose. Record whether the sound is literal, subjective, symbolic or reconstructed.
+7. Check temporal integrity: does the sound imply that two events occurred together, that a person reacted to a sound, or that one event caused another? Verify each implication against source evidence.
+8. Create a comparison version that changes only one main variable (for example, bridge timing, hold duration or music entry). Keep sequence boundaries, source ranges and review questions consistent.
+9. Present versions in a neutral order or counterbalance order across reviewers where practical. Do not explain the intended effect before asking comprehension questions.
+10. Record each viewer's unaided account, uncertainty and points of confusion. Disclose sample size and conditions; a small convenience sample is formative, not statistically representative.
+11. Select the version that best serves the dramatic objective and factual record. If evidence is mixed, document the trade-off rather than claiming a universal preference.
+12. Preserve the source log, version IDs, timing map, review prompts and decision note.
+
+### Worked example — the unanswered call
+
+**Fictional brief:** A character waits in a quiet kitchen after making a difficult decision. A telephone rings in a separate room.
+
+- Version A: picture remains on the character; the ring begins off-screen, then the character reacts and moves.
+- Version B: the edit cuts to the telephone before it rings, then returns to the character.
+- Version C: a later-scene voicemail tone begins as a pre-lap over the character's stillness, followed by the next scene.
+
+**Decision analysis:** A can preserve the character's point of view and let the audience discover the sound with them. B gives the audience spatial information first and may create anticipation. C changes temporal presentation and may imply a later event or remembered message; it must not be mistaken for synchronous sound. The strongest version depends on the intended audience knowledge, not on a rule that one structure is always faster or more cinematic.
+
+**Expected paper evidence:** three version maps, one sound-source classification per cue, a temporal-inference note, and a short explanation of why one version was selected. These are simulated planning records, not an executed edit.
+
+### Annotated dry run — one-variable comparison
+
+| Pass | Picture hold | Sound entry | Question tested | What must remain constant |
+|---|---:|---|---|---|
+| A | 3.0 s | Ring starts after 1.0 s | Does delayed sound create anticipation? | Shot order, source, total boundary |
+| B | 4.0 s | Ring starts after 1.0 s | Does one extra second improve recognition of the decision? | Same sound and shot order |
+| C | 3.0 s | Ring pre-laps by 0.5 s | Does early sound shift attention to the next space? | Same picture duration and source |
+
+The values are illustrative. They are not recommended universal durations. A comparison between A and B tests hold duration; A and C tests sound-entry placement. Comparing B and C alone would change two variables and make the cause of any viewer response harder to isolate.
+
+### Guided practice — sound and image relationship audit
+
+Use a rights-cleared 20–40 second scene or a paper-only fictional scene.
+
+1. Mark every dialogue, ambience, effect and music cue.
+2. Classify each cue as synchronous, wild, library, reconstructed or unknown.
+3. Identify one possible bridge and one possible counterpoint.
+4. State the audience inference each would create.
+5. Produce two paper edit variants that change one principal variable.
+6. Ask a peer, without briefing them, what happened and what they believe occurred at the same time.
+7. Compare their answers with the source chronology and record any unsupported inference.
+
+**Success criteria:** every cue has a source classification; the variants have a clear single-variable distinction; the temporal claim is supported or marked unknown; viewer feedback is recorded without coaching.
+
+### Independent assignment — pacing and sound decision dossier
+
+Submit:
+- a dramatic objective and beat map;
+- a source/sound provenance and rights log;
+- picture-only and natural-sound decision notes;
+- two or three version maps with one-variable comparisons;
+- an ellipsis/overlap/chronology audit;
+- neutral viewer questions and responses, or a clear disclosure that no viewer test occurred;
+- a decision memo describing the selected version, trade-offs and remaining uncertainty.
+
+Do not upload confidential or identifiable source media to an external service without authorization. Do not fabricate viewer responses or source metadata.
+
+### Troubleshooting and recovery
+
+| Symptom | Likely cause | Diagnosis | Recovery |
+|---|---|---|---|
+| Sound bridge makes locations seem identical | Acoustic perspective was not changed or contextualized | Compare room tone, reverberation and source context | Adjust perspective or retain a clear location cue |
+| Pre-lap confuses event order | Sound is interpreted as synchronous | Ask viewers when they think the sound occurred | Clarify the transition or disclose reconstructed/non-synchronous sound |
+| Music makes a weak cut feel effective | Music supplies emotion but picture logic is unclear | Review picture-only and natural-sound versions | Repair story information before restoring music |
+| Counterpoint reads as accidental mismatch | No identifiable purpose or pattern | Ask what the contrast communicates | Remove it or make its purpose legible |
+| A/B test gives no clear result | Multiple variables changed or prompts were leading | Inspect version log and question wording | Repeat with one principal variable and neutral prompts |
+| Montage implies an unsupported cause | Adjacency is interpreted as causal | Compare edit order with chronology/source evidence | Reorder, add context or mark uncertainty |
+| Ellipsis removes a necessary step | Compression removed a causal or safety condition | Ask what the audience must infer | Restore the missing information or disclose the omission |
+
+### Knowledge check and answer guidance
+
+1. How does a sound bridge differ from an audio pre-lap?  
+   **Guidance:** a bridge spans a picture edit; a pre-lap is specifically sound from the upcoming scene/event introduced before its picture.
+2. Why should a sound source be classified as synchronous, wild, library, reconstructed or unknown?  
+   **Guidance:** classification prevents false claims about when/where sound was recorded and supports rights/provenance review.
+3. What is sound-image counterpoint? Give one defensible purpose.  
+   **Guidance:** deliberate contrast; it may create irony, tension, subjective perspective or critical distance.
+4. Why is a comparison that changes hold duration and music entry simultaneously weak evidence?  
+   **Guidance:** the effect cannot be attributed to one variable.
+5. What should be recorded if two events' chronology is not established?  
+   **Guidance:** unknown; do not imply simultaneity or causation.
+6. Why is a small peer test not proof of universal audience response?  
+   **Guidance:** sample size, selection and viewing conditions limit generalization.
+7. When is ellipsis misleading?  
+   **Guidance:** when it removes a necessary causal, contextual, safety or decision step and creates an unsupported inference.
+8. What must accompany a paper-only sound design exercise?  
+   **Guidance:** explicit paper-only label, source assumptions, cue map and no claim of playback or mix verification.
+
+### Assessment and rubric alignment
+
+The existing 100-point lesson rubric remains unchanged. Use the following evidence clarifications within its existing criteria; do not award extra points or exceed 100:
+
+- **Timing and rhythm construction:** include at least one sound-led decision and explain how it changes perceived pace.
+- **Version comparison and reasoning:** identify the single principal variable changed in each comparison.
+- **Sound and musical judgment:** document source classification, rights and whether cues are synchronous or reconstructed.
+- **Clarity, continuity and factual integrity:** identify any temporal inference and show its source support or uncertainty.
+- **Documentation and reproducibility:** preserve version maps, sound log and neutral review prompts.
+
+A critical rights or factual-integrity failure remains a mandatory revision regardless of numerical score.
+
+### Additional QC checks
+
+- [ ] Sound cues have source IDs, origin/context and rights status.
+- [ ] Synchronous, wild, library, reconstructed and unknown sound are not conflated.
+- [ ] Sound bridges and pre-laps do not imply unsupported simultaneity or reaction.
+- [ ] Counterpoint has an explicit story purpose.
+- [ ] Picture-only and natural-sound logic is intelligible before music is used to shape emotion.
+- [ ] A/B versions change one principal variable at a time.
+- [ ] Viewer prompts are neutral and sample limitations are disclosed.
+- [ ] Ellipsis preserves necessary causal, contextual and safety information.
+- [ ] Paper-only work is not represented as a mixed or played-back sequence.
+
+
 ## Common errors and recovery
 
 | Symptom | Likely cause | Diagnosis | Recovery |
@@ -831,7 +994,10 @@ Exchange the paper edit or sequence with a peer. Ask only: “What changed?”, 
 
 ## Version and change notes
 
-- **Lesson version:** 1.5
+- **1.6 — 2026-12-07:** Added advanced sound-led pacing, pre-lap/bridge/counterpoint distinctions, sound provenance and temporal-integrity checks, one-variable A/B comparison, neutral comprehension review, a worked unanswered-call example, annotated comparison dry run, guided/independent practice, troubleshooting, answer guidance and aligned rubric/QC evidence. Examples are fictional and tool-independent; no NLE, DAW, playback, mix or viewer study was executed.
+
+
+- **Lesson version:** 1.6
 - **Review date:** 2026-12-01
 - **Software scope:** Tool-independent. No unverified menu names, shortcuts, proprietary features or version-specific claims are included.
 - **Frame/time calculations:** Use the exact rational timeline rate for frame-count arithmetic; distinguish source frames from timeline frames, inclusive from half-open boundaries, shot count from internal cut-event count, DF labels from actual frames, and CFR from VFR. Application-specific timecode and conform behavior remains version-dependent.
