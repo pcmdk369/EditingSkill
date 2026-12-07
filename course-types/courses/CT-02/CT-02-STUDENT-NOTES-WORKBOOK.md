@@ -808,6 +808,50 @@ Identify one pattern the sequence establishes and one point where it changes. Ex
 - [ ] Original media and prior versions remain recoverable.
 
  
+
+### 19.7 Sound-led pacing and temporal-inference worksheet
+
+**Purpose:** Record how sound changes perceived pace and what a viewer may infer about time, place, reaction and causality. This extends the montage map; it does not replace Section 8's duration measurements.
+
+| Cue ID | Source/origin | Synchronous / wild / library / reconstructed / unknown | Rights status | Picture entry/exit | Sound entry/exit | Intended audience inference | Verified / uncertain |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+| | | | | | | | |
+| | | | | | | | |
+
+**Relationship classification**
+- Sound bridge: sound continues across a picture edit.
+- Pre-lap: upcoming scene/event sound begins before its picture.
+- Post-lap: preceding scene sound continues after the picture changes.
+- Counterpoint: sound and image deliberately contrast.
+- Ellipsis: an interval/action is omitted and the viewer is expected to infer it.
+
+**One-variable comparison record**
+
+| Version | Picture hold | Sound entry | Principal variable changed | Question asked | Viewer response / limitation |
+|---|---:|---|---|---|---|
+| A | | | Baseline | | |
+| B | | | | | |
+| C (optional) | | | | | |
+
+**Temporal integrity prompts**
+1. Does the sound imply the pictured event occurred at the same time?
+2. Does it imply a character heard or reacted to it?
+3. Does it imply a shared location or causal relationship?
+4. Is each inference supported by source evidence?
+5. If not established, is the uncertainty visible in the edit or accompanying disclosure?
+
+**Worked fictional example:** A character waits in a kitchen. A telephone rings off-screen in Version A; Version B shows the telephone before it rings; Version C uses a later voicemail tone as a pre-lap. Record how each changes audience knowledge. These are paper-planning alternatives, not executed mixes.
+
+**Completion evidence**
+- [ ] Cue origins and rights are recorded.
+- [ ] Synchronous and reconstructed sound are not conflated.
+- [ ] Pre-lap/bridge/counterpoint purpose is stated.
+- [ ] At least two versions change one principal variable at a time.
+- [ ] Neutral questions and viewer/sample limitations are recorded, or no test is claimed.
+- [ ] Ellipsis and temporal inference do not invent unsupported chronology or causality.
+- [ ] Paper-only work is labeled as such.
+
 ## 20. Dramatic Beats and Paper Edit Evidence
 
 Use this section with **CT-02 Lesson 01 — Dramatic Beats and the Paper Edit**. Complete it before opening an editing timeline where practical. If the exercise is paper-only, mark every execution field as “not executed”; do not imply that a timeline or render exists.
