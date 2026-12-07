@@ -442,3 +442,13 @@ Course titles follow the canonical catalog at `course-types/README.md`. This reg
 - Added textbook Chapter 13.10 and Workbook Section 30. Updated the CT-02 course index and course-status workbook count to 30 sections. The new module is tool-independent; platform/account behavior must be verified against the exact product/version.
 - All examples are simulated. No review platform, audit log, access-control change, incident response, checksum utility, storage service, project reopen/restore, client approval or learner assessment was executed. No legal breach or notification determination is made.
 - CT-02 remains authored / review pending. Independent academic/editorial/accessibility/rights/privacy review, exact-version practical execution with authorized media, and real learner/reviewer evidence remain outstanding.
+
+
+## 2026-12-07 CT-02 Lesson 05 sound-led pacing and temporal-integrity review
+
+- Re-inspected PR #1, branch head, CT-02 curriculum index, Lesson 05, textbook, workbook, academic lesson template and mandatory professional academic standard before editing. PR #1 was open and unmerged; branch head matched PR head at 819b9f4abf7d99a81b0964319c6cc3e0813a287e.
+- The ten CT-02 academic lesson files are already authored with expanded instructional structures. Lesson 05 was selected for a focused content-level extension rather than creating a duplicate lesson or claiming a missing lesson.
+- Advanced Lesson 05 from revision 1.5 to 1.6. Added sound-led pacing theory; sound bridge, pre-lap, post-lap and counterpoint definitions; cue provenance and rights classification; temporal-inference safeguards; a reproducible sound-led pacing procedure; fictional unanswered-call example; one-variable A/B comparison dry run; guided and independent assignments; troubleshooting; eight answer-guided checks; and aligned rubric/QC evidence.
+- Added textbook Chapter 6.14 and Workbook Section 19.7. Updated the CT-02 course index with revision and dated progress note. Existing source teaching and rubric point allocations were preserved; workbook remains at 30 top-level sections.
+- All examples are simulated and procedures tool-independent. No NLE/DAW, audio routing, mix, playback, viewer study, media export, learner submission or software-specific feature was executed. Exact audio implementation remains version-dependent.
+- This is authored content and a repository consistency update, not independent academic approval or practical validation. CT-02 remains authored / review pending.
