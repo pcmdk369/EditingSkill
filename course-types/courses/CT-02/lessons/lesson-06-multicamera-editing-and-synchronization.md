@@ -515,6 +515,180 @@ Use the exact rates 24000/1001 fps and 25/1 fps with a 48 kHz audio reference.
 - Preserve the original media and maintain a recoverable edit.
 - Record any synthetic, denoised or AI-assisted processing and require human review.
 
+
+
+## Advanced module — Drift estimation, residual analysis and correction decision
+
+### Learning outcomes extension
+
+Learners can:
+- distinguish constant offset, approximately linear rate error, step discontinuity and irregular measurement noise using checkpoint observations;
+- calculate an endpoint drift rate in milliseconds per second and approximate parts per million (ppm), stating sign convention and interval;
+- predict an intermediate offset and compare it with the observed value;
+- choose Correct, Segment and re-sync, Re-measure, or Escalate / Not enough evidence without applying an unsupported speed change.
+
+### Prerequisites, definitions and tools
+
+Complete the core Lesson 06 procedure and understand seconds, milliseconds, subtraction and the uncertainty record in section 4.3. A calculator or spreadsheet is optional. This module is tool-independent; no particular NLE, waveform viewer or spreadsheet syntax is required.
+
+| Term | Definition |
+|---|---|
+| Reference time | Elapsed time on the chosen reference source from a documented origin |
+| Relative offset | Source B event time minus corresponding Source A event time, under a declared sign convention |
+| Drift rate | Change in relative offset divided by elapsed reference time |
+| Parts per million (ppm) | A dimensionless rate difference multiplied by one million |
+| Residual | Observed offset minus the offset predicted by a stated model |
+| Step discontinuity | Abrupt offset change not explained by a smooth rate trend |
+| Model fit | Simplified description of observations; not proof of physical cause |
+
+### Theory and decision logic
+
+For a first diagnostic pass, model relative offset as:
+
+\[
+d(t)=a+bt
+\]
+
+where \(d(t)\) is measured offset, \(a\) is estimated starting offset and \(b\) is change in offset per second. With offsets in milliseconds, \(b\) is milliseconds per second.
+
+For two endpoints:
+
+\[
+b=\frac{d_2-d_1}{t_2-t_1}
+\]
+
+Approximate rate difference:
+
+\[
+\text{ppm}=\frac{b}{1000}\times10^6
+\]
+
+when \(b\) is milliseconds per second. Positive means the B-minus-A offset becomes more positive under this lesson's convention.
+
+A two-point slope cannot reveal a mid-recording step. With four or more checkpoints, calculate predicted intermediate offsets and inspect residuals. A smooth trend with residuals consistent with stated uncertainty may support a linear-drift hypothesis. A sudden residual step may indicate restart, edit, dropped segment, source switch or incorrect event correspondence. It does not identify the cause.
+
+Do not use a regression line to conceal a discontinuity. Do not turn ppm directly into a clip-speed instruction. Verify source identity, event correspondence, timebase, VFR status, recording segments and the exact application's correction limitations before any change.
+
+### Reproducible procedure
+
+1. Select a reference source and declare the offset convention (B minus A).
+2. Choose at least four unambiguous events across the same continuous segment; add checks around stops, restarts and file boundaries.
+3. Convert event positions to elapsed seconds using source timebase/timestamps; do not subtract raw frame counts from unlike rates.
+4. Record offsets in one unit, event identity, method and uncertainty.
+5. Calculate endpoint slope using the first and last valid checkpoints.
+6. Predict intermediate offsets: starting offset plus slope multiplied by elapsed time.
+7. Calculate residual = observed minus predicted.
+8. Compare residuals with measurement uncertainty; inspect for steps, curvature, irregularity or ambiguous events.
+9. Repeat at least one checkpoint with an independent event or method where feasible.
+10. Choose fixed-offset alignment, conform investigation, segment-and-resynchronize, re-measure or escalate.
+11. Preserve source media and prior project version. Apply no correction until diagnosis and application-specific behavior are verified.
+12. After an authorized correction, repeat the same checkpoint set and record before/after observations.
+
+### Worked example A — Consistent gradual change (simulated)
+
+| Reference elapsed time | Observed B-minus-A offset |
+|---:|---:|
+| 0 s | +12 ms |
+| 60 s | +14 ms |
+| 120 s | +16 ms |
+| 180 s | +18 ms |
+
+\[
+b=\frac{18-12}{180}=0.033333\text{ ms/s}
+\]
+
+\[
+\text{ppm}=\frac{0.033333}{1000}\times10^6\approx33.33
+\]
+
+At 120 s the model predicts +16 ms and the observation is +16 ms, giving a 0 ms residual. This simplified dataset is consistent with a linear trend; it does not prove a device-clock fault. Confirm event identity, timebase interpretation and an independent reference before any conform decision.
+
+### Worked example B — A hidden step (simulated)
+
+| Reference elapsed time | Observed B-minus-A offset |
+|---:|---:|
+| 0 s | +12 ms |
+| 60 s | +14 ms |
+| 120 s | +30 ms |
+| 180 s | +32 ms |
+
+The endpoint slope is 20/180 = 0.1111 ms/s. That model predicts about +18.67 ms at 60 s, while the observation is +14 ms. The intermediate residual exposes a pattern that an endpoint-only average can conceal.
+
+**Decision:** do not apply a global speed correction. Re-check events around 60–120 s, inspect segment boundaries/restarts and confirm the same take is being compared. If a discontinuity is established, segment and re-synchronize the affected portion. If event identity remains uncertain, report Inconclusive.
+
+### Annotated dry run
+
+Given four fictional checkpoints:
+1. Verify they refer to the same take and continuous segment.
+2. Mark an ambiguous event and exclude it only with a written reason.
+3. Calculate endpoint slope on the defensible interval.
+4. Compare intermediate observations with predictions and uncertainty.
+5. Write a diagnosis separating observation, inference and unknown cause.
+
+Expected artifact: source/timebase manifest, checkpoint table, calculations, residual table, disposition and limitation statement. A paper calculation is Simulated / Not Run for media synchronization.
+
+### Guided practice
+
+Using Example B, calculate endpoint slope, predicted offset at 60 seconds and the residual there. List two alternative causes to investigate before declaring a clock defect. Success requires correct units, sign convention, arithmetic and a non-destructive decision.
+
+### Independent assignment
+
+Create two fictional datasets: one approximately linear and one containing a discontinuity. Each must include four or more event checkpoints, uncertainty, endpoint slope/ppm, intermediate predictions/residuals, justified disposition and evidence that would change the decision. Label invented data Simulated.
+
+### Troubleshooting
+
+| Symptom | Likely explanation | Diagnosis | Safe response |
+|---|---|---|---|
+| Endpoint ppm seems large but middle points are unchecked | A step may be hidden | Calculate intermediate residuals | Do not conform from endpoints alone |
+| Residual jumps after a boundary | Restart, segment gap or splice | Inspect segment metadata and shared events | Segment/re-sync only if confirmed |
+| Residuals vary irregularly | Ambiguous event or measurement noise | Repeat with an independent event | Mark inconclusive if uncertainty dominates |
+| Slope changes when one event is removed | Outlier or wrong event match | Audit event identity/method | Report sensitivity; do not cherry-pick |
+| Same frame-count difference across unlike rates | Unit/timebase error | Convert timestamps to seconds | Recalculate before diagnosis |
+
+### Knowledge check and answer guidance
+
+1. Why can an endpoint slope hide a recording interruption?  
+   **Answer:** It summarizes only endpoints; an intermediate step can be concealed by the average trend. Inspect residuals and segment boundaries.
+
+2. Offsets +12 ms at 0 s and +18 ms at 180 s: slope and approximate ppm?  
+   **Answer:** 6/180 = 0.033333 ms/s; approximately 33.33 ppm.
+
+3. What does a large intermediate residual mean?  
+   **Answer:** The observation does not follow the simple endpoint model. It may indicate discontinuity, wrong event, measurement error or non-linear behavior; it does not identify cause.
+
+4. When is the result inconclusive?  
+   **Answer:** When event identity, source origin or measurement resolution is inadequate, or change cannot be distinguished from uncertainty.
+
+5. Why is ppm not a speed-correction command?  
+   **Answer:** It describes a rate estimate; cause, timebase, segments, audio implications and application behavior must be verified.
+
+6. What evidence is needed after authorized correction?  
+   **Answer:** Repeat the same checkpoint set, preserve before/after values, verify independent events and document method/version and remaining uncertainty.
+
+### Assessment and rubric alignment
+
+This module contributes evidence to the existing Lesson 06 rubric; it does not change the 100-point weighting.
+
+| Criterion | Demonstrated evidence |
+|---|---|
+| Measurement model | Correct sign, units, elapsed-time basis and endpoint slope |
+| Residual analysis | Intermediate predictions and residuals calculated and interpreted |
+| Diagnosis | Fixed offset, smooth trend, discontinuity and inconclusive evidence distinguished |
+| Professional decision | No unsupported destructive/global speed correction |
+| Documentation | Source/timebase, event IDs, uncertainty, version and before/after evidence |
+
+### Additional QC checks
+
+- [ ] Checkpoints refer to verified matching events and same take/segment.
+- [ ] Timebases and elapsed-time conversions are recorded.
+- [ ] At least four checkpoints are reviewed for drift/step diagnosis.
+- [ ] Intermediate residuals are inspected, not only endpoint ppm.
+- [ ] Measurement uncertainty and ambiguous events are disclosed.
+- [ ] Simulated data is not represented as measured media.
+- [ ] Correction is withheld when cause or application behavior is unverified.
+- [ ] After-correction checks use the same events and method.
+
+
 ## Common errors, troubleshooting and recovery
 
 | Symptom | Possible cause | Diagnostic action | Safe recovery |
@@ -653,6 +827,7 @@ External product documentation is supplementary. Do not copy a software workflow
 
 ## Version and change notes
 
+- **2.2 — 2026-12-08:** Added drift estimation, endpoint slope/ppm calculation, multi-checkpoint residual analysis, simulated smooth-drift and step-discontinuity examples, diagnostic procedure, guided/independent practice, answer guidance, troubleshooting and QC. No media sync correction or NLE operation was executed.
 - **2.1 — 2026-12-02:** Added exact rational frame-rate and audio-sample conversion, explicit mixed-timebase comparison, measurement uncertainty, intermediate residual checks, a fractional-rate worked calculation, guided calculation extension, answer guidance, troubleshooting/QC precision gates and aligned workbook/textbook evidence.
 - **2.0 — 2026-11-17:** Expanded definitions, timecode and genlock distinctions, synchronization methods, offset/drift measurement, frame/audio timing principles, audio strategy, reproducible procedure, worked example, dry run, guided and independent practice, troubleshooting, answer guidance, rubric, QC and references.
 - **Software coverage:** Tool-independent. No NLE was executed or tested during this lesson revision.
