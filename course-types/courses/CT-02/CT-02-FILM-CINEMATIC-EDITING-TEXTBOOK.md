@@ -1359,6 +1359,18 @@ An average ppm figure describes the observed interval; it does not prove a hardw
 
 Use [Lesson 06 — Multicamera Editing and Synchronization](lessons/lesson-06-multicamera-editing-and-synchronization.md) and [Workbook Section 9 — Multicamera Sync Record](CT-02-STUDENT-NOTES-WORKBOOK.md#9-multicamera-sync-record). Sections 9.12–9.13 record exact rational rates, sample conversions, measurement method, uncertainty and residual checks. Keep simulated calculations separate from executed media evidence. A paper calculation does not prove that a source was synchronized or played back correctly.
 
+### 7.19 Drift estimation and residual analysis
+
+A synchronization diagnosis should not rely on one beginning/end comparison. For a continuous recording segment, record at least four shared-event checkpoints when drift or a discontinuity is suspected. State the offset convention (for example, source B minus reference A), event identity, timebase, measurement method and uncertainty.
+
+A first-order diagnostic model is \(d(t)=a+bt\), where \(d\) is relative offset and \(t\) is elapsed reference time. With endpoint measurements, \(b=(d_2-d_1)/(t_2-t_1)\). If offsets are in milliseconds, the slope is milliseconds per second; approximate ppm is \((b/1000)\times10^6\). This endpoint slope is descriptive, not proof of a clock defect or a speed-correction instruction.
+
+Predict intermediate offsets from the model and calculate residuals (observed minus predicted). A smooth trend with residuals consistent with measurement uncertainty may support a linear-drift hypothesis. A sudden residual step may indicate restart, source splice, dropped segment, wrong take or incorrect event match. Irregular residuals may be measurement ambiguity or non-linear behavior. Inspect segment boundaries and repeat an independent event before choosing a correction.
+
+**Simulated example:** offsets of +12, +14, +16 and +18 ms at 0, 60, 120 and 180 seconds yield an endpoint slope of 0.033333 ms/s, approximately 33.33 ppm. A second simulated series (+12, +14, +30, +32 ms) contains a step-like pattern that an endpoint-only average would conceal. Do not apply a global speed change; inspect the interval and re-synchronize segments only when the discontinuity is established.
+
+**Practice:** create a checkpoint and residual table for one smooth series and one step series. Include event IDs, source/timebase identity, uncertainty, calculations, disposition and limitations. Label invented data Simulated. No software-specific correction is prescribed; conform and retiming behavior must be verified for the exact application, media and version.
+
 ## Chapter 8 — From Assembly to Rough Cut and Fine Cut
 
 ### 8.1 Editorial stages
