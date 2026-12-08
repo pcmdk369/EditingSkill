@@ -2536,3 +2536,66 @@ Decision: Accept / Conditional / Reject / Awaiting owner
 Authorized decision owner/date:  
 Outstanding action and owner:  
 Evidence references:
+
+
+## 31. Multicamera Drift Model and Residual Analysis Record
+
+Use with CT-02 Lesson 06 revision 2.2. Use authorized media for measurements. If no media is available, label all values Simulated and do not report a synchronization pass.
+
+### 31.1 Source and measurement identity
+
+| Reference source | Compared source | Take/segment ID | Timebase/timestamps | Offset convention | Event definition | Method/resolution | Uncertainty |
+|---|---|---|---|---|---|---|---|
+| | | | | B minus A / other: | | | |
+
+### 31.2 Shared-event checkpoints
+
+| Event ID | Elapsed reference time (s) | Observed offset | Unit | Event identity verified? | Ambiguity/notes |
+|---|---:|---:|---|---|---|
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+
+### 31.3 Endpoint model and residuals
+
+Model: d(t) = a + bt  
+Starting offset a:  
+Endpoint slope b (unit/time):  
+Approximate ppm (if valid):  
+Sign interpretation:  
+
+| Checkpoint | Elapsed time | Observed offset | Predicted offset | Residual (observed − predicted) | Within stated uncertainty? |
+|---|---:|---:|---:|---:|---|
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+
+### 31.4 Diagnosis and decision
+
+- [ ] Fixed offset is supported by observations.
+- [ ] Approximately linear drift is supported by intermediate residuals.
+- [ ] Step/discontinuity requires segment investigation.
+- [ ] Event identity or measurement is ambiguous; result is inconclusive.
+- [ ] Source/timebase/segment metadata has been checked.
+- [ ] An independent event or method has been checked where feasible.
+
+Decision: Align fixed offset / Investigate conform / Segment and re-sync / Re-measure / Escalate / Not enough evidence  
+Reason and uncertainty:  
+Authorized correction owner:  
+Application, version and platform (if used):  
+
+### 31.5 Before/after verification
+
+| Event ID | Before offset | After offset | Same method/event? | Remaining uncertainty | Evidence reference |
+|---|---:|---:|---|---|---|
+| | | | | | |
+
+- [ ] Source media preserved.
+- [ ] No unexplained speed/pitch change applied.
+- [ ] Simulated, Paper-only, Not Run and Not Verified are not marked Pass.
+- [ ] Correction method and exact software version are recorded if a tool was used.
+
+Outcome: Pass / Conditional / Fail / Not Run / Inconclusive  
+Reviewer/date and next action:
