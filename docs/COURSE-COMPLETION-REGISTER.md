@@ -463,3 +463,9 @@ Course titles follow the canonical catalog at `course-types/README.md`. This reg
 - All numerical examples are simulated. No real source media, camera/recorder, waveform, NLE, timecode, sync correction, conform, playback, render, export or learner assessment was executed. Procedures remain tool-independent; no exact-version software behavior is claimed.
 - Five changed files were fetched back from GitHub and checked after writing. GitHub Actions results for the final head are reported only after retrieval; structural/Markdown CI does not establish practical synchronization accuracy or independent academic approval.
 - CT-02 remains authored / review pending, not technically validated or complete. Independent review, authorized-media execution of Labs 01–04, exact-version software validation and learner/reviewer evidence remain outstanding.
+
+
+### 2026-12-08 final CI evidence — Lesson 06 revision 2.2
+
+- The Lesson 06 content/index head \`6dc7cc0c6a410fb7f9c8b457b2653f25fdc774ea\` passed push validation [run 48003782358](https://github.com/pcmdk369/EditingSkill/actions/runs/48003782358) and pull-request validation [run 48003784969](https://github.com/pcmdk369/EditingSkill/actions/runs/48003784969). Both completed successfully.
+- These checks validate repository structure and Markdown/link integrity only. They do not verify actual synchronization, application behavior or independent academic quality.
