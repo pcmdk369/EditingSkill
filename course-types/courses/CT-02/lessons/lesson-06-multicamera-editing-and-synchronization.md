@@ -6,7 +6,7 @@
 - **Prerequisites:** Lessons 01–05; basic timeline editing, audio fundamentals, frame-rate terminology and media-management practice
 - **Required environment:** Any non-linear editor (NLE) that can align and edit multiple sources, or a manual multi-track timeline; a media-information utility is useful but not mandatory
 - **Software policy:** The procedures below are tool-independent. Application menu names, multicamera features and supported synchronization metadata vary by product, edition and version. Record the exact application, version and operating system used in the practical submission.
-- **Lesson revision:** 2.1 — technical precision expansion, 2026-12-02
+- **Lesson revision:** 2.2 — drift-model and residual-analysis expansion, 2026-12-08
 
 ---
 
