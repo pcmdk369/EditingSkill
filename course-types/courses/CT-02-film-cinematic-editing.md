@@ -306,3 +306,13 @@ Direct resources: [Lesson 10](CT-02/lessons/lesson-10-professional-practice-clie
 - Added textbook Chapter 6.14 and Workbook Section 19.7. Existing core lesson content, scoring weights and the workbook's 30 top-level sections were preserved.
 - Examples are simulated and tool-independent. No NLE/DAW, audio routing, mix, playback, viewer study or export was executed. Exact audio-track behavior remains application/version-dependent.
 - CT-02 remains authored / review pending; this focused authoring pass is not independent academic or technical approval.
+
+
+## 2026-12-08 Lesson 06 drift-model and residual-analysis review
+
+- Re-inspected PR #1 and the active branch before editing. PR #1 was open and unmerged; target branch was \`agentic/universal-editskill-architecture\`, base \`main\`.
+- Lesson 05 revision 1.6 already contains expanded pacing/rhythm/montage instruction and the required academic components. Continued in curriculum order with Lesson 06. Its core lesson was complete, but the offset/drift material lacked a fully worked multi-checkpoint residual analysis that exposes a hidden step change.
+- Advanced Lesson 06 from revision 2.1 to 2.2 with a measurable outcome; offset sign convention; endpoint slope/ppm calculations with units; two simulated four-checkpoint datasets; intermediate prediction/residual analysis; reproducible diagnosis; annotated dry run; guided/independent practice; six answer-guided checks; troubleshooting; assessment evidence and QC gates.
+- Added textbook Chapter 7.19 and Workbook Section 31. Existing lesson rubric weighting and source material were preserved.
+- Examples are simulated, not measured media. No camera/audio source, waveform, NLE, clock, timecode, conform, speed change, playback, export or learner assessment was executed. Procedures remain tool-independent.
+- CT-02 remains authored / review pending; independent academic, accessibility, rights/privacy and exact-version practical review remain outstanding.
