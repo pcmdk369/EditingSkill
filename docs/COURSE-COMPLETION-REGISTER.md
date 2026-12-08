@@ -452,3 +452,14 @@ Course titles follow the canonical catalog at `course-types/README.md`. This reg
 - Added textbook Chapter 6.14 and Workbook Section 19.7. Updated the CT-02 course index with revision and dated progress note. Existing source teaching and rubric point allocations were preserved; workbook remains at 30 top-level sections.
 - All examples are simulated and procedures tool-independent. No NLE/DAW, audio routing, mix, playback, viewer study, media export, learner submission or software-specific feature was executed. Exact audio implementation remains version-dependent.
 - This is authored content and a repository consistency update, not independent academic approval or practical validation. CT-02 remains authored / review pending.
+
+
+## 2026-12-08 CT-02 Lesson 06 drift-model and residual-analysis review
+
+- Re-inspected the active branch and open PR #1 before editing. PR #1 remained open and unmerged, targeting \`main\`; no merge was performed.
+- Reviewed Lesson 06 against the CT-02 index, textbook, workbook, academic lesson template and mandatory professional academic standard. Lesson 05 pacing/rhythm/montage is already expanded at revision 1.6. Lesson 06 had a complete academic structure and prior frame/sample/uncertainty material, but lacked a worked multi-checkpoint residual exercise showing how an endpoint drift estimate can conceal a mid-recording step.
+- Advanced Lesson 06 to revision 2.2. Added a measurable outcome; offset sign convention; endpoint slope/ppm calculation with explicit units; four-point smooth-trend and step-discontinuity examples; intermediate prediction/residual procedure; annotated dry run; guided and independent practice; six answer-guided checks; troubleshooting; rubric evidence and QC gates.
+- Added textbook Chapter 7.19 and Workbook Section 31. Existing source content and the Lesson 06 100-point rubric were preserved. Updated the CT-02 index and PR description.
+- All numerical examples are simulated. No real source media, camera/recorder, waveform, NLE, timecode, sync correction, conform, playback, render, export or learner assessment was executed. Procedures remain tool-independent; no exact-version software behavior is claimed.
+- Five changed files were fetched back from GitHub and checked after writing. GitHub Actions results for the final head are reported only after retrieval; structural/Markdown CI does not establish practical synchronization accuracy or independent academic approval.
+- CT-02 remains authored / review pending, not technically validated or complete. Independent review, authorized-media execution of Labs 01–04, exact-version software validation and learner/reviewer evidence remain outstanding.
