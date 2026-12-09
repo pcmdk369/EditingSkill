@@ -5,7 +5,7 @@
 - Estimated time: 6–8 hours, excluding a 3–5 minute capstone edit
 - Prerequisites: Lessons 01–06; approved brief or script; organized, rights-cleared footage; basic NLE timeline literacy
 - Tools/environment: Any non-linear editor (NLE), media player, written brief, footage log and version/change log. Record application, version, operating system and project frame rate.
-- Version/review date: 2.1 — 2026-12-03
+- Version/review date: 2.2 — 2026-12-09
 - Procedure status: Tool-independent. Interface names and application-specific features are version-dependent and are not prescribed here.
 
 ## Learning outcomes
@@ -20,6 +20,7 @@ By the end of this lesson, learners can:
 6. Prepare a picture-lock package identifying the exact approved sequence, runtime, frame rate, approver, approval date, exceptions and downstream dependencies.
 7. Assess the impact of a post-lock change and issue a controlled change request before altering the approved picture.
 8. Produce a stage-gate dossier with version/timebase identity, actionable review notes, authorized decisions and downstream impact/retest evidence.
+9. Build a dependency-impact record, classify downstream artifacts and define evidence-based retests for a post-lock change.
 
 **Evidence standard:** Demonstrate competence through editable project/sequence evidence, version records, a written review log, a lock record (or explicitly unapproved proposed lock), and a short rationale explaining major decisions.
 
@@ -644,3 +645,141 @@ For the 3–5 minute portfolio scene, submit a stage-gate dossier containing the
 
 - **2.1 — 2026-12-03:** Added explicit editorial stage-gate evidence, version/timebase identity, actionable review-note schema, post-lock dependency propagation, a frame-count worked change-control example, guided and independent governance practice, answer-guided knowledge checks and additional QC. Existing lesson material and its original 100-point rubric were retained.
 - All added examples are simulated. Procedures remain tool-independent. No NLE, project, media, timecode display, review platform, render or export was executed.
+
+## Cross-department turnover validation and post-lock change triage
+
+A locked picture is a shared reference, not proof that every downstream deliverable is correct. Translate a proposed picture change into a bounded, testable impact assessment. Do not notify every department automatically; trace known dependencies, justify exclusions and obtain approval before work proceeds.
+
+### Learning outcome 9
+
+9. Build a dependency-impact record, classify downstream artifacts and define evidence-based retests for a post-lock change.
+
+**Measurable standard:** Correctly classify at least 8 of 10 dependency checks, identify all critical timing-dependent artifacts, and keep unknown dependencies on hold until resolved.
+
+### Definitions
+
+| Term | Definition | Use |
+|---|---|---|
+| Dependency edge | Documented relationship between a picture event and a downstream artifact | Shows what may need checking |
+| Impact radius | Assets, departments and outputs that may be affected by one change | Bounds the review |
+| Retest scope | Explicit checks required to verify a revised artifact | Makes QC reproducible |
+| Superseded artifact | Older deliverable retained for traceability but no longer current | Prevents stale files being used |
+| Unknown dependency | Relationship not established by available records | Must not be silently treated as unaffected |
+
+### Theory: change impact is a graph, not a broadcast list
+
+Represent the project as linked records: picture version, sequence events, sound cues, VFX shots, titles, captions, color/conform records, exports and archive manifests. A change to one event may affect only some linked records.
+
+Use three states:
+- **Affected:** evidence establishes a dependency that must be checked or revised.
+- **Not affected:** the relationship was examined and a reason is recorded.
+- **Unknown:** records are insufficient; request evidence and keep the relevant release gate on hold.
+
+A blank cell is not an unaffected result. Missing information is uncertainty, not proof of independence.
+
+### Reproducible procedure
+
+1. Preserve the approved parent version as a recoverable reference.
+2. Create a change request with ID, requester, authority, reason, exact version/location, old/new state and deadline.
+3. Record the changed event and timing using the project's rational frame rate and boundary convention.
+4. Trace dependencies through the event map, turnover manifest, cue sheet, VFX shot list, title list, caption file, conform record and delivery specification.
+5. Classify every dependency as Affected, Not affected with rationale, or Unknown. Cite the supporting record.
+6. For each Affected item, define owner, required revision, retest method, acceptance condition and evidence location.
+7. Assign an owner to every Unknown item and request clarification. Do not release on an assumption.
+8. Obtain authorization before changing locked picture. Without approval, retain the proposal as unapproved.
+9. Create a new candidate with a parent-version link and change summary. Mark old exports and sidecars superseded, not deleted.
+10. Run local checks at the changed boundary and sequence-wide checks where context, sync, runtime or chronology may change.
+11. Reconcile department responses and retest evidence against the candidate ID.
+12. Record Pass, Conditional, Fail, Not Run or Inconclusive. Conditional status must identify its owner, restriction and unresolved condition.
+
+### Worked example — two-frame trim near a scene transition
+
+**Simulated scenario:** An authorized reviewer requests that an outgoing shot end two frames earlier in a 25 fps sequence. The duration change is 2/25 = 0.08 seconds. This is illustrative arithmetic, not a measurement from an actual project.
+
+| Dependency | Initial state | Reason / required evidence |
+|---|---|---|
+| Dialogue edit | Affected | Inspect overlap and sync at the new boundary |
+| Music cue | Affected | Check cue endpoint and musical phrase |
+| VFX shot | Unknown | Manifest does not state whether handles are used |
+| Main title | Not affected | Earlier scene; verify its event range |
+| End credits | Affected | Recheck runtime-linked placement |
+| Captions | Affected | Recheck cue timing and reading duration |
+| Color/conform | Affected | Confirm source range and shot identity |
+| Alternate-language version | Unknown | No shared-event mapping is available |
+| Export preset | Not affected | Parameters unchanged; new artifact QC is still required |
+| Archive manifest | Affected | Record candidate identity and superseded relationship |
+
+**Decision:** Do not assume VFX or alternate-language work is unaffected. Those items remain Unknown until manifests or owners establish the relationship. The candidate cannot receive unconditional release while required dependencies remain unresolved.
+
+### Annotated dry run
+
+Use a paper-only copy; no timeline operation is required.
+
+1. Assign simulated change ID CR-SIM-004, parent LOCK-SIM-003 and candidate CAND-SIM-004.
+2. Record the two-frame proposal and calculate 0.08 seconds at 25 fps.
+3. Populate all ten dependency rows above.
+4. Add an owner and retest to every Affected item.
+5. Request clarification for both Unknown items.
+6. Mark the candidate Not Run until hypothetical approvals and checks are supplied.
+7. Confirm the parent lock remains unchanged and the candidate is not described as approved.
+
+Expected result: a complete impact record with two unresolved dependencies and no false release claim.
+
+### Guided practice
+
+- **Exercise A — classify:** Given a fictional cue sheet, caption event list, title list and VFX manifest, classify eight dependencies and cite evidence for every Not affected decision.
+- **Exercise B — design retests:** Replace vague instructions such as “check subtitles” with an exact cue range, timing/reading criterion and evidence record.
+- **Exercise C — decide the gate:** Two departments have not replied. Explain why a conditional editorial recommendation is not authorization to deliver.
+
+### Independent assignment
+
+Create a dependency map for a 3–5 minute capstone scene with at least twelve records across sound, VFX, graphics, captions, color, alternate versions, exports and archive. Simulate one post-lock change and submit the parent/candidate manifest, change request, classifications, owners, retests, clarification log and release decision. If no real project or authorized reviewer is available, label the dossier Simulated / paper-only.
+
+### Troubleshooting and recovery
+
+| Symptom | Cause | Diagnosis | Recovery |
+|---|---|---|---|
+| Every department marked affected | No dependency tracing | Inspect event/artifact relationships | Record evidence-based exclusions |
+| Unknown treated as unaffected | Missing data mistaken for independence | Check manifests and owner responses | Keep gate on hold |
+| New export replaces old lock | Version identity not preserved | Compare parent/candidate records | Restore parent reference and issue a candidate |
+| Caption belongs to old picture | Sidecar/version pairing omitted | Compare sequence ID and cue timing | Re-time/review and supersede old sidecar |
+| Retest says “looks fine” | No observable acceptance condition | Identify exact event and defect | Define a specific test and retain result |
+| Candidate released with unanswered dependencies | Conditional status confused with approval | Review gate owner and unresolved list | Hold release and obtain decisions |
+
+### Knowledge check and answer guidance
+
+19. Why is an empty dependency cell not evidence that an artifact is unaffected? **Answer guidance:** no relationship was assessed; its state is unknown.
+20. Distinguish Affected from Unknown. **Answer guidance:** Affected has an established dependency; Unknown lacks sufficient evidence.
+21. At 25 fps, what duration is two frames? **Answer:** 0.08 seconds.
+22. Why preserve the locked parent after creating a candidate? **Answer guidance:** auditability, rollback and proof of the approved version.
+23. Can a candidate be unconditionally released while a required dependency is Unknown? **Answer:** No; resolve it or obtain an explicitly authorized exception/restriction.
+24. Name four fields that make a retest reproducible. **Answer guidance:** candidate ID, artifact/version, exact range/event, method, acceptance condition, result and evidence reference.
+
+### Assessment evidence and rubric alignment
+
+The existing 100-point lesson rubric and 75/100 pass threshold are unchanged. This module supplies evidence for existing version-control, change-management, handoff and QC criteria; it adds no points and waives no critical gate.
+
+| Evidence | Satisfactory performance |
+|---|---|
+| Dependency classification | At least 8/10 correct, each with rationale |
+| Retest design | Every affected item has a method and acceptance condition |
+| Unknown handling | Unknown dependencies remain visible and block unsupported release |
+| Version traceability | Parent lock preserved; candidate and superseded artifacts identifiable |
+| Decision integrity | Simulated, Not Run and unapproved states are not represented as executed or approved |
+
+### Additional QC checklist
+
+- [ ] Change request identifies exact parent version and location.
+- [ ] Timebase and frame-boundary convention are explicit.
+- [ ] Every dependency has one of the three classifications.
+- [ ] Every Not affected decision has evidence and rationale.
+- [ ] Every Affected item has an owner and reproducible retest.
+- [ ] Unknown items have clarification owners and release restrictions.
+- [ ] Parent lock remains recoverable.
+- [ ] Retest evidence is tied to the candidate version.
+- [ ] Simulated, paper-only and Not Run records are not reported as completed tests.
+
+## Version and change notes — revision 2.2
+
+- **2.2 — 2026-12-09:** Added dependency-graph concepts, Affected / Not affected with rationale / Unknown states, reproducible impact tracing, a simulated two-frame trim, annotated paper dry run, guided/independent practice, troubleshooting, answer guidance, rubric alignment and QC.
+- Existing rubric weighting and previous source material are preserved. All values are simulated and tool-independent; no NLE, department handoff, review platform, render, export or downstream retest was executed.
