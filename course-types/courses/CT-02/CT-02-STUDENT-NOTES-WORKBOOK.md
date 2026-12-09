@@ -2599,3 +2599,82 @@ Application, version and platform (if used):
 
 Outcome: Pass / Conditional / Fail / Not Run / Inconclusive  
 Reviewer/date and next action:
+
+## 32. Post-lock Dependency Impact and Retest Record
+
+Use with CT-02 Lesson 07 revision 2.2. Use authorized project records for real work. If values or approvals are hypothetical, mark the record Simulated / paper-only.
+
+### 32.1 Change identity and authorization
+
+| Field | Record |
+|---|---|
+| Project / sequence ID | |
+| Change request ID | |
+| Parent locked version | |
+| Candidate version (if authorized) | |
+| Requester / date | |
+| Authorized decision owner | |
+| Exact event / shot / time location | |
+| Old state / proposed new state | |
+| Frame rate as rational value | |
+| Frame-boundary convention | |
+| Duration change and calculation | |
+| Approval evidence / status | |
+
+### 32.2 Dependency classification
+
+Use only three states: Affected, Not affected (rationale required), or Unknown.
+
+| Artifact / department | State | Supporting record / reason | Owner | Required action |
+|---|---|---|---|---|
+| Dialogue / production sound | | | | |
+| Music / cue sheet | | | | |
+| Sound effects / ambience | | | | |
+| VFX / compositing | | | | |
+| Titles / credits / graphics | | | | |
+| Captions / subtitles | | | | |
+| Color / conform | | | | |
+| Alternate-language versions | | | | |
+| Export variants / delivery spec | | | | |
+| Project / archive manifest | | | | |
+| Other | | | | |
+
+A blank row is not an unaffected result. Add rows for additional project versions or deliverables.
+
+### 32.3 Retest plan and evidence
+
+| Artifact | Candidate/version | Exact range or event | Test method | Acceptance condition | Result | Evidence reference | Reviewer/date |
+|---|---|---|---|---|---|---|---|
+| | | | | | Not Run | | |
+| | | | | | Not Run | | |
+| | | | | | Not Run | | |
+| | | | | | Not Run | | |
+
+### 32.4 Unknown dependency and release gate
+
+| Unknown item | Missing evidence | Clarification owner | Due date / status | Release restriction |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
+
+Release decision: Pass / Conditional / Fail / Not Run / Inconclusive  
+Decision authority and evidence:  
+Unresolved conditions and owner:  
+Parent lock preserved at:  
+Superseded artifacts and current candidate manifest:  
+
+### 32.5 Worked simulated example
+
+A two-frame trim at 25 fps changes duration by 0.08 seconds. Mark dialogue, music, captions, end credits, color/conform and archive as Affected pending retest. Mark titles in an earlier scene Not affected only after checking their timing range. Mark VFX handles and alternate-language mapping Unknown if manifests do not establish the relationship. The candidate remains Not Run until approvals and retests exist.
+
+### 32.6 Completion checklist
+
+- [ ] Parent lock is preserved.
+- [ ] Change request identifies exact version and timing basis.
+- [ ] Every dependency has one of the three classifications.
+- [ ] Every Not affected decision has evidence and rationale.
+- [ ] Every Affected item has an owner, retest and acceptance condition.
+- [ ] Unknown items have clarification owners and release restrictions.
+- [ ] Candidate and superseded artifact identities are traceable.
+- [ ] Retest results are linked to the candidate, not the parent.
+- [ ] Simulated, paper-only and Not Run records are not reported as completed tests.
