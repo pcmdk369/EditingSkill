@@ -319,3 +319,11 @@ Direct resources: [Lesson 10](CT-02/lessons/lesson-10-professional-practice-clie
 
 Direct resources: [Lesson 06 revision 2.2](CT-02/lessons/lesson-06-multicamera-editing-and-synchronization.md); [Textbook Chapter 7.19](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#719-drift-estimation-and-residual-analysis); [Workbook Section 31](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#31-multicamera-drift-model-and-residual-analysis-record); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
 
+
+
+## 2026-12-09 Lesson 07 dependency-impact and retest update
+
+- Advanced [Lesson 07 — Assembly, Rough Cut, Fine Cut and Picture Lock](CT-02/lessons/lesson-07-assembly-rough-cut-fine-cut-picture-lock.md) from revision 2.1 to 2.2. Added cross-department dependency tracing, Affected / Not affected with rationale / Unknown classifications, retest acceptance criteria, a simulated two-frame trim, annotated paper dry run, guided and independent practice, troubleshooting, answer guidance and QC evidence.
+- Added [Textbook Chapter 8.11](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#811-cross-department-dependency-impact-and-post-lock-retest) and [Workbook Section 32](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#32-post-lock-dependency-impact-and-retest-record). Workbook now has 32 numbered top-level sections.
+- Existing Lesson 07 100-point rubric and 75/100 pass threshold are unchanged. All values are simulated; no NLE, department handoff, review platform, downstream conform, render, export or retest was executed. Procedures remain tool-independent.
+- CT-02 remains authored / review pending. Independent academic/editorial/accessibility/rights/privacy review, authorized-media lab execution, exact-version validation and actual learner evidence remain outstanding.
