@@ -1552,7 +1552,20 @@ Classify each note as observation, evidence, prescription or preference. Request
 **Chapter 8 QC:** [ ] Brief and rights checked. [ ] Source inventory complete. [ ] Assembly story order reviewed. [ ] Rough-cut comprehension notes recorded. [ ] Fine-cut decisions tested at normal speed. [ ] Continuity and sound checked. [ ] Lock authority and version recorded. [ ] Changes after lock controlled. [ ] Turnover package identified.
 
 
-## Chapter 9 — Professional Notes, Collaboration and Version Control
+#
+### 8.11 Cross-department dependency impact and post-lock retest
+
+A picture change should be evaluated through documented dependency relationships rather than an automatic broadcast to every department. Classify each downstream artifact as **Affected**, **Not affected with rationale**, or **Unknown**. An empty field is not proof of independence.
+
+For each affected artifact, record the owner, exact candidate version, affected event/range, retest method, acceptance condition, result and evidence reference. Unknown dependencies remain unresolved until a manifest, record or responsible owner establishes the relationship. A conditional editorial recommendation is not authorization to release.
+
+**Worked example (simulated):** A two-frame trim at 25 fps changes duration by 2/25 = 0.08 seconds. Dialogue, music, captions, end credits, color/conform and archive references are provisionally affected. VFX handles and alternate-language mapping remain unknown until their manifests are checked. Preserve the locked parent; create a candidate with a parent link and change ID. The candidate remains Not Run until required approvals and retests are evidenced.
+
+**Decision rule:** Preserve the parent lock, create a traceable candidate only after authorization, test affected artifacts, document justified exclusions, resolve unknowns and record Pass / Conditional / Fail / Not Run / Inconclusive without converting simulated or paper-only checks into execution claims.
+
+**Learner evidence:** change request, parent/candidate manifest, dependency matrix, retest plan, unresolved-item log and release decision. See Lesson 07 revision 2.2 and Workbook Section 32.
+
+# Chapter 9 — Professional Notes, Collaboration and Version Control
 
 ### 9.1 Editorial communication
 
