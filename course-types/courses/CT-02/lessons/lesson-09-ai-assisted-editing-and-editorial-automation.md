@@ -6,7 +6,7 @@
 - Prerequisites: Lessons 01–08; ability to identify source media, timecode, editorial beats, continuity risks and delivery requirements
 - Tools/environment: Optional transcription, media search, scene analysis, caption drafting, NLE scripting or workflow automation tools. A manual workflow is always an acceptable alternative.
 - Software policy: Tool-independent. Record provider, product, model/tool version, date, settings and data-handling terms for any system used. No product availability, interface behavior or vendor privacy promise is assumed.
-- Version/review date: 2.1 — 2026-12-05
+- Version/review date: 2.2 — 2026-12-10
 
 ## Learning outcomes
 
@@ -20,6 +20,7 @@ By the end of this lesson, learners can:
 6. Preserve source IDs, source timecodes, tool/model/version, transformations, human corrections and approvals in a provenance record.
 7. Distinguish deterministic automation from probabilistic model output and explain why confidence scores do not establish truth.
 8. Produce a human-approved editorial result and a written limitations/risk report.
+9. Re-evaluate an AI-assisted workflow after a provider, model, prompt, preprocessing, policy or source-population change, using a versioned regression set, explicit release gates and a documented rollback decision.
 
 **Evidence standard:** Submit the task specification, risk assessment, test sample, reference data, error log, human review record, provenance ledger, final editorial decision and fallback plan. Simulated tests must be labeled simulated.
 
@@ -532,6 +533,163 @@ Answer: no. It supports byte-identity comparison only.
 
 Without changing the existing 100-point weighting, assess test-set design and holdout separation; task-specific metrics and critical-error analysis; meaningful human approval and stop conditions; fixture, dry-run, collision, idempotency and rollback evidence; and honest Simulated, Paper-only, Not Run and Not Verified labels.
 
+
+
+## Controlled rollout, model-change revalidation and operational monitoring
+
+### Why a successful pilot is not permanent approval
+
+A pilot establishes evidence only for the assets, task definition, reference set, configuration, date and operating conditions that were tested. It does not establish that a later model, provider, prompt, preprocessing step, file format, language population or data-handling term will behave the same way.
+
+Treat every material change as a new evaluation event. Record the provider, exact model or endpoint identifier when exposed, version/revision if available, date, prompt/template revision, settings, preprocessing, input format, language/domain and relevant provider terms. If a provider does not expose a stable version identifier, record that limitation and do not claim exact reproducibility.
+
+### Definitions
+
+| Term | Definition | Operational use |
+|---|---|---|
+| Evaluation baseline | Frozen reference set, metrics, critical-error rules and configuration used for an accepted comparison | Defines what a later run must be compared against |
+| Regression set | Previously adjudicated examples retained to detect changed behavior | Finds previously solved errors that return |
+| Holdout set | Examples not used to tune prompts or settings | Helps estimate performance beyond the tuning sample |
+| Change trigger | A change that may alter output, risk or reproducibility | Starts impact assessment and possible revalidation |
+| Release gate | A mandatory condition that must pass before a workflow is used for its approved scope | Prevents an average score from hiding a critical failure |
+| Rollback | Return to a previously accepted workflow or manual process | Limits impact when a new version fails |
+| Drift | A change in input population or output behavior over time | Signals that old evaluation evidence may no longer represent current work |
+| Monitoring sample | A documented sample checked during operation | Detects emerging failure patterns without claiming complete coverage |
+
+### Change triggers and impact classification
+
+Revalidation is required when any of the following changes materially:
+
+- provider, model, model revision, endpoint or service tier;
+- system instructions, prompt template, decoding parameters or output schema;
+- source codec, sample rate, channel layout, frame rate, proxy generation or preprocessing;
+- language, accent, speaker overlap, recording environment or content domain;
+- task purpose, intended audience, downstream use or error consequence;
+- provider retention, training-use, access, subprocessors, processing location or contract terms;
+- automation code, dependencies, permissions or destination paths.
+
+Classify each change as **No material impact with evidence**, **Targeted retest required**, **Full revalidation required**, or **Prohibited / manual-only pending review**. The classification must have a rationale and an accountable owner. Unknown impact is not a pass.
+
+### Reproducible revalidation procedure
+
+1. **Freeze the accepted baseline.** Identify the prior workflow ID, task specification, evaluation-set revision, reference adjudication, configuration, metric definitions, critical-error gates, approval and known limitations.
+2. **Describe the change.** Record what changed, why, who authorized it, when it became available and which tasks/assets could be affected. Do not infer a provider's internal change history if it is not disclosed.
+3. **Reassess data and rights.** Reconfirm purpose limitation, asset permission, participant consent, confidentiality, destination, access, retention/deletion, cross-border handling where relevant, and whether the new terms permit the proposed processing. If unresolved, do not submit the media.
+4. **Select a regression sample.** Include previously difficult cases, prior critical errors, ordinary cases and relevant edge cases. Keep a separate holdout set that was not used to tune the changed workflow. Record selection rules and sample limitations.
+5. **Freeze the comparison method.** Use the same adjudicated reference and metric definitions where comparison is valid. If tokenization, timing tolerance, annotation convention or task scope changes, document the incompatibility rather than presenting the scores as directly comparable.
+6. **Run in a controlled environment.** Use authorized copies or synthetic fixtures, least-privilege access and a separate output location. Preserve raw outputs, settings, timestamps, logs and errors. Never overwrite source assets or the accepted baseline.
+7. **Compare aggregate and critical errors.** Report counts and examples for substitutions, omissions, insertions, speaker/identity errors, timing/boundary errors, fabricated content, rights/privacy events and automation side effects as applicable. A critical gate overrides a favorable average.
+8. **Review the holdout independently.** A competent reviewer checks the original media and full context, records corrections and uncertainty, and does not rely solely on a confidence score.
+9. **Decide by scope.** Approve only the tested task, asset class, language/domain and configuration. Otherwise choose targeted retest, full revalidation, manual-only fallback or rejection.
+10. **Record rollback and monitoring.** Name the prior accepted workflow or manual fallback, trigger conditions, responsible owner, monitoring sample/frequency, escalation route and next review date. Do not silently switch production workflows.
+
+### Worked example — A transcription workflow changes
+
+**Brief/input:** A fictional post-production team has an accepted workflow for draft English interview transcripts. A provider announces a new model revision. The previous baseline had a verified 120-clip evaluation set, including names, overlapping speech, numbers and negations. The proposed update is not automatically approved.
+
+**Decision process:**
+
+- Preserve the old model/configuration record and adjudicated reference set.
+- Compare the new revision on the regression set; keep the holdout separate.
+- Reconfirm provider terms and whether interview material may be processed.
+- Review names, numbers, negations, speaker attribution, omissions and invented words separately from overall WER.
+- If a critical negation error appears, fail that release gate even if average WER improves.
+- If no critical errors appear in the sample, approval remains limited to the tested scope; a small sample is not proof of universal accuracy.
+- Require human verification of every quote used in the edit.
+
+**Expected output:** A dated change-impact record, immutable baseline reference, regression/holdout report, critical-error log, reviewer disposition, scope-limited release decision and rollback plan. All example values and events are simulated.
+
+### Dry run — Change-control decision trace
+
+| Step | Simulated evidence | Decision | Required record |
+|---|---|---|---|
+| Baseline | Workflow AI-TX-01, configuration B3, evaluation set E1 | Preserve as comparison baseline | Baseline manifest |
+| Trigger | Provider model revision changes | Revalidation required | Change ticket and source of notice |
+| Rights review | Contract/retention terms not yet confirmed | Hold external processing | Rights/privacy decision |
+| Sample design | Regression set R1 plus separate holdout H1 | Proceed only after authorization | Sampling protocol |
+| Pilot | New output has improved aggregate score but one critical name substitution | Critical gate fails | Error example and metric report |
+| Release | No approval for changed workflow | Reject new revision; use approved baseline or manual route | Decision owner and fallback |
+| Monitoring | Future re-test date not yet assigned | Not Run | Owner and due date required |
+
+Do not convert a planned step into a Pass. If the provider does not expose a stable model version, record the limitation and use a dated configuration snapshot plus regression evidence; do not invent a version identifier.
+
+### Guided practice
+
+Use a public-domain, self-recorded or otherwise authorized non-sensitive clip, or the simulated scenario above.
+
+1. Write a one-page baseline manifest for a narrow task such as transcript drafting or shot-boundary proposals.
+2. Identify at least five change triggers and classify their likely impact.
+3. Design a regression set containing ordinary, difficult and previously failed examples; define a separate holdout.
+4. Specify aggregate metrics and at least three critical-error gates.
+5. Complete a release decision with an explicit fallback and monitoring owner.
+
+**Success criteria:** The learner can explain what evidence is comparable, what changed, which risks require a hold, and why an improved average cannot override a critical failure.
+
+### Independent assignment
+
+Prepare a controlled-change dossier for one AI-assisted editorial workflow. Submit:
+
+- baseline manifest and task specification;
+- change-impact record and rights/privacy re-check;
+- regression and holdout selection rationale;
+- metric definitions and critical-error gates;
+- simulated or authorized test report with raw-output references;
+- human review and uncertainty log;
+- release/hold/reject decision with scope;
+- rollback and monitoring plan;
+- limitations, unresolved questions and next review date.
+
+If no provider or authorized media is available, complete a paper-only evaluation protocol and label every unexecuted test **Not Run**. Do not upload confidential media to satisfy the assignment.
+
+### Troubleshooting and recovery
+
+| Symptom | Likely cause | Diagnosis | Safe recovery |
+|---|---|---|---|
+| New model scores improve but critical errors increase | Aggregate metric hides high-impact failures | Inspect error categories and source examples | Fail the critical gate; retain baseline |
+| Results cannot be compared with the old baseline | Metric, tokenization, sample or task definition changed | Compare evaluation manifests | Reconcile methodology or report non-comparability |
+| Provider version is opaque | No stable public model identifier | Inspect provider documentation and logs | Record unknown identity and reproducibility limits; narrow approval |
+| Holdout performance drops | Tuning overfit or population shift | Review sample provenance and error strata | Freeze tuning; expand representative evaluation with approval |
+| New terms change retention or reuse | Provider policy/contract changed | Recheck authoritative current terms and project agreement | Stop processing until owner approves |
+| Automation produces duplicate or altered assets | Code/configuration changed or operation is not idempotent | Compare fixture manifests and repeated-run logs | Stop, restore from copy, rerun fixture tests |
+| Monitoring finds a new critical error | Drift or unrepresented input condition | Preserve source/output and investigate scope | Pause affected task, route to manual fallback and revalidate |
+
+### Additional knowledge check and answer guidance
+
+21. Does approval of a model revision apply automatically to the next revision?  
+**Answer:** No. Approval is limited to the tested configuration and scope. Material changes require impact assessment and proportionate revalidation.
+
+22. Why preserve both a regression set and a separate holdout set?  
+**Answer:** The regression set checks whether known behavior has regressed; the holdout set tests examples not used for tuning. Mixing them weakens evaluation independence.
+
+23. If overall WER improves but a selected quote reverses a negation, may the workflow pass?  
+**Answer:** Not when negation is a critical gate. The affected output must be rejected or corrected through a documented human process.
+
+24. What should be recorded when a provider does not disclose a stable model version?  
+**Answer:** Record the provider, exposed identifier, date, settings, terms and missing version information. Do not invent an identifier or claim exact reproducibility.
+
+25. What is the minimum responsible response to a material provider-term change?  
+**Answer:** Pause affected processing, review authoritative current terms and project obligations, obtain required owner approval, and use a permitted manual route while unresolved.
+
+26. What does a successful regression sample prove?  
+**Answer:** Only that the tested examples passed the defined checks under recorded conditions. It does not prove universal performance or remove the need for monitoring.
+
+### Additional assessment evidence
+
+Without changing the existing 100-point weighting, assess baseline identity, change-impact classification, rights/privacy re-check, regression/holdout separation, critical-error analysis, human approval, rollback readiness and honest scope limitations. A release recommendation without a named decision owner or fallback is incomplete.
+
+### Additional quality-control checklist
+
+- [ ] Baseline workflow and evaluation-set revisions are identified.
+- [ ] Material changes and unknowns are recorded.
+- [ ] Provider terms and asset permissions were rechecked before processing.
+- [ ] Regression and holdout samples are distinguishable.
+- [ ] Metric definitions and critical-error gates are frozen before the run.
+- [ ] Raw output and configuration evidence are preserved separately from sources.
+- [ ] Human review checks original media and full context.
+- [ ] Release scope matches the tested scope.
+- [ ] Rollback/manual fallback and monitoring owner are named.
+- [ ] Not Run, Simulated, Paper-only and Not Verified states are explicit.
+
 ## Further study and references
 
 ### Primary course resources
@@ -552,6 +710,7 @@ External frameworks support risk and provenance concepts. They do not replace th
 
 ## Version and change notes
 
+- **2.2 — 2026-12-10:** Added controlled rollout, model/provider/prompt change triggers, baseline and regression/holdout separation, rights/privacy re-check, scope-limited release gates, rollback/monitoring, worked change-control example, guided/independent assignments, troubleshooting, six answer-guided questions and QC evidence. Existing rubric weighting and manual alternatives are unchanged. All scenarios are simulated; no provider execution is claimed.
 - **2.1 — 2026-12-05:** Added representative evaluation-set/holdout design, WER and boundary-metric interpretation, critical semantic-error gates, simulated transcript calculation, annotated evaluation trace, guided/independent practice, troubleshooting, six answer-guided checks and fixture-based dry-run/idempotency/rollback requirements. Existing rubric weighting is unchanged.
 
 
