@@ -22,6 +22,7 @@ By the end of this lesson, the learner can:
 6. Classify defects by severity, document evidence and perform a controlled correction/retest cycle.
 7. Package project files, media dependencies, rights records, captions, credits and delivery manifests for a professional handoff.
 8. Apply accessibility, privacy, licensing, retention and approval requirements throughout finishing.
+9. Build artifact lineage and regression-QC coverage for multiple deliverables, retaining artifact-specific evidence and release states.
 
 ## Prerequisite check
 
@@ -663,6 +664,122 @@ Use the existing 100-point Lesson 08 rubric unchanged. The following evidence-qu
 ## 10.24 Version and tool limitations
 
 Revision 2.1 adds evidence-layer separation, color-pipeline reasoning, channel mapping, caption/version timing, risk-based QC and a reproducible finishing dry run. All procedures remain tool-independent. No NLE, encoder, color-managed display, audio meter, caption validator, checksum utility, transfer service or archive restore was executed for this revision. Menu names, codec support, metadata behavior and measurement implementations remain application/version/platform-dependent and must be verified against current official documentation before writing product-specific instructions.
+
+## 10.25 Multi-deliverable lineage and regression-QC coverage
+
+A project may produce several outputs from one approved picture lock: a mezzanine master, review copy, captioned accessibility version, language version, short-form extract or platform-specific derivative. These files are related, but they are not interchangeable. A filename or shared project title does not establish which approved source, caption set, mix, graphics package or specification produced a particular file.
+
+### Core concepts
+
+- **Artifact lineage:** a traceable parent-child relationship between a source version and a derived file.
+- **Derivative:** an output transformed from an identified approved source for a defined purpose.
+- **Regression check:** a repeated test used to detect whether a change has broken a previously accepted property.
+- **Coverage:** the set of requirements, assets, versions and risk areas actually tested.
+- **Release candidate:** a uniquely identified output awaiting the required acceptance decision; it is not an approved master merely because export finished.
+- **Superseded artifact:** a retained prior version that must not be mistaken for the current approved deliverable.
+
+A derivative record should identify its parent artifact, source sequence/version, source checksum where used, transformation purpose, specification revision, application/tool and version, material settings, caption/audio/graphics dependencies, output filename, creation time, operator, QC record and approval state. Store only authorized metadata; do not expose credentials, private review URLs or unnecessary personal data.
+
+### Why one successful master test is not enough
+
+A mezzanine master may pass its own picture, sound and metadata checks while a later derivative fails because it uses a stale caption file, wrong language mix, incorrect crop, unintended frame-rate conversion, different audio mapping or outdated title. QC must follow the actual lineage of each required deliverable. Reuse a test result only when the property and artifact identity genuinely remain unchanged and the delivery specification permits that reuse.
+
+### Reproducible procedure
+
+1. Freeze and identify the approved parent sequence and master candidate. Record approval state and specification revision.
+2. List every required deliverable as a separate artifact row. Give each a unique ID; do not use a shared title as the only identifier.
+3. For each derivative, record exactly one parent artifact and every additional dependency (caption, audio stem, graphic, translation or legal copy).
+4. Record the intended transformation: crop, resize, frame-rate handling, codec, audio mapping, caption mode, language, watermark or other approved change. Mark unspecified transformations unresolved.
+5. Create a requirement-to-test matrix. Each required property must point to a test method, acceptance condition, artifact/version and evidence record.
+6. Mark test reuse as **Reusable with rationale** only if the same property is unchanged, the inspected artifact identity is known, and no downstream operation can alter it. Otherwise retest.
+7. Inspect each rendered output independently. Verify metadata, full-runtime picture and sound, captions, language, opening/ending, file integrity and naming against that output's own row.
+8. Run regression checks for shared elements affected by a change: common titles, recurring graphics, shared mix, repeated caption template, alternate-language mapping and all outputs derived after the changed parent.
+9. Keep each result as Pass, Conditional, Fail, Not Run or Not Applicable with a reason. A planned check is Not Run; a test on a sibling file is not evidence for this file.
+10. Release only when every mandatory row passes or has an explicitly authorized conditional acceptance with owner, limitation and expiry/review condition. Preserve superseded files and record which artifact is authoritative.
+
+### Worked example — three related outputs
+
+The following is a simulated paper exercise, not a measured export.
+
+| Artifact ID | Parent | Specific dependency | Required additional checks |
+|---|---|---|---|
+| M-01 master | Approved sequence L-12 | Final mix and master captions | Full master QC, metadata and complete playback |
+| R-01 review copy | M-01 | Authorized review watermark | Watermark, access classification, complete playback and version identity |
+| ES-01 English sidecar package | M-01 | English caption file C-EN-04 | Caption/video version match, cue timing, language and package naming |
+
+Suppose the master passes, but the review copy is generated from an earlier master and the English captions were timed to a pre-lock cut. The correct result is not “project passed QC.” R-01 fails lineage verification; ES-01 requires caption retiming and a full caption review. M-01's pass remains attached only to M-01.
+
+### Annotated dry run
+
+- **Input:** approved sequence L-12, master candidate M-01, review derivative R-01 and caption package ES-01.
+- **Trace:** record M-01's parent as L-12; record R-01's parent as the exact M-01 file identity; record ES-01's parent as M-01 plus caption asset C-EN-04.
+- **Branch:** if R-01 points to an older master ID, stop and rebuild from the approved parent. If caption provenance points to an earlier cut, mark the caption package Not Run/Blocked pending retiming.
+- **Expected evidence:** three artifact records, three separate QC outcomes, one dependency map and a release decision that names any unresolved item.
+- **Stop condition:** missing parent identity, unapproved source, unknown rights or a critical failed test blocks release.
+
+### Guided practice
+
+Using the table above, add a fourth derivative for a second language. Identify its parent, audio/caption dependencies, specification source, tests and acceptance owner. Then change one parent title by one frame in a hypothetical candidate. List every derivative that must be rechecked and explain why. Success requires no unsupported test reuse and no blank dependency state.
+
+### Independent assignment
+
+Prepare a lineage-and-regression dossier for a 2–4 minute rights-cleared or learner-created scene with at least three deliverables. Submit an artifact graph, specification-to-test matrix, dependency inventory, QC evidence references, superseded-file policy and release decision. If no media is available, submit a paper-only simulation and mark all execution results Not Run. Do not fabricate checksums, playback reports or approvals.
+
+### Troubleshooting and recovery
+
+| Symptom | Likely cause | Diagnosis | Safe recovery |
+|---|---|---|---|
+| Derivative passes metadata but has wrong content | Stale parent or wrong source sequence | Compare parent IDs and content/version evidence | Hold; rebuild from the authorized parent and retest |
+| Captions pass parser but do not match picture | Caption file belongs to an earlier cut | Compare caption provenance and changed intervals | Retiming against the exact final cut, then human full review |
+| Review copy has an old watermark/title | Cached or reused intermediate | Inspect artifact creation lineage and graphics dependency | Recreate derivative from the approved source; inspect complete output |
+| A test result is copied to every output | QC scope was not tied to artifact identity | Audit evidence IDs and test coverage | Mark unsupported rows Not Run and execute required checks |
+| Superseded file is mistaken for master | Ambiguous naming or package manifest | Compare manifest, approval and parent relationships | Quarantine from delivery location; correct manifest and access without deleting records absent authorization |
+
+### Knowledge check and answer guidance
+
+1. Why is a common project title insufficient to prove derivative lineage?  
+   **Guidance:** It does not identify the exact parent file, sequence version, dependencies or transformation.
+2. When may a QC result be reused?  
+   **Guidance:** Only when the same property is unchanged, artifact identity is known and downstream operations cannot affect it; document the rationale.
+3. Does a master passing QC prove that its review copy passes?  
+   **Guidance:** No. The review copy is a separate artifact with its own transformations and tests.
+4. What is the correct state for a test that has been planned but not performed?  
+   **Guidance:** Not Run, not Pass.
+5. What should happen when a derivative's parent cannot be established?  
+   **Guidance:** Hold release, resolve lineage from authorized records and rebuild or verify before testing.
+6. Why are captions treated as a versioned dependency?  
+   **Guidance:** Editorial changes can alter cue timing, wording, speaker attribution and relationship to picture.
+7. What is regression QC?  
+   **Guidance:** Repeating relevant tests after a change to detect unintended effects on previously accepted properties.
+8. Can a checksum establish that an artifact is the approved creative version?  
+   **Guidance:** No. It establishes byte identity against a known digest, not approval, rights, meaning or compliance.
+
+### Assessment evidence and rubric alignment
+
+Use the existing Lesson 08 100-point rubric and 80/100 threshold unchanged. Assess this module within the existing specification/traceability, independent QC, delivery and professional documentation criteria.
+
+| Evidence | Minimum acceptable demonstration |
+|---|---|
+| Artifact graph | Every deliverable has an exact parent and declared dependencies |
+| Requirement/test matrix | Mandatory properties map to artifact-specific tests and acceptance conditions |
+| Regression reasoning | Reused tests have explicit scope/rationale; affected outputs are retested |
+| Release decision | Failed, unknown and Not Run items block or remain explicitly conditional under authorized policy |
+| Provenance | Version, tool/version, source and approval state are traceable without exposing secrets |
+
+### QC checklist
+
+- [ ] Every required output has a unique artifact ID and exact parent.
+- [ ] All captions, mixes, graphics and language dependencies are identified.
+- [ ] Specification revision is recorded per output.
+- [ ] Test coverage is tied to the actual artifact inspected.
+- [ ] Reused tests have a documented validity rationale.
+- [ ] Changed parents trigger relevant derivative regression checks.
+- [ ] Not Run is never represented as Pass.
+- [ ] Superseded files cannot be confused with approved outputs.
+- [ ] Release authority and conditional exceptions are documented.
+- [ ] Paper-only and simulated evidence is clearly labeled.
+
+This procedure is tool-independent. NLE project duplication, render queues, proxy/master relationships, metadata writing and review-platform version behavior vary by product and release. Verify the exact application, version, operating system and delivery specification before publishing UI-specific instructions.
 
 ## Accessibility, rights, privacy and professional practice
 
