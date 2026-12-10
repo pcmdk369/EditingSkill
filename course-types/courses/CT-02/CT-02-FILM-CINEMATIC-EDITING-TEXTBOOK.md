@@ -2567,3 +2567,16 @@ A restore test uses a separate destination so it cannot overwrite the archive or
 **Simulated example:** a confidential review link is sent to a broader group than intended. The editor pauses distribution, preserves the version/distribution record, alerts the designated owner, restricts access within delegated authority and records that actual viewing is unknown. A replacement review copy is issued only after authorization. No platform access log or incident response is implied by this fictional scenario.
 
 **Practice:** create a role/permission matrix, an incident timeline separating facts from assumptions, a manifest for a small simulated package and an isolated restore-test protocol. Label all unexecuted work Paper-only / Not Run. This section is tool-independent; review-platform audit logs, access controls, checksum utilities and archive features must be verified for the exact product/version and account.
+
+
+### 10.28 Multi-deliverable lineage and regression-QC coverage
+
+A master, review copy, language version, caption package and platform derivative are separate artifacts. Record a unique artifact ID, exact parent file/version, specification revision, transformation, tool/version, dependencies, QC record and approval state for each. A shared project name or filename stem does not prove lineage.
+
+Map every mandatory requirement to a test tied to the exact artifact. Reuse a test only when the tested property is unchanged, the artifact identity is known and no downstream operation could alter that property; document the rationale. Otherwise repeat the check. A master passing QC does not prove a derivative passes. Caption timing, audio mapping, crop, watermark, titles, frame-rate conversion and language assets may differ downstream.
+
+**Simulated example:** master M-01 derives from approved sequence L-12. Review copy R-01 must identify M-01 as its parent and record the authorized watermark transformation. English caption package ES-01 identifies M-01 and caption asset C-EN-04. If R-01 points to an earlier master or C-EN-04 belongs to a pre-lock cut, those deliverables remain blocked even if M-01 passed.
+
+**Procedure:** build an artifact graph; list dependencies; map specification fields to artifact-specific tests; record Pass/Conditional/Fail/Not Run/Not Applicable with reasons; run regression checks after parent changes; preserve superseded identities; release only under the authorized acceptance policy. A planned test is Not Run, and a checksum establishes byte identity only against a known digest.
+
+**Evidence exercise:** prepare a three-output lineage map, requirement/test matrix, regression plan and release decision. Include an explicit Not Run item and explain the release consequence. All paper examples are simulated. This section is tool-independent; project duplication, render queues, metadata and review-platform behavior are version-dependent and require exact-version verification.
