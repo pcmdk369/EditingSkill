@@ -327,3 +327,11 @@ Direct resources: [Lesson 06 revision 2.2](CT-02/lessons/lesson-06-multicamera-e
 - Added [Textbook Chapter 8.11](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#811-cross-department-dependency-impact-and-post-lock-retest) and [Workbook Section 32](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#32-post-lock-dependency-impact-and-retest-record). Workbook now has 32 numbered top-level sections.
 - Existing Lesson 07 100-point rubric and 75/100 pass threshold are unchanged. All values are simulated; no NLE, department handoff, review platform, downstream conform, render, export or retest was executed. Procedures remain tool-independent.
 - CT-02 remains authored / review pending. Independent academic/editorial/accessibility/rights/privacy review, authorized-media lab execution, exact-version validation and actual learner evidence remain outstanding.
+
+
+## 2026-12-10 Lesson 08 multi-deliverable lineage review
+
+- Advanced [Lesson 08 — Finishing, Delivery and Quality Control](CT-02/lessons/lesson-08-finishing-delivery-and-quality-control.md) from revision 2.1 to 2.2 with artifact lineage, derivative-specific acceptance, requirement-to-test coverage, justified test reuse, regression-QC after parent changes, a three-output worked example, guided/independent practice, troubleshooting, answer guidance and QC evidence.
+- Added [Textbook Chapter 10.28](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1028-multi-deliverable-lineage-and-regression-qc-coverage) and [Workbook Section 33](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#33-multi-deliverable-lineage-and-regression-qc-record). Workbook now has 33 top-level numbered sections.
+- Existing Lesson 08 rubric weights and 80/100 threshold remain unchanged. Examples are simulated and procedures tool-independent. No NLE, media, render, derivative export, caption retime, full playback, checksum, transfer or learner assessment was executed. CT-02 remains authored / review pending.
+- Direct resources: [Lesson 08](CT-02/lessons/lesson-08-finishing-delivery-and-quality-control.md); [Textbook Chapter 10.28](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1028-multi-deliverable-lineage-and-regression-qc-coverage); [Workbook Section 33](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#33-multi-deliverable-lineage-and-regression-qc-record); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
