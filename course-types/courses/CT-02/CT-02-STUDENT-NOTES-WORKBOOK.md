@@ -2678,3 +2678,57 @@ A two-frame trim at 25 fps changes duration by 0.08 seconds. Mark dialogue, musi
 - [ ] Candidate and superseded artifact identities are traceable.
 - [ ] Retest results are linked to the candidate, not the parent.
 - [ ] Simulated, paper-only and Not Run records are not reported as completed tests.
+
+
+## 33. Multi-deliverable Lineage and Regression-QC Record
+
+Use with CT-02 Lesson 08 revision 2.2. Use authorized project records for real delivery. Label hypothetical rows Simulated / Paper-only; never fabricate executed QC evidence.
+
+### 33.1 Artifact register
+
+| Artifact ID | Purpose | Exact parent ID/version | Source sequence/version | Specification revision | Transform / derivative purpose | Tool + version | Approval state |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+| | | | | | | | |
+| | | | | | | | |
+
+### 33.2 Dependency map
+
+| Artifact ID | Dependency ID/type (audio, caption, graphic, language, legal copy, other) | Dependency version | Rights/permission reference | Changed since parent? | Owner / clarification |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+| | | | | | |
+
+### 33.3 Requirement-to-test and regression matrix
+
+| Artifact ID | Requirement/property | Requirement source/revision | Test method | Acceptance condition | Test reuse? Rationale | Result | Evidence reference |
+|---|---|---|---|---|---|---|---|
+| | | | | | | Not Run | |
+| | | | | | | Not Run | |
+| | | | | | | Not Run | |
+
+Allowed results: Pass / Conditional / Fail / Not Run / Not Applicable (reason required). A test on one artifact is not automatically evidence for a derivative.
+
+### 33.4 Change and regression decision
+
+| Changed parent/dependency | Affected artifacts | Required regression checks | Owner | Retest result/evidence | Release restriction |
+|---|---|---|---|---|---|
+| | | | | Not Run | |
+
+### 33.5 Release decision
+
+- [ ] Every output has a unique ID and exact parent.
+- [ ] Caption, audio, graphics and language dependencies are versioned.
+- [ ] Each mandatory requirement maps to a test on the actual artifact.
+- [ ] Reused test results have a documented scope and validity rationale.
+- [ ] Parent changes triggered relevant regression tests.
+- [ ] Superseded artifacts are clearly identified and retained under policy.
+- [ ] No critical failure or unresolved mandatory dependency is hidden.
+- [ ] Conditional acceptance has an authorized owner, limitation and review date.
+
+Decision: Pass / Conditional / Fail / Not Run  
+Authorized owner/date:  
+Outstanding items and release restrictions:  
+Paper-only / Simulated / Executed status:  
+
