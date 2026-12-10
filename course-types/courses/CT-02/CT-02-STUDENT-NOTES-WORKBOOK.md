@@ -2732,3 +2732,83 @@ Authorized owner/date:
 Outstanding items and release restrictions:  
 Paper-only / Simulated / Executed status:  
 
+
+
+## 34. AI Workflow Change-Control and Revalidation Record
+
+Use this record when a provider, model/revision, prompt, preprocessing step, source population, task purpose, automation dependency or data-handling term changes. A prior pilot does not automatically authorize a changed workflow.
+
+### 34.1 Baseline identity
+
+| Field | Record |
+|---|---|
+| Workflow/task ID and approved purpose | |
+| Provider and exposed model identifier | |
+| Model revision/version visibility limitation | |
+| Prompt/template and settings revision | |
+| Preprocessing/input format | |
+| Evaluation/reference-set revision | |
+| Metric definitions and critical gates | |
+| Baseline approval owner/date | |
+| Known limitations and permitted scope | |
+
+### 34.2 Change and impact assessment
+
+| Change trigger | Evidence/source/date | Affected tasks/assets | Impact classification | Rationale / owner |
+|---|---|---|---|---|
+| Provider/model/prompt/settings | | | | |
+| Source format/language/domain | | | | |
+| Purpose/downstream use | | | | |
+| Provider terms/retention/access | | | | |
+| Automation code/dependencies | | | | |
+
+Allowed classifications: No material impact with evidence / Targeted retest / Full revalidation / Prohibited or manual-only pending review. Unknown is not a pass.
+
+### 34.3 Rights, privacy and sample design
+
+- [ ] Asset owner, rights and participant consent checked.
+- [ ] Purpose, destination, access, retention/deletion and current provider terms checked.
+- [ ] Regression set contains prior difficult and critical-error cases.
+- [ ] Holdout set is separate from prompt/configuration tuning.
+- [ ] Sampling, annotation conventions and metric definitions are frozen.
+- [ ] Confidential or restricted media is not processed without authorization.
+
+Regression-set ID/revision:  
+Holdout-set ID/revision:  
+Selection rationale and limitations:  
+Reviewer/adjudicator:  
+
+### 34.4 Test results and critical-error gates
+
+| Metric/error category | Baseline result | Changed-workflow result | Acceptance rule | Evidence / reviewer |
+|---|---|---|---|---|
+| Aggregate task metric | | | | |
+| Names/numbers/negation | | | Critical gate | |
+| Speaker/identity attribution | | | | |
+| Timing/boundaries | | | | |
+| Fabricated or unsupported content | | | Critical gate | |
+| Privacy/rights incident | | | Stop condition | |
+
+Raw output location/reference:  
+Configuration snapshot:  
+Human inspection of original media completed? Yes / No / Not Run  
+Uncertainty and unresolved errors:  
+
+### 34.5 Release, rollback and monitoring
+
+- [ ] Release scope is no broader than the tested scope.
+- [ ] Every critical gate passes or the workflow is held/rejected.
+- [ ] Human approval and limitations are documented.
+- [ ] Prior accepted workflow or manual fallback is identified.
+- [ ] Rollback trigger and responsible owner are named.
+- [ ] Monitoring sample, frequency and escalation route are defined.
+- [ ] Next review date is assigned.
+
+Decision: Approve limited scope / Conditional / Hold / Reject / Manual-only / Not Run  
+Authorized decision owner/date:  
+Permitted task, assets, language/domain and configuration:  
+Rollback/fallback:  
+Monitoring owner/frequency:  
+Next review date:  
+
+Status vocabulary: Executed / Paper-only / Simulated / Not Run / Not Verified. Do not record a planned check as a pass.
