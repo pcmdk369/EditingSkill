@@ -6,7 +6,7 @@
 - **Prerequisites:** Lessons 01–07; an approved picture-lock version; basic understanding of frame rate, image dimensions, audio channels and project media management
 - **Tools/environment:** Any NLE capable of producing the approved deliverables; an independent media inspector/player; optional audio loudness meter, caption validator and checksum utility
 - **Software policy:** Tool-independent. Record the exact application, version, operating system, export preset and any external inspection utility used. Menu names and codec availability vary by product, edition, platform and version.
-- **Lesson revision:** 2.1 — finishing evidence and independent artifact-verification expansion, 2026-12-04
+- **Lesson revision:** 2.2 — multi-deliverable lineage and regression-QC expansion, 2026-12-10
 
 ---
 
