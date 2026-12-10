@@ -2287,6 +2287,23 @@ For automation, use a disposable fixture with a known manifest. Require a dry-ru
 
 All examples are tool-independent and simulated. No AI model, transcription provider, NLE, script, batch process or media asset was executed for this section.
 
+
+### 11.23 Controlled rollout, model-change revalidation and monitoring
+
+A pilot is evidence for a defined task, input population, configuration, evaluation set and date—not permanent approval of a provider or model. Re-evaluate after material changes to provider/model/revision, prompt, settings, preprocessing, source format, language/domain, intended use, automation code or provider data-handling terms. Record the change and its source; do not invent undisclosed model-version identifiers.
+
+Maintain a frozen **baseline manifest** containing workflow/task ID, provider and exposed model identifier, configuration and prompt revision, date, source/input scope, reference-set revision, metric definitions, critical-error gates, reviewer, decision and known limitations. Preserve raw output and accepted results separately. If the provider exposes no stable revision, record that fact and limit reproducibility claims.
+
+Use a **regression set** of adjudicated cases that previously exposed important errors, and a separate **holdout set** not used for tuning. Include ordinary inputs, edge cases, languages/domains and critical semantic cases relevant to the task. Freeze the evaluation method before running. If annotation, tokenization, timing tolerance or task scope changes, report non-comparability rather than presenting unlike scores as a trend.
+
+A controlled revalidation sequence is: (1) identify and authorize the change; (2) recheck rights, consent, confidentiality, purpose, destination, access, retention/deletion and current provider terms; (3) classify impact as no material impact with evidence, targeted retest, full revalidation or prohibited/manual-only; (4) run on authorized copies or fixtures in a separate output location; (5) compare aggregate metrics and critical-error categories; (6) have a competent reviewer inspect original media and context; (7) approve only the tested scope or hold/reject; and (8) document rollback, manual fallback, monitoring owner and review date.
+
+A critical error gate overrides a favorable average. An improved transcript word-error rate cannot compensate for a selected quote that reverses a consequential negation or changes a name. A successful sample supports only tested conditions; it does not establish universal accuracy. Unknown provider terms, missing permission, unresolved critical errors or untraceable output are reasons to stop rather than infer approval.
+
+**Simulated change-control example:** An interview-transcription workflow receives a provider model revision. The old configuration and adjudicated regression set are retained. The new run improves aggregate WER but substitutes a participant's name in one selected quote. The release gate fails; the old accepted workflow remains the baseline while the new revision is rejected or routed to manual verification. The example is fictional and does not report provider performance.
+
+**Evidence exercise:** submit a baseline manifest, change-impact record, regression/holdout rationale, critical-error report, human-review disposition, scope-limited release decision, rollback plan and monitoring schedule. Mark unexecuted tests Not Run and paper examples Simulated. This section is tool-independent. Provider version exposure, API behavior, retention terms, monitoring facilities and rollback mechanisms must be checked against the exact service, account and date; no specific product behavior is assumed.
+
 ## Chapter 12 — Capstone: Edit a 3–5 Minute Narrative Scene
 
 ### Brief
