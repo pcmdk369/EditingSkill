@@ -994,11 +994,12 @@ A critical rights or factual-integrity failure remains a mandatory revision rega
 
 ## Version and change notes
 
+- **1.7 — 2026-12-12:** Re-audited the complete lesson against the current academic lesson template, CT-02 textbook Chapters 5–6, Workbook Sections 8 and 19, and the professional academic standard. Confirmed that the existing measurable outcomes, reproducible timing/frame-accounting protocol, montage adjacency and inference audit, sound-led module, guided/independent practice, answer guidance, 100-point rubric and QC evidence are present. Corrected the review-date metadata to match this audit; no new software-specific behavior or unverified practical execution is asserted.
 - **1.6 — 2026-12-07:** Added advanced sound-led pacing, pre-lap/bridge/counterpoint distinctions, sound provenance and temporal-integrity checks, one-variable A/B comparison, neutral comprehension review, a worked unanswered-call example, annotated comparison dry run, guided/independent practice, troubleshooting, answer guidance and aligned rubric/QC evidence. Examples are fictional and tool-independent; no NLE, DAW, playback, mix or viewer study was executed.
 
 
 - **Lesson version:** 1.6
-- **Review date:** 2026-12-01
+- **Review date:** 2026-12-12
 - **Software scope:** Tool-independent. No unverified menu names, shortcuts, proprietary features or version-specific claims are included.
 - **Frame/time calculations:** Use the exact rational timeline rate for frame-count arithmetic; distinguish source frames from timeline frames, inclusive from half-open boundaries, shot count from internal cut-event count, DF labels from actual frames, and CFR from VFR. Application-specific timecode and conform behavior remains version-dependent.
 - **Known limitation:** Sample durations and source records are illustrative teaching data, not prescriptions for all scenes or genres.
