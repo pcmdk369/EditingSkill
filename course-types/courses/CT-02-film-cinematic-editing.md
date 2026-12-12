@@ -353,3 +353,11 @@ Direct resources: [Lesson 09](CT-02/lessons/lesson-09-ai-assisted-editing-and-ed
 - Re-fetched Lesson 10, the current CT-02 textbook and workbook, course index, academic lesson template and mandatory professional academic standard. Lesson 10 revision 2.1 contains all required learner-facing components: measurable outcomes, prerequisites, definitions, purpose, theory, tool alternatives, reproducible procedure, worked example, annotated dry run, guided and independent practice, troubleshooting, answer guidance, rubric, QC, references and version notes. The 2026-12-06 access-control/incident/archive module is aligned with textbook Chapter 13.10 and Workbook Section 30.
 - No missing lesson component or evidence-supported content defect was identified. No duplicate lesson or speculative expansion was added. This is a focused completeness/traceability audit, not independent subject-matter approval or practical validation.
 - Corrected the workbook count and progress metadata below to reflect the current 34 numbered sections and the dated revisions recorded in the individual lesson files. CT-02 remains authored / review pending.
+
+
+## 2026-12-12 Lesson 05 academic conformance re-audit
+
+- Rechecked Lesson 05 against `templates/academic-lesson-template.md` and `standards/PCMDK369-PROFESSIONAL-ACADEMIC-STANDARD.md`.
+- Cross-checked its pacing and montage coverage against CT-02 Textbook Chapters 5–6 and Workbook Sections 8 and 19. The learner-facing lesson already contains the required outcomes, prerequisites, definitions, theory, tool-independent procedures, worked examples, annotated dry runs, guided and independent practice, troubleshooting, answer guidance, assessment rubric, QC checklist and references.
+- Updated the lesson review date and version history to record this audit. No duplicate lesson was created; no NLE operation, export, viewer study or practical lab execution is claimed.
+- Current CT-02 academic sequence: Lessons 01–10 are authored. The next incomplete deliverable is therefore not another lesson; the next curriculum-quality task is the cross-resource practical-lab and assessment-evidence audit. CT-02 remains authored / review pending.
