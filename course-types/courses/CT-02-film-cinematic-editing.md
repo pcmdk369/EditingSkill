@@ -36,5 +36,328 @@ Choose a currently supported application appropriate to the task. Learn the unde
 ## Required lesson format
 Use the shared lesson template: definition, purpose, prerequisites, terminology, tools, procedure, worked example, practice, common errors, assessment, project and quality check.
 
+## Primary learning resources
+- [CT-02 Film & Cinematic Editing — Academic Textbook](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md)
+- [CT-02 Student Notes & Practical Workbook](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md)
+- [Workbook Section 9 — Multicamera Sync Record](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#9-multicamera-sync-record)
+- [Workbook Section 9.12 — Rational Frame-Time and Audio-Sample Conversion](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#912-rational-frame-time-and-audio-sample-conversion-worksheet)
+- [Workbook Section 9.13 — Measurement Uncertainty and Residual Log](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#913-measurement-uncertainty-and-residual-log)
+- [Workbook Section 8 — Pacing Comparison and Timing Evidence](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#8-pacing-comparison)
+- [Workbook Section 19 — Montage, Crosscutting and Rhythm Map](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#19-montage-crosscutting-and-rhythm-map)
+- [Workbook Section 20 — Dramatic Beats and Paper Edit Evidence](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#20-dramatic-beats-and-paper-edit-evidence)
+- [Workbook Section 22 — Narrative Scene Capstone Evidence Pack](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#22-narrative-scene-capstone-evidence-pack)
+- [Workbook Section 23 — Coverage, Performance and Editorial Decision Evidence](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#23-coverage-performance-and-editorial-decision-evidence)
+- [Workbook Section 24 — Continuity Editing and Match on Action Evidence](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#24-continuity-editing-and-match-on-action-evidence)
+- [Workbook Section 25 — Picture Lock, Finishing and Quality-Control Evidence](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#25-picture-lock-finishing-and-quality-control-evidence)
+- [Workbook Section 26 — Knowledge Assessment Blueprint, Scoring and Remediation](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#26-knowledge-assessment-blueprint-scoring-and-remediation)
+- [Workbook Section 22.13 — Capstone Rubric Scoring and Moderation](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#2213-capstone-rubric-scoring-and-moderation)
+
+
+The textbook and workbook are the primary learner resources. External references, when added, are supplementary and do not replace authored teaching material.
+
+## Practical implementation labs
+1. [Lab 01 — Scene Breakdown, Coverage Map and Screen Geography](CT-02/labs/lab-01-scene-breakdown-and-geography.md) — expanded to professional-lab revision 2.0 on 2026-11-26; tool-independent and not software-tested
+2. [Lab 02 — Continuity Editing and Match on Action](CT-02/labs/lab-02-continuity-and-match-on-action.md) — expanded to professional-lab revision 2.0 on 2026-11-27; tool-independent and not software-tested
+3. [Lab 03 — Multicamera Synchronization and Editing](CT-02/labs/lab-03-multicamera-sync-and-edit.md) — expanded to revision 2.0 on 2026-11-24; tool-independent and not software-tested
+4. [Lab 04 — Picture Lock, Finishing Handoff and Quality Control](CT-02/labs/lab-04-picture-lock-finishing-and-qc.md) — expanded to revision 2.0 on 2026-11-25; tool-independent and not software-tested
+
+
+## Detailed academic lessons
+
+1. [Lesson 01 — Dramatic Beats and the Paper Edit](CT-02/lessons/lesson-01-dramatic-beats-and-paper-edit.md)
+2. [Lesson 02 — Scene Geography, Axis of Action and Eyelines](CT-02/lessons/lesson-02-scene-geography-and-axis.md)
+3. [Lesson 03 — Shot Coverage, Performance and Editorial Choice](CT-02/lessons/lesson-03-coverage-and-performance.md)
+4. [Lesson 04 — Continuity Editing and Match on Action](CT-02/lessons/lesson-04-continuity-and-match-on-action.md)
+5. [Lesson 05 — Cinematic Pacing, Rhythm and Montage](CT-02/lessons/lesson-05-pacing-rhythm-and-montage.md) — revision 1.6; sound-led pacing and temporal-integrity module added 2026-12-07
+6. [Lesson 06 — Multicamera Editing and Synchronization](CT-02/lessons/lesson-06-multicamera-editing-and-synchronization.md)
+7. [Lesson 07 — Assembly, Rough Cut, Fine Cut and Picture Lock](CT-02/lessons/lesson-07-assembly-rough-cut-fine-cut-picture-lock.md)
+8. [Lesson 08 — Finishing, Delivery and Quality Control](CT-02/lessons/lesson-08-finishing-delivery-and-quality-control.md)
+9. [Lesson 09 — AI-Assisted Editing and Editorial Automation](CT-02/lessons/lesson-09-ai-assisted-editing-and-editorial-automation.md)
+10. [Lesson 10 — Professional Practice, Client Review and Archive](CT-02/lessons/lesson-10-professional-practice-client-review-and-archive.md)
+
+Lessons 01–10 have authored lesson files. Lessons 01–10 have expanded academic treatment: Lesson 05 covers pacing/rhythm/montage; Lesson 06 covers multicamera editing and synchronization; Lesson 07 covers assembly through picture lock; Lesson 08 covers finishing, delivery and independent QC; Lesson 09 covers AI-assisted editing, task suitability, privacy, testing, human review and provenance; Lesson 10 covers professional scope, client review, change control, project portability, archive and restore. Lessons 01–02 were expanded to revision 2.0 on 2026-11-19; Lesson 03 was expanded to revision 2.0 on 2026-11-21; Lesson 04 was expanded to revision 2.0 on 2026-11-22 with beat-led coverage mapping, observable-performance analysis, a five-dimension decision model, critical approval gates, reaction/insert integrity and two-version edit comparison; Lesson 05 was advanced to revision 1.5 on 2026-12-01 with exact rational frame-rate arithmetic, explicit frame-boundary and cut-event conventions, drop-frame label clarification, VFR/retiming limitations and a guided frame-accounting exercise; Lesson 06 was advanced to revision 2.1 on 2026-12-02 with rational video/audio timebase conversion, measurement uncertainty, intermediate residual analysis and a mixed-rate worked calculation; revision 1.4 on 2026-11-23 added a prerequisite/readiness check and scaffolded guided practice; revision 1.2 on 2026-11-20 added a reproducible timing-measurement protocol, duration-distribution comparison, neutral viewer-comprehension testing and a montage-inference audit; Lessons 09 and 10 were expanded to revision 2.0 on 2026-11-17. The textbook now includes expanded AI material in Chapter 11 (end-to-end evaluation, representative testing, task-specific measures, structured outputs, instruction boundaries, failure escalation and a simulated pilot) and a new Chapter 13 on client review, professional handoff and archive. The student workbook now includes AI risk/provenance, client scope/feedback, manifest, archive and restore worksheets, plus Section 22's integrated narrative-scene capstone evidence pack, Section 23's coverage/performance decision records and Section 24's continuity/match-on-action evidence records. All procedures remain tool-independent unless a specific application/version is explicitly identified and verified; no software execution or media render is claimed.
+
+## 2026-12-01 Lesson 05 frame-accurate measurement review
+
+- Re-inspected the live branch and PR #1 before editing. PR #1 was open and unmerged; the branch and PR head matched at 25da33a6da667ca8381f4ca6b48209b4104088cd, 786 commits ahead of main and 0 behind.
+- Conducted a content-level review of Lesson 05, textbook Chapter 5, workbook Section 8 and the academic template/standard. The existing pacing, rhythm, montage, worked examples, practice and assessment were retained; the review identified a technical precision gap in frame-based measurement and the distinction between shot count and internal cut-event count.
+- Advanced Lesson 05 to revision 1.5 with exact rational-rate arithmetic, half-open/inclusive frame-boundary conventions, timeline/source-frame distinctions, drop-frame label clarification, VFR/retiming limitations, a four-shot worked calculation, a guided frame-accounting exercise, answer guidance and QC evidence.
+- Added textbook Chapter 5.3.1 and expanded Workbook Section 8.3 in place. The workbook remains at 26 numbered sections; no duplicate lesson or new top-level worksheet was created.
+- All frame examples are simulated mathematical examples. Procedures are tool-independent; no NLE display, timecode conversion, VFR conform, retime, media playback or export was executed. Application-specific behavior remains unverified.
+- CT-02 remains authored / review pending. This targeted content review does not substitute for independent academic, accessibility, rights/privacy or technical review.
+
+## 2026-12-02 Lesson 06 multicamera timing precision review
+
+- Re-inspected the live branch, PR #1, all ten CT-02 lessons, the course index, textbook Chapter 7, workbook Section 9, academic lesson template and mandatory professional academic standard before editing. PR #1 remained open and unmerged; the starting branch and PR head matched at aedd300e62e4da1123249c24b2f2974ce7e34e69, 792 commits ahead of main and 0 behind.
+- Confirmed Lesson 06 already contained the required academic lesson structure. A content-level technical review identified a precision gap in comparing frame counts across different rates and translating video-frame intervals to audio-sample time.
+- Advanced Lesson 06 to revision 2.1. Added exact rational-rate arithmetic, 48 kHz sample mapping, the distinction between nominal fractional samples per frame and integer sample indices, VFR timestamp caution, measurement uncertainty, multi-event residual checks, a mixed-rate worked calculation, guided conversion exercise, answer guidance and corresponding rubric/QC requirements.
+- Added textbook Chapter 7 sections 7.16–7.18 and Workbook Section 9.12–9.13. Corrected the existing Chapter 7/8 Markdown heading hierarchy. The workbook remains at 26 top-level numbered sections; the new subsections extend Section 9.
+- All calculations are simulated mathematical teaching examples. No NLE, source media, waveform measurement, synchronization correction, playback, export or project reopen was executed. Procedures remain tool-independent; no application-specific behavior is claimed.
+- This is authored content and a focused technical-writing review, not independent academic approval or practical validation. CT-02 remains authored / review pending.
+
+## Knowledge assessment
+- [CT-02 Knowledge Assessment and Answer Guidance](CT-02/assessment-quiz-and-answer-key.md)
+- [CT-02 Narrative Scene Capstone](CT-02/capstone/README.md)
+
 ## Course status
-Course outline established. Detailed lesson scripts, practice assets, quizzes and answer keys are to be authored and verified progressively.
+**Authored — textbook (13 chapters), student workbook (30 sections), ten expanded academic lessons, four practical labs, one knowledge assessment and one narrative-scene capstone brief.** Labs 01–04 have professional-lab revision 2.0 (2026-11-26, 2026-11-27, 2026-11-24 and 2026-11-25 respectively). All four labs remain unexecuted. CT-02 is content-authored at the planned lesson sequence level, but is not yet independently reviewed, technically validated or complete. Exact-version software execution, real practice-media/project validation, independent academic/editorial/accessibility/rights/privacy review, assessment review and learner capstone evidence remain outstanding. The knowledge assessment uses a 70/100 threshold plus a 21/30 practical-evidence minimum; the capstone uses a separate 80/100 threshold and mandatory gates.
+
+
+## Practical lab development record — 2026-11-24
+
+- Expanded the existing [Lab 03 — Multicamera Synchronization, Drift Diagnosis and Editorial Assembly](CT-02/labs/lab-03-multicamera-sync-and-edit.md) in place to revision 2.0 using the professional lab template and repository academic standard.
+- Added a professional brief and acceptance criteria, measurable objectives, environment/version record, source-rights and privacy controls, project architecture, synchronization-reference decision process, explicit offset sign convention, start/middle/end verification, drift-rate calculation, correction/rollback/retest, audio routing, editorial angle decisions, worked simulated example, annotated dry run, guided and independent practice, validation tests, troubleshooting, portability, 100-point rubric and handoff evidence.
+- Expanded Workbook Section 9 with source inventory, sync method, three-point measurements, drift calculation, correction log, audio routing, angle decisions, QC and handoff records. Added quantitative drift guidance and Lab 03 evidence mapping to textbook Chapter 7.
+- The lab is tool-independent. No NLE, media synchronization, timeline edit, export, project reopen or real-media validation was executed. Example values are simulated. CT-02 remains authored / review pending.
+
+
+## PCMDK369™ academic and professional development requirements
+This course is governed by the repository-wide [Professional Developer & Academic Course Standard](../../standards/PCMDK369-PROFESSIONAL-ACADEMIC-STANDARD.md), mandatory for all 30 course types. Apply the [academic lesson template](../../templates/academic-lesson-template.md) to every full lesson, the [professional lab template](../../templates/professional-lab-template.md) to every software/practical implementation lab, and the [assessment rubric template](../../templates/assessment-rubric-template.md) to every graded task. Preserve this course's discipline-specific outcomes and workflow; do not replace subject expertise with generic template text.
+
+Every level must include measurable outcomes, definitions, theory, verified tools and alternatives, reproducible procedures, worked examples, guided and independent practice, troubleshooting, assessment evidence and quality checks. Software-specific material must state platform/version and expected outputs. The AI & Automation stage must include human review, provenance, consent and limitations where applicable. Professional Practice must cover delivery, documentation, rights, accessibility, handoff and portfolio-quality work. Course completion requires all required resources and documented review; an outline alone is not completion.
+
+
+### Lesson expansion record — 2026-11-17
+- **Lesson 07 — Assembly, Rough Cut, Fine Cut and Picture Lock:** expanded to revision 2.0 with measurable outcomes, prerequisites, definitions, editorial theory, tool-independent resources, five-phase reproducible procedure, worked 3-minute scene, annotated 90-second dry run, guided exercises, independent portfolio assignment, troubleshooting, 12 knowledge checks with answer guidance, 100-point rubric, QC checklist, references and version notes.
+- The lesson distinguishes authored procedure from executed software testing. No NLE installation, application-specific UI walkthrough, media render or learner approval is claimed.
+- At the time of this checkpoint, Lessons 08–10 were the next academic expansion targets; the subsequent entries below record their later expansion. CT-02 remains authored/in development, not reviewed, validated or complete.
+
+
+### Lesson expansion record — 2026-11-17
+- **Lesson 08 — Finishing, Delivery and Quality Control:** expanded to revision 2.0 with specification-first delivery planning, conform and turnover gates, master/mezzanine/derivative distinctions, staged export procedures, independent metadata and full-playback inspection, audio/caption/accessibility review, defect severity and retest discipline, manifest/checksum/transfer/archive practices, a worked fictional delivery, annotated defect dry run, five guided exercises, independent assignment, 14 answer-guided knowledge checks, a 100-point rubric, capstone integration, QC checklists and version-aware references.
+- Exercise specifications are explicitly fictional and are not presented as universal platform or broadcaster requirements. No application, encoder, meter, caption validator, transfer service or media render was executed for this lesson.
+- At the time of this checkpoint, Lessons 09–10 were pending; the subsequent entry below records their expansion. CT-02 remains authored/in development, not reviewed, validated or complete.
+
+
+### Lesson expansion record — 2026-11-17 (Lessons 09–10)
+- **Lesson 09 — AI-Assisted Editing and Editorial Automation:** revision 2.0, 460 lines. Expanded with task suitability, acceptance criteria, privacy/consent/provider-term assessment, representative test design, critical error analysis, source verification, provenance, human approval, fallback, worked interview example, annotated dry run, four guided exercises, independent workflow assignment, troubleshooting, 14 answer-guided checks, 100-point rubric and QC.
+- **Lesson 10 — Professional Practice, Client Review and Archive:** revision 2.0, 528 lines. Expanded with scope and acceptance, stakeholder authority, actionable feedback, revision/change control, portable project handoff, backup/archive distinction, retention, six-phase workflow, worked client-review example, annotated feedback dry run, four guided exercises, independent handoff portfolio, troubleshooting, 16 answer-guided checks, 100-point rubric and QC.
+- **Textbook:** expanded Chapter 11 with AI suitability, reference data, privacy, provenance and rollback; added Chapter 13 on client review, professional handoff and archive.
+- **Workbook:** added AI task-risk and provenance records, client scope/approval and feedback worksheets, project manifest, portability, archive and restore records.
+- External references include NIST AI RMF Generative AI Profile, C2PA specifications and Library of Congress personal digital archiving guidance. Tool/provider behavior remains version-sensitive and must be checked at use time.
+- No AI service, NLE, review platform, transfer system, checksum utility, archive system or restore operation was executed. Simulations and examples are labeled as instructional.
+- All ten CT-02 lesson files now exist; Lessons 05–10 have expanded academic lesson treatment. Independent review, software-specific testing, real practice media validation and learner evidence remain outstanding. CT-02 is not marked complete.
+
+
+### Workbook support update — 2026-11-18
+- Added **Section 19 — Montage, Crosscutting and Rhythm Map** to complement Section 8's pacing comparison worksheet and Lesson 05's montage assignment.
+- The worksheet includes an adjacent-shot relationship map, a simulated worked process-montage example, a crosscutting chronology ledger, an internal/external rhythm map, reflection prompts and a completion check.
+- The worked example is labeled as simulated teaching data. It does not represent tested footage or a universal timing rule.
+- CT-02 remains authored/in development. The new worksheet does not replace independent review, software execution, real-media validation or learner evidence.
+
+### Textbook development update — 2026-11-18
+- Expanded **Chapter 5 — Pacing, Rhythm and Dramatic Timing** and **Chapter 6 — Montage, Parallel Editing and Non-Linear Time** in the CT-02 textbook to provide deeper learner-facing theory, diagnostic frameworks, reproducible procedures, worked examples, dry runs, guided/independent practice, troubleshooting, answer guidance and QC checks.
+- Chapter 5 now distinguishes dramatic pacing from cutting rate, explains internal/external rhythm and ASL limitations, and adds dialogue/action timing analysis plus a two-version timing dry run.
+- Chapter 6 now adds shot-to-shot relationship analysis, montage-type distinctions, chronology ledgers, crosscutting integrity checks, a fictional process-montage example and an independent crosscutting assignment.
+- The chapter examples are explicitly instructional/simulated. Procedures remain tool-independent; no NLE execution or media render is claimed. Existing Chapter 7 onward and the ten-lesson sequence were preserved.
+- CT-02 remains authored / review pending; this textbook expansion does not constitute independent academic review, technical validation or learner completion.
+
+### Textbook development update — 2026-11-18 (Chapters 7–10)
+- Expanded textbook Chapter 7 with source inventory, sync decision tree, fixed-offset/drift/discontinuity diagnosis, multicamera editorial reasoning, worked diagnostic, guided/independent practice and QC.
+- Expanded Chapter 8 with editorial stage gates, assembly and review workflows, fine-cut decision tests, picture-lock change control, a worked narrative example and practice.
+- Expanded Chapter 9 with responsibility/approval boundaries, actionable notes, version governance, change logs, conflict simulation and professional QC.
+- Expanded Chapter 10 with delivery specification matrix, conform checks, independent finishing passes, rendered-file inspection, QC triage and delivery practice.
+- All examples are instructional/simulated; tool-independent procedures only. No software execution or media delivery is claimed. Existing lessons and Chapters 11–13 remain intact. CT-02 remains authored / review pending.
+
+
+### Textbook development update — 2026-11-19 (Chapter 11)
+- Extended the existing **Chapter 11 — AI-Assisted Film Editing and Automation** in place; no duplicate chapter or lesson was created.
+- Added a controlled AI workflow from authorization and task definition through pilot, source verification, human approval and monitoring.
+- Added representative evaluation-set design; task-specific measures and their limitations; structured, source-linked output records; prompt/task boundaries; untrusted-input handling; failure escalation; and retesting after material model/provider changes.
+- Added a simulated interview transcript pilot with a meaning-reversing negation error, guided practice, an independent evaluation dossier, answer-guided knowledge checks, a 100-point rubric and production QC checklist.
+- All pilot findings and example thresholds are fictional teaching data. No AI provider, NLE, transcript service, media upload or automation was executed. Tool/provider terms and capabilities must be checked for the actual deployment.
+- CT-02 remains **authored / review pending**, not independently reviewed, technically validated or complete.
+
+
+### Lesson expansion record — 2026-11-19 (Lesson 01)
+- Expanded the existing **Lesson 01 — Dramatic Beats and the Paper Edit** in place to revision 2.0. Preserved the original foundation lesson and added a repeatable beat-boundary test; objective/obstacle/tactic/consequence analysis; distinction between beats, actions, lines and shots; audience-knowledge and point-of-view tracking; performance integrity; factual-editing safeguards; source-log requirements; and six verification gates.
+- Added a simulated beat-to-coverage map, annotated paper-edit dry run, timed guided practice, detailed independent submission evidence, expanded troubleshooting, 12 answer-guided knowledge checks, a 100-point rubric and a more complete QC checklist.
+- Added Workbook Section 20 and a Chapter 1 textbook subsection linking beats to source evidence and audience knowledge.
+- All source IDs, time ranges and events are fictional teaching data. No NLE, media asset, render or export was executed. Tool-specific UI behavior remains version-dependent and is not claimed.
+- CT-02 remains **authored / review pending**, not independently reviewed, technically validated or complete.
+
+
+### Capstone development update — 2026-11-19
+- Expanded the existing narrative-scene capstone brief with seven stage gates, measurable exit evidence, creative/technical/professional acceptance tests, reviewer sampling, mandatory hold conditions and remediation.
+- Expanded textbook Chapter 12 with the integrated capstone workflow, traceability, critical failure gates, reviewer protocol, resubmission and a fictional assessment trace.
+- Added Workbook Section 21, **Narrative Scene Capstone Evidence Pack**, with brief/acceptance matrix, source-rights register, beat/POV map, coverage/geography, version/decision ledger, feedback disposition, lock/change control, delivery specification, full-file QC, defect/retest, handoff/restore and reviewer records.
+- Updated the CT-02 course index and workbook inventory to 21 sections. Paper-only alternatives and unexecuted evidence are distinguished from rendered or tested work.
+- No NLE, media asset, export, restore operation or learner capstone was executed. CT-02 remains authored / review pending.
+
+
+### Workbook numbering reconciliation — 2026-11-19
+- A prior Lesson 02 development update had already created Workbook Section 21, **Scene Geography, Axis and Eyeline Evidence**. To preserve that existing resource, the new Narrative Scene Capstone Evidence Pack is numbered **Section 22**.
+- Updated the capstone and course-index links and reconciled the current workbook inventory to 22 distinct numbered sections. Historical register entries retain their original checkpoint counts.
+
+
+### Lesson expansion record — 2026-11-22 (Lesson 04)
+- Expanded the existing **Lesson 04 — Continuity Editing and Match on Action** in place to revision 2.0. Added measurable outcomes, readiness check, multidimensional continuity theory, action-state and event-anchor analysis, source/timeline/story-time distinctions, overlap and cut-boundary reasoning, geography and performance safeguards, sound continuity, intentional-discontinuity criteria, tool-independent procedures, a fictional worked example, annotated dry run, guided and independent practice, troubleshooting, 16 answer-guided checks, a 100-point rubric, remediation and layered QC.
+- Expanded textbook Chapter 4 and added Workbook Section 24, **Continuity Editing and Match on Action Evidence**. Existing workbook Sections 1–23 and textbook Chapters 1–13 were preserved.
+- All example source IDs, timecodes, observations and frame-rate assumptions are simulated. No NLE, footage, audio mix, render, export, participant review or learner assessment was executed. Software-specific behavior remains version-dependent and unverified.
+- CT-02 now has expanded academic treatment across Lessons 01–10, but remains authored / review pending. Independent academic/editorial/accessibility/rights/privacy/technical review, exact-version software lab execution, authorized practice-media validation and learner assessment/capstone evidence remain outstanding.
+
+
+### Lesson 05 academic conformance update — 2026-11-23
+- Rechecked Lesson 05 against the shared academic lesson template and the repository-wide professional academic standard. The lesson already had prerequisites in its metadata, a full theory/procedure/measurement protocol, worked and dry-run examples, independent assignment, troubleshooting, answer-guided checks, rubric, QC and references; it lacked a dedicated readiness check and scaffolded guided-practice section.
+- Revised Lesson 05 to v1.3 by adding a prerequisite/readiness check and three guided exercises: beat-to-duration analysis, same-ASL/different-distribution comparison, and a six-shot montage relationship/inference audit. Added Workbook Section 8.8 as the corresponding evidence record.
+- Workbook inventory is 24 numbered sections. All ten lessons remain authored/expanded; CT-02 remains authored / review pending. The examples are simulated unless learners substitute authorized measured footage. No NLE, viewer study, render or export was executed.
+
+
+### Lesson 05 worked-example alignment — 2026-11-23
+- Added a dedicated worked example to Lesson 05 with fictional source inventory, eight selected ranges, beat/function mapping, editorial decisions, a 45-second runtime calculation, ASL, expected output and an explicit simulated-data limitation.
+- Lesson 05 revision 1.4 now contains the full shared-template teaching sequence, including prerequisites/readiness, definitions, purpose, theory, tools/alternatives, reproducible procedure, worked example, dry run, guided and independent practice, troubleshooting, answer guidance, rubric, QC, references and version notes.
+- CT-02 remains authored / review pending; no software or media execution is claimed.
+
+
+## Practical lab development record — 2026-11-25
+
+- Re-inspected the live branch and PR #1 before editing. The target branch was agentic/universal-editskill-architecture; PR #1 was open and unmerged. The CT-02 course outline/index, textbook Chapter 10, workbook Sections 18 and 24, Lesson 08, existing Lab 04, professional lab template and mandatory academic standard were checked.
+- No concise academic lesson remained: Lessons 01–10 already had expanded learner-facing academic treatment. The next incomplete CT-02 practical resource in curriculum order was the existing short Lab 04, Picture Lock, Finishing Handoff and Quality Control. It was expanded in place rather than creating a duplicate.
+- Expanded Lab 04 to professional-lab revision 2.0. Preserved the original procedure, worked example, 30-point checkpoint rubric and QC checklist. Added the professional brief, measurable objectives, prerequisites/setup, source rights/privacy, project architecture, specification traceability, versioned picture-lock and post-lock change governance, conform, independent finishing passes, export and artifact-level inspection, risk-based defect severity, correction/retest, worked example, annotated dry run, three guided exercises, independent assignment, validation matrix, troubleshooting/rollback, security/portability, handoff, 100-point rubric, answer guidance and version notes.
+- Added Workbook Section 25 for specification, rights/dependencies, lock approval, change requests, conform, finishing passes, export attempts, metadata, full-file playback, defects/retest, manifest, transfer, restore and evidence-integrity records. Expanded textbook Chapter 10 with subsections 10.14–10.21 and Lab 04 evidence alignment.
+- Updated the CT-02 course index and completion register. The workbook now has 25 numbered sections; Labs 03 and 04 have professional-lab revision 2.0. All ten academic lessons remain authored/expanded.
+- The new procedures are tool-independent. The fictional channel-mismatch example is simulated. No NLE, encoder, audio meter, caption validator, checksum utility, media player, export, full playback, transfer or restore operation was executed. Lab 04 is authored, not software-tested or independently reviewed.
+- CT-02 remains authored / review pending, not independently reviewed, technically validated or complete. Outstanding gates include exact-version practical execution with authorized media, independent academic/editorial/accessibility/rights/privacy/technical review, assessment/capstone review and learner evidence.
+
+## Practical lab development record — 2026-11-26
+
+- Expanded the existing [Lab 01 — Scene Breakdown, Coverage Map and Screen Geography](CT-02/labs/lab-01-scene-breakdown-and-geography.md) in place to professional-lab revision 2.0 using the repository's professional lab template and mandatory academic standard.
+- Preserved the original foundation procedure, worked example, troubleshooting, submission evidence, 20-point formative assessment and quality gate. Added a professional brief, measurable implementation objectives, prerequisites and environment record, source rights/privacy inventory, project architecture, decision rules, reproducible phases, simulated worked example, annotated dry run, four guided exercises, independent dossier, troubleshooting/rollback, validation matrix, portability, handoff, 100-point rubric, answer guidance, QC and version notes.
+- Added Workbook Section 20.11 as an evidence crosswalk to existing Sections 20, 21 and 23; no new numbered workbook section was created. Corrected the Section 21 subheading labels from 22.1–22.11 to 21.1–21.11 without changing their content. The workbook remains 25 numbered sections.
+- Added textbook Chapter 2 subsection 2.17 to connect Chapters 1–3 with Lab 01 and its evidence records.
+- All procedures are tool-independent. Worked-example source IDs, positions and ranges are simulated. No NLE, footage, timeline, render, export, viewer study or learner submission was executed.
+- Lab 01 is authored, not independently reviewed or software-tested. CT-02 remains authored / review pending.
+
+
+### Lab 02 professional expansion — 2026-11-27
+
+- Expanded the existing Lab 02 in place to professional-lab revision 2.0; preserved the original foundation procedure, cup example, troubleshooting, submission evidence, 25-point formative rubric and quality gate.
+- Added a measurable professional brief, prerequisites/environment, source rights and evidence integrity, project architecture, continuity theory, tool alternatives, 50-step reproducible procedure, simulated separate-take worked example, annotated dry run, five guided exercises, independent assignment, defect severity, validation matrix, troubleshooting/rollback, portability, handoff, 100-point rubric, answer guidance and QC.
+- Added textbook Chapter 4 subsections 4.19–4.25 and Workbook Section 24.12 as an acceptance/evidence crosswalk. Workbook remains 25 numbered sections.
+- Procedures are tool-independent. No NLE, footage, timeline, audio mix, playback, viewer session, render or export was executed. CT-02 remains authored / review pending.
+
+## Assessment and capstone alignment — 2026-11-28
+
+- Added a dedicated prerequisite/readiness section to Lesson 01 revision 2.1; its existing header prerequisites were retained.
+- Expanded the knowledge assessment with an outcome blueprint, item-level scoring, practical-lab subcriteria, a Part D minimum, critical gates and remediation/reassessment records.
+- Expanded the capstone README with measurable outcomes and prerequisites, nine criterion-level performance descriptors, scoring guidance and moderation. Reconciled textbook Chapter 12 to the same nine criteria and 80/100 capstone threshold.
+- Added Workbook Section 22.13 for capstone scoring/moderation and Section 26 for the assessment blueprint, score record, critical gates and remediation. The knowledge-assessment threshold (70/100 plus 21/30 Part D) is distinct from the capstone threshold (80/100).
+- These are authored assessment specifications. No learner assessment, capstone submission, NLE execution, media export or independent review was performed.
+
+
+## Academic lesson conformance and metadata audit — 2026-11-29
+
+- Re-fetched all ten CT-02 academic lesson files from `agentic/universal-editskill-architecture` and checked them against `templates/academic-lesson-template.md` and `standards/PCMDK369-PROFESSIONAL-ACADEMIC-STANDARD.md`.
+- All ten lesson files contain the required learner-facing section set: measurable outcomes, prerequisites/readiness, definitions, purpose, theory, tools/alternatives, reproducible procedure, worked example, dry run/walkthrough, guided and independent practice, troubleshooting/recovery, knowledge check, answer guidance, rubric, QC, references and version/change notes. Equivalent headings (for example, “Common errors and recovery” and “Independent practical assignment”) were counted as semantic equivalents.
+- Found and corrected a traceability mismatch in Lesson 05: its header showed revision 1.2 while its version history and this index recorded revision 1.4. The header now records revision 1.4 and review date 2026-11-23; version-history bullets are in descending order and use normal Markdown line breaks.
+- This is a structural section-presence and metadata-consistency audit, not independent academic approval or practical validation. No missing academic lesson section was identified, so no duplicate lesson or unnecessary content expansion was created in this run.
+- CT-02 remains **authored / review pending**. Independent academic/editorial/accessibility/rights/privacy/technical review, exact-version NLE execution with authorized media, and real learner/reviewer evidence remain outstanding.
+
+
+## 2026-11-30 academic sequence check
+
+- Rechecked all ten lesson files against the current academic lesson template and professional academic standard, including lesson metadata and the required learner-facing instructional sections. All ten lessons have expanded treatment; no incomplete lesson section was identified.
+- Lesson 05 remains revision 1.4. Lessons 06–10 already cover multicamera editing, assembly through picture lock, finishing and QC, AI-assisted editing/automation, and professional practice/client review/archive. No duplicate lesson was created.
+- This is a structural and metadata check, not independent subject-matter approval or practical software validation. Independent review, exact-version execution with authorized media, and learner evidence remain outstanding.
+
+
+### Lesson 07 editorial stage-gate and change-control update — 2026-12-03
+
+- Reviewed Lesson 07 against the academic lesson template and mandatory professional academic standard. The existing lesson already had the full instructional sequence; no duplicate lesson was created.
+- Advanced Lesson 07 to revision 2.1 with a stage-gate evidence matrix, version/timebase manifest, actionable review-note schema, post-lock dependency propagation, a simulated one-frame change-control example, guided/independent governance practice, answer-guided knowledge checks and additional QC.
+- Added textbook Chapter 8 subsection 8.10 and Workbook Section 27. The workbook now has 27 numbered sections.
+- All added calculations and examples are simulated; procedures remain tool-independent. No NLE, project, media, review platform, render, export or learner assessment was executed. CT-02 remains authored / review pending.
+
+- Direct resources: [Lesson 07 — Assembly, Rough Cut, Fine Cut and Picture Lock](CT-02/lessons/lesson-07-assembly-rough-cut-fine-cut-picture-lock.md); [Textbook Chapter 8.10](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#810-editorial-stage-gates-version-identity-and-post-lock-change-propagation); [Workbook Section 27](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#27-editorial-stage-gate-version-and-change-control-evidence); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
+
+## Lesson 08 finishing and delivery evidence update — 2026-12-04
+
+- Advanced [Lesson 08 — Finishing, Delivery and Quality Control](CT-02/lessons/lesson-08-finishing-delivery-and-quality-control.md) to revision 2.1 with a requirement/process/artifact evidence map, color transform versus metadata distinction, audio channel-map and loudness provenance, caption/video version pairing, risk-based automated checks plus full-runtime human review, a simulated end-to-end finishing dry run, answer-guided checks and release acceptance checklist.
+- Added textbook Chapter 10 sections 10.22–10.27 and Workbook Section 28. Existing 100-point lesson rubric and 80/100 threshold remain unchanged.
+- Procedures remain tool-independent. No NLE, encoder, color-managed display, audio meter, caption validator, checksum tool, transfer service, render, full playback or restore operation was executed. Examples are simulated/paper-only.
+- CT-02 remains authored / review pending; independent academic, accessibility, rights/privacy and exact-version technical validation remain outstanding.
+
+Direct resources: [Lesson 08](CT-02/lessons/lesson-08-finishing-delivery-and-quality-control.md); [Textbook Chapter 10.22–10.27](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1022-separate-requirement-process-and-artifact-evidence); [Workbook Section 28](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#28-finishing-evidence-coloraudiocaption-verification-and-release-qc); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
+
+
+## Lesson 09 AI evaluation and automation validation update — 2026-12-05
+
+- Advanced [Lesson 09 — AI-Assisted Editing and Editorial Automation](CT-02/lessons/lesson-09-ai-assisted-editing-and-editorial-automation.md) to revision 2.1 with representative test-set/holdout design, WER and boundary-metric interpretation, critical semantic-error gates, simulated transcript evaluation, human review, fixture-based automation testing, idempotency and rollback.
+- Added textbook Chapter 11.22 and Workbook Section 29. Existing lesson rubric weighting and manual alternatives are preserved.
+- Procedures are tool-independent. Examples are simulated. No AI provider/model, transcription service, NLE, script, batch automation, source media or learner assessment was executed.
+- CT-02 remains authored / review pending; independent academic, privacy/rights, accessibility and exact-version practical validation remain outstanding.
+
+Direct resources: [Lesson 09](CT-02/lessons/lesson-09-ai-assisted-editing-and-editorial-automation.md); [Textbook Chapter 11.22](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1122-evaluation-sets-critical-errors-and-automation-fixture-tests); [Workbook Section 29](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#29-ai-evaluation-set-critical-error-and-automation-test-record); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
+
+
+## Lesson 10 professional access and archive update — 2026-12-06
+
+- Advanced [Lesson 10 — Professional Practice, Client Review and Archive](CT-02/lessons/lesson-10-professional-practice-client-review-and-archive.md) to revision 2.1 with asset classification, role-based least-privilege review access, distribution/incident response, archive-manifest schema and isolated restore-test acceptance. Existing lesson rubric weighting is unchanged.
+- Added textbook Chapter 13.10 and [Workbook Section 30 — Professional Review Access, Incident and Archive Acceptance Record](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#30-professional-review-access-incident-and-archive-acceptance-record).
+- Procedures are tool-independent. No review platform, access log, incident response, checksum utility, storage service, project restore or learner assessment was executed. Simulated examples are not incident evidence.
+- CT-02 remains authored / review pending; independent academic, accessibility, rights/privacy and exact-version practical validation remain outstanding.
+
+Direct resources: [Lesson 10](CT-02/lessons/lesson-10-professional-practice-client-review-and-archive.md); [Textbook Chapter 13.10](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1310-review-access-incident-containment-and-archive-acceptance); [Workbook Section 30](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#30-professional-review-access-incident-and-archive-acceptance-record); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
+
+
+## 2026-12-07 Lesson 05 sound-led pacing and temporal-integrity review
+
+- Advanced Lesson 05 to revision 1.6 with sound-led pacing, sound bridge/pre-lap/post-lap/counterpoint distinctions, cue provenance, temporal inference, one-variable A/B comparisons, neutral comprehension prompts, a worked fictional scene, annotated dry run, guided and independent practice, troubleshooting, answer guidance and rubric/QC evidence alignment.
+- Added textbook Chapter 6.14 and Workbook Section 19.7. Existing core lesson content, scoring weights and the workbook's 30 top-level sections were preserved.
+- Examples are simulated and tool-independent. No NLE/DAW, audio routing, mix, playback, viewer study or export was executed. Exact audio-track behavior remains application/version-dependent.
+- CT-02 remains authored / review pending; this focused authoring pass is not independent academic or technical approval.
+
+
+## 2026-12-08 Lesson 06 drift-model and residual-analysis review
+
+- Re-inspected PR #1 and the active branch before editing. PR #1 was open and unmerged; target branch was `agentic/universal-editskill-architecture`, base `main`.
+- Lesson 05 revision 1.6 already contains expanded pacing/rhythm/montage instruction and the required academic components. Continued in curriculum order with Lesson 06. Its core lesson was complete, but the offset/drift material lacked a fully worked multi-checkpoint residual analysis that exposes a hidden step change.
+- Advanced Lesson 06 from revision 2.1 to 2.2 with a measurable outcome; offset sign convention; endpoint slope/ppm calculations with units; two simulated four-checkpoint datasets; intermediate prediction/residual analysis; reproducible diagnosis; annotated dry run; guided/independent practice; six answer-guided checks; troubleshooting; assessment evidence and QC gates.
+- Added textbook Chapter 7.19 and Workbook Section 31. Existing lesson rubric weighting and source material were preserved.
+- Examples are simulated, not measured media. No camera/audio source, waveform, NLE, clock, timecode, conform, speed change, playback, export or learner assessment was executed. Procedures remain tool-independent.
+- CT-02 remains authored / review pending; independent academic, accessibility, rights/privacy and exact-version practical review remain outstanding.
+
+Direct resources: [Lesson 06 revision 2.2](CT-02/lessons/lesson-06-multicamera-editing-and-synchronization.md); [Textbook Chapter 7.19](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#719-drift-estimation-and-residual-analysis); [Workbook Section 31](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#31-multicamera-drift-model-and-residual-analysis-record); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
+
+
+
+## 2026-12-09 Lesson 07 dependency-impact and retest update
+
+- Advanced [Lesson 07 — Assembly, Rough Cut, Fine Cut and Picture Lock](CT-02/lessons/lesson-07-assembly-rough-cut-fine-cut-picture-lock.md) from revision 2.1 to 2.2. Added cross-department dependency tracing, Affected / Not affected with rationale / Unknown classifications, retest acceptance criteria, a simulated two-frame trim, annotated paper dry run, guided and independent practice, troubleshooting, answer guidance and QC evidence.
+- Added [Textbook Chapter 8.11](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#811-cross-department-dependency-impact-and-post-lock-retest) and [Workbook Section 32](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#32-post-lock-dependency-impact-and-retest-record). Workbook now has 32 numbered top-level sections.
+- Existing Lesson 07 100-point rubric and 75/100 pass threshold are unchanged. All values are simulated; no NLE, department handoff, review platform, downstream conform, render, export or retest was executed. Procedures remain tool-independent.
+- CT-02 remains authored / review pending. Independent academic/editorial/accessibility/rights/privacy review, authorized-media lab execution, exact-version validation and actual learner evidence remain outstanding.
+
+
+## 2026-12-10 Lesson 08 multi-deliverable lineage review
+
+- Advanced [Lesson 08 — Finishing, Delivery and Quality Control](CT-02/lessons/lesson-08-finishing-delivery-and-quality-control.md) from revision 2.1 to 2.2 with artifact lineage, derivative-specific acceptance, requirement-to-test coverage, justified test reuse, regression-QC after parent changes, a three-output worked example, guided/independent practice, troubleshooting, answer guidance and QC evidence.
+- Added [Textbook Chapter 10.28](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1028-multi-deliverable-lineage-and-regression-qc-coverage) and [Workbook Section 33](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#33-multi-deliverable-lineage-and-regression-qc-record). Workbook now has 33 top-level numbered sections.
+- Existing Lesson 08 rubric weights and 80/100 threshold remain unchanged. Examples are simulated and procedures tool-independent. No NLE, media, render, derivative export, caption retime, full playback, checksum, transfer or learner assessment was executed. CT-02 remains authored / review pending.
+- Direct resources: [Lesson 08](CT-02/lessons/lesson-08-finishing-delivery-and-quality-control.md); [Textbook Chapter 10.28](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1028-multi-deliverable-lineage-and-regression-qc-coverage); [Workbook Section 33](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#33-multi-deliverable-lineage-and-regression-qc-record); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
+
+
+## 2026-12-10 Lesson 09 controlled rollout and model-change revalidation update
+
+- Advanced [Lesson 09 — AI-Assisted Editing and Editorial Automation](CT-02/lessons/lesson-09-ai-assisted-editing-and-editorial-automation.md) from revision 2.1 to 2.2. Added baseline identity, material change triggers, regression/holdout separation, rights/privacy re-check, critical-error release gates, scope-limited approval, rollback and monitoring, a worked change-control example, guided/independent practice, troubleshooting, six answer-guided checks and QC evidence.
+- Added [Textbook Chapter 11.23](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1123-controlled-rollout-model-change-revalidation-and-monitoring) and [Workbook Section 34](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#34-ai-workflow-change-control-and-revalidation-record). Existing assessment weighting and manual alternatives are preserved.
+- All new scenarios are simulated and tool-independent. No AI provider/model, API, transcription service, media upload, automation script, production run or learner assessment was executed. Provider terms, model identity and service behavior must be verified for the exact service/account/date.
+- CT-02 remains authored / review pending. This authoring update does not establish independent academic review, privacy/rights approval, practical execution or learner completion.
+
+Direct resources: [Lesson 09](CT-02/lessons/lesson-09-ai-assisted-editing-and-editorial-automation.md); [Textbook Chapter 11.23](CT-02/CT-02-FILM-CINEMATIC-EDITING-TEXTBOOK.md#1123-controlled-rollout-model-change-revalidation-and-monitoring); [Workbook Section 34](CT-02/CT-02-STUDENT-NOTES-WORKBOOK.md#34-ai-workflow-change-control-and-revalidation-record); [Course Completion Register](../../docs/COURSE-COMPLETION-REGISTER.md).
+
+
+## 2026-12-11 Lesson 10 professional-practice completeness audit
+
+- Re-inspected the active branch and PR #1 before this audit. PR #1 remained open and unmerged; branch head matched the PR head at `879518e96193f4cd6ada2ca723fb582f510364b3`.
+- Re-fetched Lesson 10, the current CT-02 textbook and workbook, course index, academic lesson template and mandatory professional academic standard. Lesson 10 revision 2.1 contains all required learner-facing components: measurable outcomes, prerequisites, definitions, purpose, theory, tool alternatives, reproducible procedure, worked example, annotated dry run, guided and independent practice, troubleshooting, answer guidance, rubric, QC, references and version notes. The 2026-12-06 access-control/incident/archive module is aligned with textbook Chapter 13.10 and Workbook Section 30.
+- No missing lesson component or evidence-supported content defect was identified. No duplicate lesson or speculative expansion was added. This is a focused completeness/traceability audit, not independent subject-matter approval or practical validation.
+- Corrected the workbook count and progress metadata below to reflect the current 34 numbered sections and the dated revisions recorded in the individual lesson files. CT-02 remains authored / review pending.
+
+
+## 2026-12-12 Lesson 05 academic conformance re-audit
+
+- Rechecked Lesson 05 against `templates/academic-lesson-template.md` and `standards/PCMDK369-PROFESSIONAL-ACADEMIC-STANDARD.md`.
+- Cross-checked its pacing and montage coverage against CT-02 Textbook Chapters 5–6 and Workbook Sections 8 and 19. The learner-facing lesson already contains the required outcomes, prerequisites, definitions, theory, tool-independent procedures, worked examples, annotated dry runs, guided and independent practice, troubleshooting, answer guidance, assessment rubric, QC checklist and references.
+- Updated the lesson review date and version history to record this audit. No duplicate lesson was created; no NLE operation, export, viewer study or practical lab execution is claimed.
+- Current CT-02 academic sequence: Lessons 01–10 are authored. The next incomplete deliverable is therefore not another lesson; the next curriculum-quality task is the cross-resource practical-lab and assessment-evidence audit. CT-02 remains authored / review pending.
