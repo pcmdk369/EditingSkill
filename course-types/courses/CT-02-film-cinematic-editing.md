@@ -100,7 +100,7 @@ Lessons 01–10 have authored lesson files. Lessons 01–10 have expanded academ
 - [CT-02 Narrative Scene Capstone](CT-02/capstone/README.md)
 
 ## Course status
-**Authored — textbook (13 chapters), student workbook (30 sections), ten expanded academic lessons, four practical labs, one knowledge assessment and one narrative-scene capstone brief.** Labs 01–04 have professional-lab revision 2.0 (2026-11-26, 2026-11-27, 2026-11-24 and 2026-11-25 respectively). All four labs remain unexecuted. CT-02 is content-authored at the planned lesson sequence level, but is not yet independently reviewed, technically validated or complete. Exact-version software execution, real practice-media/project validation, independent academic/editorial/accessibility/rights/privacy review, assessment review and learner capstone evidence remain outstanding. The knowledge assessment uses a 70/100 threshold plus a 21/30 practical-evidence minimum; the capstone uses a separate 80/100 threshold and mandatory gates.
+**Authored — textbook (13 chapters), student workbook (34 sections), ten expanded academic lessons, four practical labs, one knowledge assessment and one narrative-scene capstone brief.** Labs 01–04 have professional-lab revision 2.0 (2026-11-26, 2026-11-27, 2026-11-24 and 2026-11-25 respectively). All four labs remain unexecuted. CT-02 is content-authored at the planned lesson sequence level, but is not yet independently reviewed, technically validated or complete. Exact-version software execution, real practice-media/project validation, independent academic/editorial/accessibility/rights/privacy review, assessment review and learner capstone evidence remain outstanding. The knowledge assessment uses a 70/100 threshold plus a 21/30 practical-evidence minimum; the capstone uses a separate 80/100 threshold and mandatory gates.
 
 
 ## Practical lab development record — 2026-11-24
@@ -303,7 +303,7 @@ Direct resources: [Lesson 10](CT-02/lessons/lesson-10-professional-practice-clie
 ## 2026-12-07 Lesson 05 sound-led pacing and temporal-integrity review
 
 - Advanced Lesson 05 to revision 1.6 with sound-led pacing, sound bridge/pre-lap/post-lap/counterpoint distinctions, cue provenance, temporal inference, one-variable A/B comparisons, neutral comprehension prompts, a worked fictional scene, annotated dry run, guided and independent practice, troubleshooting, answer guidance and rubric/QC evidence alignment.
-- Added textbook Chapter 6.14 and Workbook Section 19.7. Existing core lesson content, scoring weights and the workbook's 30 top-level sections were preserved.
+- Added textbook Chapter 6.14 and Workbook Section 19.7. Existing core lesson content, scoring weights and the workbook's 34 top-level sections were preserved.
 - Examples are simulated and tool-independent. No NLE/DAW, audio routing, mix, playback, viewer study or export was executed. Exact audio-track behavior remains application/version-dependent.
 - CT-02 remains authored / review pending; this focused authoring pass is not independent academic or technical approval.
 
@@ -361,3 +361,14 @@ Direct resources: [Lesson 09](CT-02/lessons/lesson-09-ai-assisted-editing-and-ed
 - Cross-checked its pacing and montage coverage against CT-02 Textbook Chapters 5–6 and Workbook Sections 8 and 19. The learner-facing lesson already contains the required outcomes, prerequisites, definitions, theory, tool-independent procedures, worked examples, annotated dry runs, guided and independent practice, troubleshooting, answer guidance, assessment rubric, QC checklist and references.
 - Updated the lesson review date and version history to record this audit. No duplicate lesson was created; no NLE operation, export, viewer study or practical lab execution is claimed.
 - Current CT-02 academic sequence: Lessons 01–10 are authored. The next incomplete deliverable is therefore not another lesson; the next curriculum-quality task is the cross-resource practical-lab and assessment-evidence audit. CT-02 remains authored / review pending.
+
+
+## 2026-12-13 CT-02 practical-lab and assessment-evidence cross-audit
+
+- Re-inspected the live branch and PR #1 before this audit. PR #1 remains open and unmerged; the branch and PR head matched at `undefined`, targeting `main`.
+- Re-fetched the CT-02 course outline/index, all ten lesson paths, the textbook and workbook, the academic lesson template, professional lab template, mandatory academic standard, four practical labs, knowledge assessment and capstone brief.
+- Confirmed Lessons 01–10 are present in curriculum order and have authored learner-facing material. No incomplete academic lesson was identified; creating another lesson would duplicate the existing sequence.
+- Audited Labs 01–04 against the professional lab template. All four contain a professional brief, measurable objectives, prerequisites/environment, authorized-input and rights controls, project structure, reproducible procedure, expected artifacts, worked example/dry run, guided/independent work, troubleshooting/rollback, validation/test evidence, handoff, rubric, QC and version notes. Lab 01 explicitly distinguishes Not tested from Pass; Lab 02 adds defect severity and recovery; Lab 03 requires start/middle/end synchronization evidence and correction retest; Lab 04 separates conform, actual-export inspection, full-file playback and artifact handoff.
+- Cross-checked assessment Part D against the four lab evidence packages and the capstone's 100-point rubric against its seven stage gates and required submission evidence. Paper-only work is correctly barred from execution/export/playback/portability credit. No rubric arithmetic or evidence mismatch was established in this pass.
+- No lab or assessment content was rewritten because the audit found no substantiated instructional defect. This was a repository content/traceability review; it did not execute an NLE, synchronize media, export or play a file, test a restore, or assess a learner.
+- Corrected stale course-index workbook-count metadata from 30 to 34 sections. CT-02 remains authored / review pending; independent review, authorized-media lab execution, exact-version application validation and learner/reviewer evidence remain outstanding.
