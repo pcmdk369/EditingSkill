@@ -534,3 +534,12 @@ Course titles follow the canonical catalog at `course-types/README.md`. This reg
 - Confirmed the course index points to the textbook and workbook at `CT-02/`; the workbook reports 34 numbered sections. Existing lesson examples and procedures remain tool-independent unless a named application/version is explicitly verified.
 - This is an authored-content and traceability audit, not independent academic approval or practical execution. No NLE, source footage, sync operation, timeline, render, export, full playback, archive restore, AI provider or learner assessment was executed. CT-02 remains authored / review pending.
 - Remaining release gates: independent academic/editorial/accessibility/rights/privacy review; authorized-media execution of Labs 01–04; exact application/version validation; and real learner, reviewer and capstone evidence.
+
+
+## 2026-12-19 CT-02 Lesson 05 version-metadata correction
+
+- Re-inspected branch `agentic/universal-editskill-architecture` and PR #1 before editing. Branch and PR head matched at `7c3918530f98c220f9e8b6202ed87ee5c45a32cb`; PR #1 is open, targets `main`, and remains unmerged.
+- Re-fetched the academic lesson template, mandatory professional academic standard, CT-02 course index, Lesson 05, textbook, workbook and completion register. All ten CT-02 academic lesson files exist in curriculum order; Lesson 05 remains the next topic after Lessons 01–04 but is already authored. No duplicate lesson was created.
+- Corrected a metadata inconsistency: Lesson 05's version history recorded revision 1.7 dated 2026-12-12, while its current lesson-version field still read 1.6. Updated the field to 1.7 without changing instructional content or claiming a new teaching revision.
+- Procedures remain tool-independent. Frame/timebase, VFR/conform, audio routing, pre-lap and DAW/NLE behavior require exact application/version verification. No software operation, source-media test, playback, mix, export or viewer study was executed.
+- This is a metadata consistency correction, not independent academic approval or practical validation. CT-02 remains authored / review pending; authorized-media lab execution, exact-version validation, independent academic/editorial/accessibility/rights/privacy review and actual learner/reviewer evidence remain outstanding.
