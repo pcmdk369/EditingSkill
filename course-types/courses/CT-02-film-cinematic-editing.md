@@ -402,3 +402,13 @@ Direct resources: [Lesson 09](CT-02/lessons/lesson-09-ai-assisted-editing-and-ed
 - Corrected a metadata inconsistency: Lesson 05's version history recorded revision 1.7 dated 2026-12-12, while its current lesson-version field still read 1.6. Updated the field to 1.7 without changing instructional content or claiming a new teaching revision.
 - Procedures remain tool-independent. Frame/timebase, VFR/conform, audio routing, pre-lap and DAW/NLE behavior require exact application/version verification. No software operation, source-media test, playback, mix, export or viewer study was executed.
 - This is a metadata consistency correction, not independent academic approval or practical validation. CT-02 remains authored / review pending; authorized-media lab execution, exact-version validation, independent academic/editorial/accessibility/rights/privacy review and actual learner/reviewer evidence remain outstanding.
+
+
+## 2026-12-20 CT-02 curriculum and version-traceability audit
+
+- Re-inspected branch `agentic/universal-editskill-architecture`, branch reference and PR #1 before editing. Starting branch head and PR head were verified as `1fabf19e92351af7b1651c67b8fb6663510e3cbd`; PR #1 is open, targets `main`, and is not merged. The branch is 866 commits ahead of `main` and 0 behind.
+- Re-fetched the canonical CT-02 course index, Lesson 05, Lesson 06, academic lesson template, mandatory professional academic standard and completion register. The ten-lesson sequence is present; Lesson 05 remains the next requested topic after Lessons 01–04 but is already authored. No duplicate lesson was created.
+- Confirmed Lesson 05's current metadata and version history both state revision 1.7 dated 2026-12-12. The PR summary's prior revision statement was stale and has been corrected to 1.7 (2026-12-12); this is a traceability correction, not a new instructional revision.
+- The template/standard conformance and Lesson 05/06 checks confirm the required academic teaching structure. This run does not independently re-audit every paragraph of all ten lessons or grant academic approval. Procedures remain tool-independent unless exact software/version behavior is verified.
+- Current-head push and PR validation runs `50454281882` and `50454284117` completed successfully. They establish repository Markdown/structure validation only.
+- No NLE, DAW, source media, sync operation, playback, mix, render, export, AI provider, archive restore or learner assessment was executed. CT-02 remains **authored / review pending**. Independent academic/editorial/accessibility/rights/privacy review, authorized-media lab execution, exact-version validation and real learner/reviewer/capstone evidence remain outstanding.
