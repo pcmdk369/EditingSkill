@@ -543,3 +543,12 @@ Course titles follow the canonical catalog at `course-types/README.md`. This reg
 - Corrected a metadata inconsistency: Lesson 05's version history recorded revision 1.7 dated 2026-12-12, while its current lesson-version field still read 1.6. Updated the field to 1.7 without changing instructional content or claiming a new teaching revision.
 - Procedures remain tool-independent. Frame/timebase, VFR/conform, audio routing, pre-lap and DAW/NLE behavior require exact application/version verification. No software operation, source-media test, playback, mix, export or viewer study was executed.
 - This is a metadata consistency correction, not independent academic approval or practical validation. CT-02 remains authored / review pending; authorized-media lab execution, exact-version validation, independent academic/editorial/accessibility/rights/privacy review and actual learner/reviewer evidence remain outstanding.
+
+
+## 2026-12-20 CT-02 curriculum and version-traceability audit
+
+- Inspected the active branch and PR #1 before any edit. Starting branch/PR head: `1fabf19e92351af7b1651c67b8fb6663510e3cbd`; PR #1 is open, targets `main`, and is unmerged. Branch comparison: 866 ahead, 0 behind.
+- Verified the ten CT-02 lesson files are present in the requested curriculum order. Lesson 05 is already authored at revision 1.7 dated 2026-12-12, so no duplicate lesson was created. Re-fetched the academic lesson template, mandatory professional academic standard, Lesson 05, Lesson 06, course index and completion register.
+- Corrected the PR summary's stale Lesson 05 revision reference from 1.6 (2026-12-07) to 1.7 (2026-12-12), matching the current lesson metadata and version history. This is a documentation traceability correction only; no lesson content or rubric was changed.
+- Current-head push and PR validation runs `50454281882` and `50454284117` passed repository Markdown/structure checks. No NLE/DAW, media, synchronization, playback, render, export, AI provider, archive restore or learner assessment was executed.
+- CT-02 remains **authored / review pending**. Independent review, authorized-media lab execution, exact-version validation and real learner/reviewer/capstone evidence remain release gates.
