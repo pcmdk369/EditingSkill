@@ -68,7 +68,7 @@ The textbook and workbook are the primary learner resources. External references
 2. [Lesson 02 — Scene Geography, Axis of Action and Eyelines](CT-02/lessons/lesson-02-scene-geography-and-axis.md)
 3. [Lesson 03 — Shot Coverage, Performance and Editorial Choice](CT-02/lessons/lesson-03-coverage-and-performance.md)
 4. [Lesson 04 — Continuity Editing and Match on Action](CT-02/lessons/lesson-04-continuity-and-match-on-action.md)
-5. [Lesson 05 — Cinematic Pacing, Rhythm and Montage](CT-02/lessons/lesson-05-pacing-rhythm-and-montage.md) — revision 1.6; sound-led pacing and temporal-integrity module added 2026-12-07
+5. [Lesson 05 — Cinematic Pacing, Rhythm and Montage](CT-02/lessons/lesson-05-pacing-rhythm-and-montage.md) — revision 1.7; academic conformance re-audit recorded 2026-12-12
 6. [Lesson 06 — Multicamera Editing and Synchronization](CT-02/lessons/lesson-06-multicamera-editing-and-synchronization.md)
 7. [Lesson 07 — Assembly, Rough Cut, Fine Cut and Picture Lock](CT-02/lessons/lesson-07-assembly-rough-cut-fine-cut-picture-lock.md)
 8. [Lesson 08 — Finishing, Delivery and Quality Control](CT-02/lessons/lesson-08-finishing-delivery-and-quality-control.md)
@@ -412,3 +412,11 @@ Direct resources: [Lesson 09](CT-02/lessons/lesson-09-ai-assisted-editing-and-ed
 - The template/standard conformance and Lesson 05/06 checks confirm the required academic teaching structure. This run does not independently re-audit every paragraph of all ten lessons or grant academic approval. Procedures remain tool-independent unless exact software/version behavior is verified.
 - Current-head push and PR validation runs `50454281882` and `50454284117` completed successfully. They establish repository Markdown/structure validation only.
 - No NLE, DAW, source media, sync operation, playback, mix, render, export, AI provider, archive restore or learner assessment was executed. CT-02 remains **authored / review pending**. Independent academic/editorial/accessibility/rights/privacy review, authorized-media lab execution, exact-version validation and real learner/reviewer/capstone evidence remain outstanding.
+
+
+## 2026-12-21 CT-02 revision traceability correction
+
+- Re-inspected PR #1 and the active branch before editing. PR #1 is open and unmerged; its head is `b83486c94e358aa65c6b723303a7c9e5a5f2fd54`, targeting `main`. The branch comparison is 868 commits ahead and 0 behind.
+- Re-fetched the canonical Lesson 05, CT-02 textbook/workbook, course index, completion register, academic lesson template and mandatory professional academic standard. The canonical Lesson 05 header and version history both state revision 1.7 dated 2026-12-12. The course-index lesson link still stated revision 1.6; corrected it to 1.7. No lesson teaching content was changed.
+- All ten CT-02 academic lessons remain authored in curriculum order. Lesson 05 is the next topic after Lessons 01–04 but is already authored; no duplicate lesson was created. Lessons 06–10 cover multicamera, rough-to-fine/picture lock, finishing/QC, AI/automation and professional practice.
+- Procedures remain tool-independent unless exact application/version behavior is verified. No NLE/DAW, media, playback, synchronization, export, AI provider, archive restore or learner assessment was executed. CT-02 remains authored / review pending; independent review, authorized-media lab execution, exact-version validation and learner/reviewer evidence remain outstanding.
