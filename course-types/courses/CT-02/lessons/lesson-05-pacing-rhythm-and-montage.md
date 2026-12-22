@@ -5,7 +5,7 @@
 - Estimated time: 4–5 hours, including practical editing and review
 - Prerequisites: CT-02 Lessons 01–04; basic timeline editing, shot selection, continuity review and frame-accurate trimming
 - Tools/environment: Any non-linear editor (NLE) that supports timeline editing, playback and frame-accurate trimming; source footage you created or are licensed to use; optional markers, waveform display and a shot-duration worksheet
-- Version/review date: 1.6 — 2026-12-07
+- Version/review date: 1.7 — 2026-12-12
 - Procedure type: Tool-independent. Menu names, shortcut keys, retiming behavior and audio-meter features vary by application and version; verify those details in the documentation for the software actually used.
 
 ## Learning outcomes
