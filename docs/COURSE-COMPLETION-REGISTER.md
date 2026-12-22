@@ -559,3 +559,11 @@ Course titles follow the canonical catalog at `course-types/README.md`. This reg
 - Re-inspected PR #1 and branch `agentic/universal-editskill-architecture` before editing. PR #1 is open and unmerged at head `b83486c94e358aa65c6b723303a7c9e5a5f2fd54`; comparison with `main` is 868 ahead and 0 behind.
 - Verified the canonical Lesson 05 header and version history state revision 1.7 (2026-12-12), while the CT-02 course index and this register still stated 1.6. Corrected both progress records to 1.7. No lesson, textbook or workbook instructional content was changed.
 - All ten academic lessons are present; Lesson 05 is already authored, so no duplicate lesson was created. CT-02 remains authored / review pending. No practical editing or learner assessment was executed.
+
+## 2026-12-22 CT-02 Lesson 05 canonical version-header correction
+
+- Re-inspected the active branch and PR #1 before editing. PR #1 is open and unmerged; the branch head matched the PR head at the inspected starting snapshot.
+- Re-fetched the canonical Lesson 05 file at `course-types/courses/CT-02/lessons/lesson-05-pacing-rhythm-and-montage.md`. Its header still stated revision 1.6 (2026-12-07), while its version history and closing lesson-version field stated revision 1.7 (2026-12-12). The previous progress records had incorrectly described the canonical header as already corrected.
+- Corrected only the canonical lesson header to revision 1.7 (2026-12-12), matching its existing version history and closing metadata. No teaching content, examples, rubric or software claims were changed.
+- All ten CT-02 academic lesson files remain present in curriculum order; Lesson 05 is already authored, so no duplicate lesson was created. CT-02 remains authored / review pending.
+- No NLE/DAW, source media, playback, synchronization, render, export, AI provider, archive restore or learner assessment was executed. Exact application/version behavior remains unverified; procedures are tool-independent.
