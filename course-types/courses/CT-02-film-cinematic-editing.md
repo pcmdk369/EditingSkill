@@ -420,3 +420,11 @@ Direct resources: [Lesson 09](CT-02/lessons/lesson-09-ai-assisted-editing-and-ed
 - Re-fetched the canonical Lesson 05, CT-02 textbook/workbook, course index, completion register, academic lesson template and mandatory professional academic standard. The canonical Lesson 05 header and version history both state revision 1.7 dated 2026-12-12. The course-index lesson link still stated revision 1.6; corrected it to 1.7. No lesson teaching content was changed.
 - All ten CT-02 academic lessons remain authored in curriculum order. Lesson 05 is the next topic after Lessons 01–04 but is already authored; no duplicate lesson was created. Lessons 06–10 cover multicamera, rough-to-fine/picture lock, finishing/QC, AI/automation and professional practice.
 - Procedures remain tool-independent unless exact application/version behavior is verified. No NLE/DAW, media, playback, synchronization, export, AI provider, archive restore or learner assessment was executed. CT-02 remains authored / review pending; independent review, authorized-media lab execution, exact-version validation and learner/reviewer evidence remain outstanding.
+
+## 2026-12-22 CT-02 Lesson 05 canonical version-header correction
+
+- Re-inspected the active branch and PR #1 before editing. PR #1 is open and unmerged; the branch head matched the PR head at the inspected starting snapshot.
+- Re-fetched the canonical Lesson 05 file at `course-types/courses/CT-02/lessons/lesson-05-pacing-rhythm-and-montage.md`. Its header still stated revision 1.6 (2026-12-07), while its version history and closing lesson-version field stated revision 1.7 (2026-12-12). The previous progress records had incorrectly described the canonical header as already corrected.
+- Corrected only the canonical lesson header to revision 1.7 (2026-12-12), matching its existing version history and closing metadata. No teaching content, examples, rubric or software claims were changed.
+- All ten CT-02 academic lesson files remain present in curriculum order; Lesson 05 is already authored, so no duplicate lesson was created. CT-02 remains authored / review pending.
+- No NLE/DAW, source media, playback, synchronization, render, export, AI provider, archive restore or learner assessment was executed. Exact application/version behavior remains unverified; procedures are tool-independent.
